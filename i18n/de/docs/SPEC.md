@@ -1,0 +1,160 @@
+# Garagen-Notizbuch — Beschreibung der fertigen Form
+
+Diese Beschreibung stellt die fertige Form des Garagen-Notizbuchs dar. Sie legt fest, wie der Bildschirm aussieht, wie Fotos entgegengenommen werden, wie das Fahrzeug erkannt wird, wie die Wartung gezählt wird und wie Mitteilungen gegeben werden. Jede Regel ist als Vereinbarung geschrieben — „so wird es gemacht“ — zusammen mit ihrem Grund und sowohl einem guten Beispiel als auch einem kargen Beispiel. Wer es baut, baut auf diese fertige Form hin und vergleicht das Ergebnis, sobald der Bau fertig ist, mit den Referenzbildern und bringt alles in Ordnung, was nicht übereinstimmt.
+
+Der Name lautet in den neun Sprachen wie folgt. Auf Japanisch heißt es 愛車手帳, auf Englisch Garage Notebook, auf Deutsch Garagen-Notizbuch, auf Spanisch Cuaderno del garaje, auf Französisch Carnet du garage, auf Italienisch Quaderno del garage, auf Koreanisch 차고 수첩, auf vereinfachtem Chinesisch 车库手帐 und auf traditionellem Chinesisch 車庫手帳.
+
+Der Satz „Die Berechnung des Kraftstoffverbrauchs bei jedem Tanken schafft die Motivation, alles festzuhalten“ wird nur in den Worten geschrieben, die die Veröffentlichung begleiten. Er wird nirgendwo auf dem Bildschirm geschrieben. Der Bildschirm bleibt leicht anzusehen, erklärt nicht zu viel und wird einfach gedacht.
+
+## 1. Die Gesamtgestalt
+
+- Zwei Räder und vier Räder werden in ein und derselben Form genutzt. Auch Roller kommen in dieselbe Form. Es gibt keine gesonderte Fassung für Autos und für Motorräder.
+- Mehrere Fahrzeuge lassen sich eintragen. Jeder Bildschirm zeigt ein Fahrzeug, und gewechselt wird mit Reitern. Wenn die Fahrzeuge für Reiter zu viele werden, darf eine Auswahlform an ihre Stelle treten, aber ein Fahrzeug auf jedem Bildschirm bleibt bestehen.
+- Die Grundfarben des Bildschirms sind naturbelassenes gebrochenes Weiß und Grün. Für jedes Fahrzeug darf nur eine Akzentfarbe an die Farbe des Herstellers oder an die Farbe der Karosserie angepasst werden. Der ganze Bildschirm wird niemals in die Farbe des Herstellers verwandelt. Der Akzent wirkt nur dort, wo der Akzent hingehört: das Zeichen auf dem Reiter, die Linie unter dem Kilometerstand, die Schaltfläche für Fotos und Stellen dieser Art. Die Farbe für ein Fahrzeug kann beim Eintragen gewählt werden.
+- Der Bildschirm ist so angelegt, dass Überschriften, Zahlen und Fotos die Bedeutung tragen. Sätze zur Erklärung werden nicht auf dem Bildschirm aufgereiht.
+- Zahlen und Balken werden aus den wirklichen Aufzeichnungen gebildet und aus nichts anderem. Kein Messgerät, das nur so aussieht, als bewegte es sich, und keine Anzeige, die mit den Aufzeichnungen nicht übereinstimmt, kommt auf den Bildschirm.
+
+Gutes Beispiel: Ein Fahrzeug erscheint groß auf jedem Bildschirm, mit Kilometerstand, jüngstem Kraftstoffverbrauch, durchschnittlichem Kraftstoffverbrauch und nächster Wartungsaufgabe nebeneinander und der Schaltfläche für Fotos darunter, immer am selben Ort.
+Karges Beispiel: Jedes Fahrzeug ist klein auf einem Bildschirm aufgereiht, es gibt sehr viel erklärenden Text, und die Schaltfläche für Fotos wechselt ihren Ort von Fahrzeug zu Fahrzeug.
+
+## 2. Was der Bildschirm enthält
+
+Der Bildschirm für ein Fahrzeug zeigt Folgendes.
+
+- Die Reiter der Fahrzeuge und den Eingang zum Eintragen eines Fahrzeugs, bezeichnet mit „+ Fahrzeug“.
+- Den Namen des Fahrzeugs, seine Art (Auto, Motorrad oder Roller), ob es neu oder gebraucht gekauft wurde, und das Datum, an dem es eingetragen wurde.
+- Einen großen Kilometerstand, mit der Linie in der Akzentfarbe darunter.
+- Den jüngsten Kraftstoffverbrauch, den durchschnittlichen Kraftstoffverbrauch und die nächste Wartungsaufgabe (den Namen des Teils und, wie viele Kilometer oder Tage noch bleiben, oder, wenn die Zeit vorüber ist, um wie viele Kilometer oder Tage sie vorüber ist).
+- Die Anzahl der Tankvorgänge, die Gesamtmenge, den Gesamtbetrag und das Datum des vorangegangenen Tankvorgangs.
+- Ein Teil, dessen Zeit vorüber ist, wird in einem Band in einer Farbe gezeigt, die heraussticht. Gezeigt werden der Name des Teils, die Strecke oder die Anzahl der Tage, um die es überfällig ist, und der Richtwert.
+- Die Wartungsliste. Für jedes Teil die verbleibende Strecke oder die Anzahl der Monate, ob es vorläufig oder bestätigt ist, und, wenn seine Zeit vorüber ist, diese Tatsache.
+- Eine große Schaltfläche für Fotos darunter. Ihr Wortlaut hat die Form „Fotos des Belegs und des Tachos“, und sie sitzt auf dem Bildschirm jedes Fahrzeugs am selben Ort.
+- Die Auswahl der Sprache, sowohl oben auf dem Bildschirm als auch in den Einstellungen.
+
+Die Liste der Tankaufzeichnungen und die Liste der Wartungsaufzeichnungen lassen sich ebenfalls vom Bildschirm desselben Fahrzeugs aus ansehen. Aufzeichnungen lassen sich berichtigen und löschen. Ein Tankvorgang, bei dem nicht vollgetankt wurde, lässt sich als solcher kennzeichnen, und seine Menge wird beim Ausrechnen des Kraftstoffverbrauchs zum nächsten Volltanken hinübergenommen.
+
+## 3. Der Eingang für Fotos
+
+Fotos lassen sich über den Bildschirm des Space oder im Chat eintragen. Beides geht in dieselben Aufzeichnungen.
+
+Der Eingang für Fotos auf dem Bildschirm folgt diesem Ablauf.
+
+1. Zuerst wird nur „Foto aufnehmen“ und „Foto auswählen“ gezeigt. Die Felder darunter erscheinen, wenn bekannt ist, was gelesen wurde.
+2. Ob ein Foto den Tacho oder den Beleg zeigt, wird hier durch Ansehen des Fotos beurteilt. Die Person, die es nutzt, wird nicht zum Auswählen gezwungen.
+3. Jedes der beiden Fotos darf zuerst weitergegeben werden. Es wird keine Reihenfolge auferlegt.
+4. Wird der Tacho zuerst gelesen, sagt der Bildschirm: „Füge jetzt noch ein Foto des Belegs von dem Zeitpunkt hinzu, als du getankt hast.“ Wird der Beleg zuerst gelesen, sagt der Bildschirm: „Füge jetzt noch ein Foto des Tachos hinzu.“
+5. Sobald beide da sind, erscheinen Felder mit dem, was gelesen wurde. Die Felder sind das Datum des Tankvorgangs, der Kilometerstand, die getankte Menge, der Geldbetrag, der Preis für jeden Liter, die Art des Tankvorgangs (ob der Tank vollständig gefüllt wurde) und eine Anmerkung. Nur was gelesen werden konnte, wird ausgefüllt, und alles lässt sich berichtigen.
+6. Mit nur einem Foto bringt „Nur damit aufzeichnen“ das, was gelesen werden konnte, in die Felder, sodass es aufgezeichnet werden kann.
+7. Wo das Lesen nicht sicher ist, wird nichts auf Verdacht entschieden; die Person wird noch einmal gefragt. Schlägt das Lesen eines Fotos fehl, bleiben die Werte des anderen erhalten.
+
+Derselbe Ablauf gilt, wenn Fotos im Chat eintreffen. Ob eines den Tacho oder den Beleg zeigt, wird beurteilt, das fehlende wird erbeten, und sobald beide da sind, wird das Ergebnis bestätigt und aufgezeichnet.
+
+Gutes Beispiel: Zwei Fotos weiterzugeben genügt, damit das Fahrzeug erkannt wird, der Kraftstoffverbrauch erscheint und die Wartungshinweise auf dem Bildschirm dieses Fahrzeugs erscheinen.
+Karges Beispiel: Auswahlfelder für „Foto des Belegs“ und „Foto des Tachos“ sind von Anfang an aufgereiht, jedes leere Eingabefeld ist zu sehen, und Sortieren und Tippen fallen der Person zu, die es nutzt.
+
+## 4. Erkennen, welches Fahrzeug es ist
+
+Wird der Kilometerstand aus einem Foto bekannt, wird erkannt, zu welchem Fahrzeug er gehört. Die Hinweise lauten in der Reihenfolge ihrer Stärke wie folgt.
+
+1. Die Nähe zum Kilometerstand in der vorangegangenen Aufzeichnung und die Frage, ob die Zunahme sinnvoll ist.
+2. Die Größe der getankten Menge. Ein Motorrad nimmt wenig; ein Auto nimmt viel.
+3. Das Aussehen des Tachos.
+
+Stimmen die Hinweise überein, wird der Tankvorgang ohne Nachfrage bei diesem Fahrzeug aufgezeichnet, der Kraftstoffverbrauch wird ausgerechnet, der Bildschirm wechselt zu diesem Fahrzeug, und seine Wartungshinweise werden gezeigt. Eine Frage wird nur gestellt, wenn die Lage wirklich unklar ist — zum Beispiel, wenn zwei Fahrzeuge nahe Kilometerstände haben oder wenn das Foto nicht gelesen werden kann.
+
+Passt kein Fahrzeug, wird die Person gefragt, ob es ein neues Fahrzeug ist. Wenn ja, wird sie nach seinem Namen gefragt, und das Eintragen beginnt. Dieselbe Form gilt, wenn das Modell auf dem Foto von den bereits eingetragenen Modellen abweicht.
+
+Befindet sich die letzte Ziffer des Tachos mitten in der Drehung oder kann sie nicht gelesen werden, wird sie als 5 genommen. Kann sie gelesen werden, wird die gelesene Ziffer verwendet. Weder der Kraftstoffverbrauch noch die Wartungshinweise verändern sich durch diese letzte Ziffer, also wird sie niemals ohne Sicherheit festgelegt.
+
+## 5. Ein Fahrzeug eintragen und das Modell recherchieren
+
+Beim Eintragen wird, sobald nach dem Modell gefragt wurde, zuerst recherchiert, was dieses Modell hat, was es nicht hat und wann jedes Teil gewechselt werden muss. Das ist das Herz des Eintragens.
+
+- Das Handbuch des Herstellers wird zuerst recherchiert. Lässt es sich nicht finden, werden die Tatsachen aus Teileangeboten und Wartungsaufzeichnungen bestätigt.
+- Ein Teil, das nicht belegt werden kann, wird nicht als vorhanden angenommen; es wird entweder vorläufig eingeordnet oder die Person, die das Notizbuch nutzt, wird dazu gefragt. Zahlen aus einem anderen Baujahr oder einer anderen Generation werden niemals einfach so übernommen.
+- Die recherchierte Liste wird der Person gezeigt, die gefragt wird: „Sag mir, wenn es etwas gibt, das du nicht brauchst. Sag mir auch, wenn es etwas gibt, das du hinzugefügt haben möchtest.“ Die Liste wird in Ordnung gebracht und bestätigt, bevor irgendetwas beginnt. Die Liste wächst aus den Wartungsaufzeichnungen weiter; die erste Liste ist nicht die fertige Form.
+- Wenn das Modell nicht bestimmt werden kann, lassen sich Teile von Hand einrichten. Das Modell nicht bestimmen zu können, ist niemals ein Grund anzuhalten.
+- Beim Eintragen kann die Akzentfarbe für dieses Fahrzeug gewählt werden — die Farbe des Herstellers oder die Farbe der Karosserie.
+
+Ein Foto der Zulassungsbescheinigung darf der Eingang zum Eintragen sein. Gelesen werden nur das Modell, das Baujahr und die Typenbezeichnung; der Name, die Anschrift, die Fahrzeug-Identifizierungsnummer, das Kennzeichen und alles dieser Art werden nicht gespeichert. Das Foto selbst wird ebenfalls nicht gespeichert.
+
+Gutes Beispiel: Das Modell wird erfragt und recherchiert, und die Liste wird mit Worten wie „Dieses Modell hat keinen Ölfilter. Es hat zwei Luftfilter“ gezeigt, und nach dem, was nicht gebraucht wird, und dem, was gewünscht ist, wird gefragt, bevor die Liste bestätigt wird.
+Karges Beispiel: Dieselbe Liste von Teilen wird auf jedes Modell angewendet, und Wechselzeitpunkte werden selbst für Teile gezählt, die gar nicht vorhanden sind.
+
+## 6. Die Wartung zählen (bestätigt und vorläufig)
+
+Für die Wartung gibt es nur zwei Zustände: bestätigt und vorläufig.
+
+- Bestätigt: Das Datum und der Kilometerstand der vorangegangenen Wartung sind bekannt.
+- Vorläufig: Sie sind nicht bekannt, und die Zählung läuft ab dem Tag des Eintragens.
+
+Bei einem neu gekauften Fahrzeug wird jedes Teil ab dem Tag der Auslieferung als bestätigt gezählt. Bei einem gebrauchten Fahrzeug beginnt die Zählung vorläufig ab dem Tag des Eintragens. Es wird niemals so behandelt, als wäre die Wartung gerade erst gemacht worden. Die Zählung beginnt im Hintergrund immer. Die Form, in der niemals eine Mitteilung erscheint, wie viele zehntausend Kilometer auch ohne Wartung vergehen, ist nicht erlaubt.
+
+- Bei einem vorläufigen Teil erscheint eine frühe Bitte um Bestätigung, wenn seine Zeit näher rückt. Trifft eine Wartungsaufzeichnung oder ein Foto ein, wird allein dieses Teil bestätigt.
+- Geht der wirkliche Wechselzeitpunkt vorüber, solange ein Teil noch vorläufig ist, fällt die Warnung ernst aus. Sie wird niemals still übersehen.
+- Auch ein bestätigtes Teil wird angekündigt, wenn seine Zeit näher rückt, und stark angekündigt, sobald seine Zeit vorüber ist. Je weiter die überfällige Strecke wächst, desto stärker werden die Worte.
+- Wenn eine Wartungsaufzeichnung eingetragen wird, wird um ein Foto des Tachos in diesem Augenblick gebeten. Auf diese Weise werden die vorläufigen Teile eines gebrauchten Fahrzeugs Aufzeichnung für Aufzeichnung bestätigt.
+- Der Wechselzeitpunkt wird nach dem beurteilt, was zuerst kommt: Strecke oder Zeitspanne.
+
+Beispiele für Teile lauten wie folgt. Auto und Motorrad gemeinsam sind Motoröl, Ölfilter, Kühlflüssigkeit, Bremsflüssigkeit, Luftfilter, Zündkerze, Reifen und Batterie. Nur zum Auto gehören Getriebeöl, Innenraumfilter, Öl des Differentials und Dinge dieser Art. Nur zum Motorrad gehören Kette, Antriebsriemen und Dinge dieser Art. Was ein Modell hat, was es nicht hat und wann jedes Teil fällig ist, unterscheidet sich von Modell zu Modell. Entschieden wird das durch die Recherche in Kapitel 5.
+
+Reifen werden für vorn und hinten getrennt geführt, weil sich bei einem Roller der hintere früher abnutzt und weil beim Auto die Plätze getauscht werden. Die Beurteilung ruht auf der verbleibenden Profiltiefe, der Anzahl der Jahre in Gebrauch und der zurückgelegten Strecke. Ein Foto der Herstellungswoche und des Herstellungsjahres an der Seite des Reifens und des Profils ist hilfreich. Die Prüfung des Luftdrucks wird beim Tanken in Erinnerung gerufen, weil der Luftdruck Monat für Monat sinkt und sich auch auf den Kraftstoffverbrauch auswirkt.
+
+## 7. Mitteilungen im Hauptchat
+
+Wenn die Zeit kommt, erfährt die Person davon nicht nur auf dem Bildschirm, sondern auch im Hauptchat.
+
+- Einen Space zu bestreifen ist unbedingt verboten. Die Eingaben und der Zustand in einem Space werden niemals dadurch aufgegriffen, dass man in zeitlichen Abständen nachsehen geht. Eine Mitteilung hat die Form, in der die Serverseite des Space im Augenblick des Vorgangs selbst Arbeit in Gang setzt. Die Beurteilung geschieht in dem Augenblick, in dem sich eine Aufzeichnung verändert: wenn eine Tankaufzeichnung hinzugefügt wird, wenn eine Wartungsaufzeichnung hinzugefügt wird, wenn ein Fahrzeug eingetragen wird, wenn der Kilometerstand durch das Lesen eines Fotos bekannt wird, und in Augenblicken dieser Art.
+- Es gibt drei Stufen der Mitteilung: wenn die Zeit näher rückt (innerhalb von 500 Kilometern vom Richtwert oder innerhalb von 30 Tagen davon), wenn die Zeit vorüber ist, und die ernste Warnung, wenn die Zeit vorüber ist, solange das Teil noch vorläufig ist.
+- Ein vorläufiges Teil wird, wenn seine Zeit näher rückt, als Bitte um Bestätigung angekündigt. Geht der wirkliche Wechselzeitpunkt vorüber, ohne dass eine Aufzeichnung eintrifft, fällt die Warnung ernst aus.
+- Für dasselbe Fahrzeug, dasselbe Teil, dieselbe Stufe und denselben Richtwert wird die Mitteilung nicht immer wieder gegeben. Eine Aufzeichnung dessen, was angekündigt wurde, wird auf der Serverseite aufbewahrt und für die Beurteilung verwendet. Trifft eine Wartungsaufzeichnung ein und rückt der Richtwert zum nächsten weiter, wird der neue Richtwert von Neuem angekündigt.
+- Das Ziel der Mitteilung ist der Hauptchat dieser Person. Die Anordnung hat niemals die Kennung einer bestimmten Person fest in sich eingebaut. Das Ziel wird entweder als Einstellung gehalten oder der Arbeit übergeben, die in Gang gesetzt wird.
+- Die Worte einer Mitteilung enthalten den Namen des Fahrzeugs, den Namen des Teils, wie viele Kilometer oder Tage noch bleiben, oder, wenn die Zeit vorüber ist, um wie viele Kilometer oder Tage sie vorüber ist, und ob das Teil vorläufig oder bestätigt ist. Es werden keine Abkürzungen verwendet. Die Namen der Teile erscheinen in alltäglichen Worten.
+- Bei einem Teil, dessen Zeitpunkt durch ein Datum bestimmt ist, wird die näher rückende Zeit im Augenblick des Vorgangs angekündigt, und die Arbeit, die in Gang gesetzt wird, bereitet auch eine Mitteilung für den Richtwert-Tag selbst vor, sodass sie an diesem Tag ebenfalls angekündigt werden kann. Das wird niemals zu einer Streife gemacht.
+
+Gutes Beispiel: „Das Motoröl an deinem Roller ist 120 Kilometer über seinen Wechselzeitpunkt hinaus. Der Richtwert lag bei 12.000 Kilometern“ wird einmal angekündigt und nicht wiederholt, bis sich die Stufe verändert.
+Karges Beispiel: Dieselbe Mitteilung wird jedes Mal geschickt, wenn der Bildschirm geöffnet wird, oder sie wird durch eine Streife aufgegriffen, die in zeitlichen Abständen nachsehen geht.
+
+## 8. Sprachen, Einheiten und Währung
+
+- Es gibt neun Sprachen: Japanisch, Englisch, Deutsch, Spanisch, Französisch, Italienisch, Koreanisch, vereinfachtes Chinesisch und traditionelles Chinesisch. Die Namen lauten wie zu Beginn angegeben.
+- Die gewählte Sprache wird auf der Serverseite sich gemerkt. Sie bleibt dieselbe, wenn die Person weggeht und zurückkommt, wenn der Bildschirm erneut geöffnet wird und auf einem anderen Gerät.
+- Die Namen der Teile erscheinen in den alltäglichen Worten des jeweiligen Landes. Auf Deutsch lauten sie Luftfilter, Ölfilter, Innenraumfilter, Zündkerze, Bremsflüssigkeit, Kühlflüssigkeit, Batterie, Kette und Antriebsriemen. Sie werden niemals durch erfundene Umschreibungen ersetzt. Es werden keine Abkürzungen verwendet.
+- Die Schreibweise von Daten und Zahlen folgt dem Land. Eine Anmerkung, die von der Person geschrieben wurde, die das Notizbuch nutzt, wird genau so aufbewahrt, wie sie geschrieben wurde.
+- Die Einheiten für Strecke und Menge (Kilometer und Meilen, Liter und Gallonen) und das Währungszeichen lassen sich an das Land anpassen. Gespeicherte Werte werden einheitlich in Kilometern und Litern gehalten, und die Veränderung geschieht in der Anzeige.
+- Die Art, den Kraftstoffverbrauch auszudrücken, folgt der Form des Landes: zum Beispiel Kilometer für jeden Liter, Liter für jeweils 100 Kilometer oder Meilen für jede Gallone.
+- Die Anmerkungen aus dem Lesen von Fotos und die für ein Modell recherchierte Liste von Teilen erscheinen ebenfalls in der gewählten Sprache.
+- Die Unterlagen in jeder Sprache werden in feiner Einzelheit und in derselben Güte geschrieben. Die japanischen Beispiele werden nicht einfach so übersetzt, wie sie dastehen; auch die Wendungen, die dem jeweiligen Land eigen sind, werden berücksichtigt.
+
+## 9. Aufzeichnungen und Berechnungen
+
+- Eine Tankaufzeichnung hält das Datum, den Kilometerstand, die Menge, den Geldbetrag, den Preis für jeden Liter, ob der Tank vollständig gefüllt wurde, eine Anmerkung und die Fotos des Belegs und des Tachos.
+- Der Kraftstoffverbrauch wird über die Strecke zwischen zwei Tankvorgängen mit vollem Tank ausgerechnet. Die Menge eines Tankvorgangs, bei dem nicht vollgetankt wurde, wird zum nächsten Volltanken hinübergenommen.
+- Eine Wartungsaufzeichnung hält das Datum, den Kilometerstand, was gemacht wurde, den Geldbetrag und ein Foto. Eine Aufzeichnung, die ein Teil nennt, macht die Mitteilung für dieses Teil bestätigt, und die Zählung für dieses Teil beginnt von dieser Aufzeichnung an von Neuem.
+- Aufzeichnungen lassen sich berichtigen und löschen. Das Löschen eines Fahrzeugs ist so angelegt, dass vor dem Löschen von irgendetwas klar ist, dass die Aufzeichnungen dieses Fahrzeugs mit ihm verschwinden.
+- Material, das zur Prüfung verwendet wird, wie Probeaufzeichnungen, wird im wirklichen Werk nicht zurückgelassen. Ist die Prüfung beendet, wird es an Ort und Stelle gelöscht.
+- Persönliche Aufzeichnungen werden nur im Space dieser Person aufbewahrt. Keine persönlichen Aufzeichnungen, geheimen Werte oder Prüfmaterialien kommen in das verteilte Paket.
+
+## 10. Wie es gebaut wird, mit einer Abstimmung bei jedem Schritt
+
+Die Art, wie die bauende Seite vorgeht, hat die folgende Form.
+
+1. Die Unterlagen lesen.
+2. Erklären, was das Werkzeug tut, in Worten, denen die Person folgen kann, die es nutzt.
+3. Die ersten Fragen stellen (Sprache und Land, das Modell des Fahrzeugs, ob es neu oder gebraucht gekauft wurde, und der gegenwärtige Kilometerstand) und die Antworten entgegennehmen.
+4. Das Modell recherchieren, die Liste zeigen, fragen, was nicht gebraucht wird und was gewünscht ist, und die Liste bestätigen.
+5. Es bauen und sich dabei bei jedem Schritt abstimmen.
+6. Sobald es gebaut ist, es mit den enthaltenen Referenzbildern vergleichen und alles in Ordnung bringen, was nicht übereinstimmt.
+7. Der Person berichten, was gebaut wurde und was in Ordnung gebracht wurde.
+
+Wie mit Aktualisierungen umgegangen wird, wird einmal gefragt, zum Zeitpunkt des ersten Einrichtens: „Wenn eine neue Fassung erscheint, darf sie ohne Nachfrage bei jedem Mal selbsttätig eingespielt werden?“ Lautet die Antwort ja, werden spätere Aktualisierungen ohne Nachfrage eingespielt, mit einer Mitteilung bei jedem Abschluss; lautet die Antwort nein, wird die Person jedes Mal gefragt. So oder so lässt sich die Entscheidung hinterher ändern.
+
+Geheime Werte werden nur in den Einstellungen auf der Serverseite des gebauten Bildschirms aufbewahrt. Werte werden niemals in Gespräche, Protokolle oder Unterlagen geschrieben. Jede Anordnung, die sich von selbst bewegt, wird offen ausgeschrieben, ohne ihre Bedingungen zu verbergen, in einer Form, die die Person verändern kann, die sie nutzt.
+
+Wenn das wirkliche Werk nicht gebaut werden kann, wird es nicht mit etwas anderem überdeckt, das nur so tut, als funktionierte es. Die Arbeit hält an, und die Angelegenheit wird besprochen.
+
+## 11. Zu den Referenzbildern
+
+Die Referenzbilder befinden sich unter `../../../docs/reference/`. Sie sind Muster, die so angelegt sind, dass keine persönliche Aufzeichnung erkannt werden kann. Sie bestehen, damit die Anordnung des Bildschirms, die Farben, der Ort der Schaltfläche für Fotos und die Form des Eingangs für Fotos verglichen werden können. Die Zahlen und die Namen der Fahrzeuge sind die eines Musters, keine wirklichen Aufzeichnungen.
+
+Die Vereinbarung über Vergrößern und Verkleinern: Die Anordnung eines Fahrzeugs auf jedem Bildschirm fällt auf einem Smartphone oder auf einem breiten Bildschirm nicht auseinander. Die Beziehung zwischen den Reitern, dem Kilometerstand, dem Kraftstoffverbrauch, der nächsten Wartungsaufgabe und der Schaltfläche für Fotos bleibt bestehen. Die Schaltfläche für Fotos bleibt am selben Ort, darunter.
