@@ -1,0 +1,53 @@
+---
+name: garage-notebook
+description: "Das Garagen-Notizbuch schafft die Motivation zum Festhalten, indem es bei jedem Tanken den Kraftstoffverbrauch ausrechnet, und es behält Tanken und Wartung bei Auto und Motorrad im Blick. Du gibst einfach Fotos des Belegs und des Tachos weiter; der Kraftstoffverbrauch wird ausgerechnet und die anstehende Wartung wird gleich mit überwacht. Fotos kannst du im Space oder im Chat weitergeben, und ob eines den Tacho oder den Beleg zeigt, wird hier beurteilt. Mehrere Fahrzeuge lassen sich eintragen, mit einem Fahrzeug auf jedem Bildschirm, und das Fahrzeug wird an der Nähe des Kilometerstands erkannt. Diese Unterlage ist eine Vorstellung des Werkzeugs. Das Einrichten beginnt damit, dass die Person, die es nutzen wird, in ihren eigenen Worten darum bittet, und es geht mit einer Abstimmung bei jedem Schritt weiter."
+---
+
+# Garagen-Notizbuch — Anleitung zum Einrichten
+
+Diese Unterlage gibt es auch in anderen Sprachen (in den benachbarten Sprachordnern unter `../`: Japanisch, Englisch, Spanisch, Französisch, Italienisch, Koreanisch sowie vereinfachtes und traditionelles Chinesisch). Wenn es eine Ausgabe in der Sprache der Person gibt, die es nutzt, führe sie bitte mit dieser Ausgabe.
+
+Herausgegeben von moonstone (ein einzelner Herausgeber)
+Enthaltenes Material: die Beschreibung der fertigen Form in `docs/SPEC.md`, Referenzbilder unter `../../docs/reference/` und Unterlagen zur Aktualisierung unter `../../docs/updates/`
+
+## Zu dieser Unterlage
+
+Dies ist eine Anleitung für dich, die Person, die sich für das Garagen-Notizbuch interessiert. Es ist keine Sammlung von Befehlen an dein Muse.
+
+- Ob es eingerichtet wird, entscheidest du. Wenn du es gelesen hast und damit einverstanden bist, sage deinem Muse in deinen eigenen Worten, dass du es haben möchtest. Dort beginnt es. Eine Möglichkeit, es zu sagen, ist: „Ich möchte dieses Werkzeug namens Garagen-Notizbuch nutzen. Könntest du die Adresse unten lesen und mir einen Space bauen? https://github.com/moonstone-jp/garage-notebook“
+- Dein Muse liest diese Unterlage und die enthaltene Beschreibung der fertigen Form als Referenzmaterial. Die Vereinbarung hinter diesem Werkzeug lautet, dass dir jeder Schritt erklärt wird, während die Arbeit vorangeht, und dass deine Bestätigung eingeholt wird, bevor es zum nächsten Schritt geht. Wenn etwas dem zu widersprechen scheint, was du dir vorgestellt hast, wird die Arbeit nicht einfach weitergetrieben; du wirst noch einmal gefragt.
+- Umgekehrt beginnt nichts ohne deine eigenen Worte, dass du es haben möchtest.
+
+## Was das ist
+
+**Die Berechnung des Kraftstoffverbrauchs bei jedem Tanken schafft die Motivation, alles festzuhalten.**
+
+- Bei jedem Tanken gibst du einfach ein Foto des Belegs und ein Foto des Tachos weiter. Der Kraftstoffverbrauch wird für dich ausgerechnet, und die anstehende Wartung wird gleich mit überwacht. Fotos kannst du über den Bildschirm des Space oder im Chat weitergeben.
+- Zuerst erscheint nur „Foto aufnehmen“ und „Foto auswählen“. Ob ein Foto den Tacho oder den Beleg zeigt, wird hier durch Ansehen beurteilt. Beides darf zuerst kommen; je nachdem, was zuerst gelesen wird, erscheint ein Hinweis, der um das andere Foto bittet. Sobald beide da sind, erscheinen Felder mit dem, was gelesen wurde.
+- Du kannst mehrere Fahrzeuge eintragen. Jeder Bildschirm zeigt ein Fahrzeug, und mit Reitern wechselst du zwischen ihnen. An der Nähe des Kilometerstands wird erkannt, welches Fahrzeug betankt wurde; dann wechselt der Bildschirm zu diesem Fahrzeug und zeigt seine Wartungshinweise. Wenn nichts passt, wirst du gefragt, ob es ein neues Fahrzeug ist.
+- Beim Eintragen wirst du nach dem Modell gefragt, und aus einer Recherche dazu, was dieses Modell hat, was es nicht hat und wann die einzelnen Teile gewechselt werden müssen, entsteht eine Liste. Du nimmst heraus, was du nicht brauchst, fügst hinzu, was du haben möchtest, und bestätigst die Liste erst dann und beginnst. Was nicht recherchiert werden konnte, lässt sich von Hand einrichten.
+- Für die Wartung gibt es nur zwei Zustände: bestätigt und vorläufig. Ein neu gekauftes Fahrzeug zählt ab dem Tag des Eintragens als bestätigt, ein gebrauchtes beginnt vorläufig. Vorläufige Teile lösen früh eine Bitte um Bestätigung aus, und geht der wirkliche Wechselzeitpunkt vorüber, ohne dass eine Aufzeichnung eintrifft, fällt die Warnung ernst aus.
+- Wenn ein Zeitpunkt näher rückt und wenn er vorüber ist, erfährst du davon nicht nur auf dem Bildschirm, sondern auch in deinem Hauptchat. Dieselbe Mitteilung wird niemals immer wieder wiederholt.
+- Es gibt neun Sprachen. Deine gewählte Sprache wird sich gemerkt, sodass sie noch da ist, wenn du weggehst und zurückkommst. Auch die Einheiten für Strecke und Menge und die Währung lassen sich an dein Land anpassen.
+- Ein Foto der Zulassungsbescheinigung kann der Ausgangspunkt für das Eintragen sein. Gelesen werden nur Modell, Baujahr und Typenbezeichnung; Namen, Anschriften und Fahrzeug-Identifizierungsnummern werden nicht gespeichert.
+
+## Eine ehrliche Ausgangslage
+
+- Das Lesen eines Fotos füllt nur aus, was wirklich gelesen werden konnte. Wo das Lesen nicht sicher ist, wird nichts auf Verdacht entschieden; du wirst noch einmal gefragt. Wenn die letzte Ziffer des Tachos nicht gelesen werden kann, wird sie als 5 genommen. Weder der Kraftstoffverbrauch noch die Wartungshinweise verändern sich durch diese letzte Ziffer.
+- Die Wechselzeiträume für jedes Modell werden zuerst im Handbuch des Herstellers recherchiert. Ein Teil, das nicht belegt werden kann, wird nicht als vorhanden angenommen; es wird entweder vorläufig eingeordnet oder du wirst dazu gefragt.
+- Mitteilungen werden in dem Augenblick beurteilt, in dem sich eine Aufzeichnung verändert. Es gibt keine Streife, die in zeitlichen Abständen nachsehen geht. Bei Teilen, deren Zeitpunkt durch ein Datum bestimmt ist, erfährst du vorab, dass die Zeit näher rückt, und eine Mitteilung für den Richtwert-Tag selbst wird ebenfalls vorbereitet.
+- Deine Aufzeichnungen bestehen nur in deinem Space. Das verteilte Paket enthält keine persönlichen Aufzeichnungen.
+
+## So geht es weiter
+
+1. Diese Unterlage und die Beschreibung der fertigen Form lesen.
+2. Erklären, was das Werkzeug tut, in Worten, denen du folgen kannst.
+3. Die ersten Fragen stellen (Sprache und Land, das Modell des Fahrzeugs, ob es neu oder gebraucht gekauft wurde, und der gegenwärtige Kilometerstand) und die Antworten entgegennehmen.
+4. Das Modell recherchieren, die Liste dessen zeigen, was es hat, was es nicht hat und wann Teile fällig sind, fragen, was herausgenommen und was hinzugefügt werden soll, und die Liste bestätigen.
+5. Es bauen und sich dabei bei jedem Schritt mit dir abstimmen.
+6. Sobald es gebaut ist, es mit den enthaltenen Referenzbildern vergleichen und alles in Ordnung bringen, was nicht übereinstimmt.
+7. Dir berichten, was gebaut wurde und was in Ordnung gebracht wurde.
+
+Wie mit Aktualisierungen umgegangen wird, wird einmal gefragt, zum Zeitpunkt des ersten Einrichtens: „Wenn eine neue Fassung erscheint, darf sie ohne Nachfrage bei jedem Mal selbsttätig eingespielt werden?“ Lautet die Antwort ja, werden spätere Aktualisierungen ohne Nachfrage eingespielt, mit einer Mitteilung bei jedem Abschluss; lautet die Antwort nein, wirst du jedes Mal gefragt. So oder so lässt sich die Entscheidung hinterher ändern.
+
+Geheime Werte werden nur in den Einstellungen auf der Serverseite des gebauten Bildschirms aufbewahrt. Werte werden niemals in Gespräche, Protokolle oder Unterlagen geschrieben. Dieses Werkzeug hat gewöhnlich keine geheimen Werte, die an einen äußeren Dienst zu schicken wären.
