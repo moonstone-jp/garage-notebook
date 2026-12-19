@@ -14,6 +14,7 @@ You can register more than one vehicle. Each screen shows one vehicle, and you s
 - There are nine languages: Japanese, English, German, Spanish, French, Italian, Korean, Simplified Chinese, and Traditional Chinese. Your chosen language is remembered, so it is still there when you leave and come back. Units for distance and volume, and the currency, can also be set to suit your country.
 - Part names appear in the everyday words of each country. In English that means air filter, oil filter, cabin air filter, spark plug, brake fluid, coolant, battery, chain, and drive belt.
 - A photograph of the vehicle registration document can serve as the starting point for registration. Only the model, the year, and the type designation are read; names, addresses, and vehicle identification numbers are not stored.
+- Photographs of the receipt and the meter are read, recorded, and then discarded; they are not stored. All that remains is the data: the date, the odometer reading, the volume, the amount of money, the price for each litre, whether the tank was filled completely, a note, and what maintenance was done. Photographs are not shown in the history, and there is no way to attach a photograph to a record afterwards. Before a photograph is sent, it is reduced so that its long side is at most 1280 pixels, and photographs are read one at a time.
 
 Your screen is built as a Space in Muse. Your Garage Notebook simply joins the Muse you already use, so there is no separate application to install.
 

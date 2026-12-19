@@ -45,7 +45,10 @@ La entrada de fotos de la pantalla sigue este flujo:
 4. Si primero se lee el cuentakilómetros, se muestra «Solo falta la foto del recibo de cuando echaste gasolina». Si primero se lee el recibo, se muestra «Solo falta la foto del cuentakilómetros».
 5. Cuando están las dos, se muestran los campos con el resultado de la lectura. Los campos son la fecha del repostaje, el kilometraje, la cantidad repostada, el importe, el precio por unidad, el tipo de repostaje (si se llenó el depósito o no) y las notas. Solo se rellena lo que se ha podido leer, en una forma que se pueda corregir.
 6. Aunque solo haya una foto, desde «Registrar solo con esto» se puede mostrar en los campos lo que se ha podido leer y registrarlo.
-7. Donde la lectura no ofrece seguridad, no se decide por cuenta propia: se vuelve a preguntar. Aunque falle la lectura de una de las fotos, se conserva el valor de la otra.
+7. Si se pulsa «Vale» solo con una foto del cuentakilómetros, no convertirla en un registro de repostaje. Preguntar «¿Mantenimiento?» y después qué se ha hecho. Guardar el mantenimiento descrito como registro de mantenimiento junto con el kilometraje y la fecha. Por ejemplo, la presión de los neumáticos delantero y trasero en kilopascales, o que se cambió el aceite del motor, tal como se describa; si se puede identificar la pieza, usarlo para reiniciar su cuenta. Nunca mezclarlo con los registros de repostaje.
+8. Donde la lectura no ofrece seguridad, no se decide por cuenta propia: se vuelve a preguntar. Aunque falle la lectura de una de las fotos, se conserva el valor de la otra.
+
+Antes de enviar una foto, reducirla hasta que su lado largo mida como máximo 1280 píxeles. Leer las fotos de una en una. Intentar la reducción de dos maneras distintas. Si ambas fallan, no enviar la foto original, que es grande; mostrar en ese mismo momento una indicación para poder seguir con el registro escribiendo los valores a mano. Aunque una foto falle, conservar los valores leídos de la otra. Las fotos del recibo y del cuentakilómetros se leen, se registran y después se desechan; no se guardan. Solo quedan los datos: la fecha, el kilometraje, la cantidad, el importe, el precio por unidad, si se llenó el depósito o no, las notas y el mantenimiento realizado. Esto es porque, si las fotos se guardaran, al abrir la pantalla se cargarían todas y el arranque se volvería lento.
 
 Cuando una foto llega por el chat, se sigue el mismo flujo: se comprueba si es del cuentakilómetros o del recibo, se pide la que falta y, cuando están las dos, se confirma y se registra.
 
@@ -128,9 +131,10 @@ Ejemplo pobre: enviar el mismo aviso cada vez que se abre la pantalla, o recoger
 
 ## 9. Registros y cálculos
 
-- Un registro de repostaje guarda la fecha, el kilometraje, la cantidad, el importe, el precio por unidad, si se llenó el depósito o no, las notas y las fotos del recibo y del cuentakilómetros.
+- Un registro de repostaje guarda la fecha, el kilometraje, la cantidad, el importe, el precio por unidad, si se llenó el depósito o no y las notas. No incluye las fotos del recibo y del cuentakilómetros: una vez leída y registrada, la foto se desecha y no se guarda, y solo quedan estos datos.
 - El consumo se calcula en los tramos entre repostajes con el depósito lleno. La cantidad de un repostaje que no llena el depósito se traslada al siguiente repostaje con el depósito lleno.
-- Un registro de mantenimiento guarda la fecha, el kilometraje, el contenido, el importe y una foto. Un registro que indica una pieza hace confirmado el aviso de esa pieza y vuelve a contar desde ese registro.
+- Un registro de mantenimiento guarda la fecha, el kilometraje, el contenido y el importe. No incluye una foto del cuentakilómetros ni nada parecido: una vez leída y registrada, la foto se desecha y no se guarda. Un registro que indica una pieza hace confirmado el aviso de esa pieza y vuelve a contar desde ese registro.
+- En el historial no se muestran fotos, y tampoco hay ninguna entrada para añadir una foto a un registro después. Cuando una actualización lleva una instalación existente a esta forma, se borran las fotos que ya estuvieran guardadas dentro. Los registros en sí no se borran.
 - Los registros se pueden corregir y eliminar. Al eliminar un vehículo, antes de borrarlo se muestra de forma clara que también desaparecen los registros de ese vehículo.
 - Los materiales de prueba, como registros de ensayo, no se dejan en el uso real. Cuando termina la comprobación, se borran en ese momento.
 - Los registros personales se guardan solo dentro del espacio de esa persona. En el material distribuido no se incluyen registros personales, valores secretos ni materiales de prueba.

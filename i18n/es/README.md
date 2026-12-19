@@ -14,6 +14,7 @@ Se pueden registrar varios vehículos. Cada pantalla muestra un solo vehículo y
 - Hay nueve idiomas: japonés, inglés, alemán, español, francés, italiano, coreano, chino simplificado y chino tradicional. El idioma elegido se recuerda y, aunque te vayas y vuelvas, sigue en ese idioma. Las unidades de distancia y de cantidad, y también la moneda, se pueden cambiar según el país.
 - Los nombres de las piezas se muestran con las palabras habituales de cada país. En español serían, por ejemplo, filtro de aire, filtro de aceite, filtro del habitáculo, bujía de encendido, líquido de frenos, líquido refrigerante, batería, cadena y correa de transmisión.
 - Una foto del permiso de circulación puede servir como punto de partida para el registro. Solo se leen el modelo, el año y la variante; el nombre, la dirección, el número de bastidor y otros datos parecidos no se guardan.
+- Las fotos del recibo y del cuentakilómetros se leen, se registran y después se desechan; no se guardan. Solo quedan los datos: la fecha, el kilometraje, la cantidad, el importe, el precio por unidad, si se llenó el depósito o no, las notas y el mantenimiento realizado. En el historial no se muestran fotos, y tampoco hay ninguna entrada para añadir una foto a un registro después. Antes de enviar una foto, se reduce hasta que su lado largo mide como máximo 1280 píxeles, y las fotos se leen de una en una.
 
 Tu pantalla se crea como un espacio de Muse. Es como si tu Cuaderno del garaje se añadiera dentro de tu Muse de siempre. No hace falta instalar otra aplicación.
 

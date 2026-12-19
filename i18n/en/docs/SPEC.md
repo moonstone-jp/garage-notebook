@@ -45,7 +45,10 @@ The photograph entrance on the screen follows this flow.
 4. If the meter is read first, the screen says: "Now add a photograph of the receipt from when you filled up." If the receipt is read first, the screen says: "Now add a photograph of the meter."
 5. Once both are there, fields appear showing what was read. The fields are the date of the fill-up, the odometer reading, the volume filled, the amount of money, the price for each litre, the kind of fill-up (whether the tank was filled completely), and a note. Only what could be read is filled in, and everything can be corrected.
 6. With only one photograph, "Record with just this" brings what could be read into the fields so that it can be recorded.
-7. Where the reading is not confident, nothing is decided on a guess; the person is asked again. If reading one photograph fails, the values from the other are kept.
+7. If the person presses "OK" with only a meter photograph, do not make it a fuel record. Ask "Maintenance?" and then ask what was done. Keep the maintenance they describe as a service record together with the odometer reading and the date. For example, keep tyre pressures front and rear in kilopascals, or that the engine oil was changed, exactly as described; when the part can be identified, use it to restart that part's counting. Never mix this into the fuel records.
+8. Where the reading is not confident, nothing is decided on a guess; the person is asked again. If reading one photograph fails, the values from the other are kept.
+
+Before a photograph is sent, reduce it so that its long side is at most 1280 pixels. Read photographs one at a time. Try the reduction in two different ways. If both fail, do not send the original large photograph; show guidance on the spot so that the record can be continued by typing the values in by hand. Even if one photograph fails, keep the values read from the other. Photographs of the receipt and the meter are read, recorded, and then discarded; they are not stored. All that remains is the data: the date, the odometer reading, the volume, the amount of money, the price for each litre, whether the tank was filled completely, a note, and what maintenance was done. This is because keeping the photographs means they are all loaded when the screen opens, which makes it slow to start.
 
 The same flow applies when photographs arrive in chat. Whether one shows the meter or the receipt is judged, the missing one is asked for, and once both are there, the result is confirmed and recorded.
 
@@ -128,9 +131,10 @@ Thin example: the same notice is sent every time the screen is opened, or it is 
 
 ## 9. Records and calculations
 
-- A fuel record holds the date, the odometer reading, the volume, the amount of money, the price for each litre, whether the tank was filled completely, a note, and the photographs of the receipt and the meter.
+- A fuel record holds the date, the odometer reading, the volume, the amount of money, the price for each litre, whether the tank was filled completely, and a note. It does not include the photographs of the receipt and the meter: once a photograph has been read and recorded, it is discarded and not stored, and only this data remains.
 - Fuel consumption is worked out over the stretch between full-tank fill-ups. The volume of a fill-up that was not a full tank is carried over to the next full-tank fill-up.
-- A maintenance record holds the date, the odometer reading, what was done, the amount of money, and a photograph. A record that names a part makes the notice for that part confirmed, and counting for that part starts again from that record.
+- A maintenance record holds the date, the odometer reading, what was done, and the amount of money. It does not include a photograph of the meter or anything of that kind: once a photograph has been read and recorded, it is discarded and not stored. A record that names a part makes the notice for that part confirmed, and counting for that part starts again from that record.
+- Photographs are not shown in the history, and there is no entrance for attaching a photograph to a record afterwards. When an update brings an existing installation to this form, photographs already stored inside are deleted. The records themselves are not deleted.
 - Records can be corrected and deleted. Deleting a vehicle is arranged so that, before anything is deleted, it is clear that the records of that vehicle disappear along with it.
 - Material used for testing, such as trial records, is not left behind in the real thing. When checking is finished, it is deleted on the spot.
 - Personal records are kept only inside that person's Space. No personal records, secret values, or testing material go into the distributed package.
