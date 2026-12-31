@@ -151,16 +151,16 @@ Die Referenzbilder befinden sich unter `../../../docs/reference/`. Sie sind Must
 
 Die Vereinbarung über Vergrößern und Verkleinern: Die Anordnung eines Fahrzeugs auf jedem Bildschirm fällt auf einem Smartphone oder auf einem breiten Bildschirm nicht auseinander. Die Beziehung zwischen den Reitern, dem Kilometerstand, dem Kraftstoffverbrauch, der nächsten Wartungsaufgabe und der Schaltfläche für Fotos bleibt bestehen. Die Schaltfläche für Fotos bleibt am selben Ort, darunter.
 
-## 12. Das gemeinsame Kapitel und die Werte, die diesem Erzeugnis eigen sind
+## 12. Muse Lab Framework und die Werte, die diesem Erzeugnis eigen sind
 
-Dieses Erzeugnis folgt dem gemeinsamen Kapitel (`COMMON.md`, Fassung
-1.2.0). Die Fassung des Rahmenwerks, dem es folgt, ist 1.2.0.
-Wo das gemeinsame Kapitel und diese Beschreibung der fertigen Form
-einander widersprechen, geht das gemeinsame Kapitel vor. Die gemeinsame
+Dieses Erzeugnis folgt Muse Lab Framework (`COMMON.md`, Fassung
+1.2.1). Die Fassung des Rahmenwerks, dem es folgt, ist 1.2.1.
+Wo Muse Lab Framework und diese Beschreibung der fertigen Form
+einander widersprechen, geht Muse Lab Framework vor. Die gemeinsame
 Gestalt für Fassungen, die Prüfung der Fassung und die Aktualisierung,
 Fehler und das Tätigkeitsprotokoll, selbsttätige Fehlermitteilungen,
 Sprachen, das Einrichten, Daten, den Bildschirm und den Abgleich folgt
-dem gemeinsamen Kapitel. Hier werden nur die Werte geschrieben, die
+Muse Lab Framework. Hier werden nur die Werte geschrieben, die
 diesem Erzeugnis eigen sind.
 
 | Wert | Der Wert für das Garagen-Notizbuch |
@@ -169,8 +169,8 @@ diesem Erzeugnis eigen sind.
 | Adresse des Verteilungsortes | https://github.com/moonstone-jp/garage-notebook |
 | Ort, an dem die Fassung geprüft wird | `version.json` am Verteilungsort (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). Die kleinste unterstützte Fassung und wichtige Mitteilungen werden in der Mitteilung vom Betriebsserver entgegengenommen (der Name des Erzeugnisses ist `garage_notebook`) |
 | Der Kern des Erzeugnisses | Wissen zu lassen, wann die Wartung fällig ist. Die Berechnung des Kraftstoffverbrauchs ist die Motivation, die Aufzeichnung zu führen, und ist nicht der Kern |
-| Was zuerst gefragt wird | Sprache und Land, das Modell des Fahrzeugs, ob es neu oder gebraucht gekauft wurde, und der gegenwärtige Kilometerstand. Ob die Aktualisierung selbsttätig ist, wird einmal gefragt, wie im gemeinsamen Kapitel |
-| Was zum Einstellungsbildschirm hinzukommt | Sprache, Einheiten für Strecke und Menge und Währung. Die Grundlagen aus dem gemeinsamen Kapitel (selbsttätige Aktualisierung, eine Prüfung der Fassung von Hand und das Zeigen der Fassung) werden so gesetzt, wie sie sind |
+| Was zuerst gefragt wird | Sprache und Land, das Modell des Fahrzeugs, ob es neu oder gebraucht gekauft wurde, und der gegenwärtige Kilometerstand. Ob die Aktualisierung selbsttätig ist, wird einmal gefragt, wie im Muse Lab Framework |
+| Was zum Einstellungsbildschirm hinzukommt | Sprache, Einheiten für Strecke und Menge und Währung. Die Grundlagen aus Muse Lab Framework (selbsttätige Aktualisierung, eine Prüfung der Fassung von Hand und das Zeigen der Fassung) werden so gesetzt, wie sie sind |
 
 Die Worte auf dem Bildschirm für die Prüfung von Hand sind „Nach Updates suchen".
 | Gestalt der Daten, Obergrenze der Aufbewahrung, Art der Entnahme, Art der Beendigung der Nutzung | Kapitel 13 |
@@ -197,7 +197,7 @@ Die Worte auf dem Bildschirm für die Prüfung von Hand sind „Nach Updates suc
 
 ## 14. Liste der Vorgänge (Gründe als Code, Stufen, Bedingungen für den Erfolg, Obergrenzen der Wartezeit)
 
-Die gemeinsamen Codes folgen der Tabelle im gemeinsamen Kapitel, mit dem
+Die gemeinsamen Codes folgen der Tabelle in Muse Lab Framework, mit dem
 Namen des Erzeugnisses `garage_notebook` an den Anfang gesetzt. Die
 Vorgänge, die diesem Erzeugnis eigen sind, sind die folgenden. Von
 Erfolg wird erst gesprochen, nachdem die Antwort bestätigt worden ist.

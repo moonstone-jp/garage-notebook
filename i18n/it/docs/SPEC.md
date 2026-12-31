@@ -151,15 +151,15 @@ Le schermate di riferimento si trovano in [../../../docs/reference/](../../../do
 
 Regola per l'ingrandimento e la riduzione: la disposizione di una schermata per veicolo non deve rompersi né su un telefono intelligente né su una schermata larga. Si mantiene il rapporto di posizione tra schede, chilometraggio, consumo, prossima manutenzione e pulsante delle fotografie. Il pulsante delle fotografie sta in basso, nello stesso posto.
 
-## 12. Il capitolo comune e i valori propri del prodotto
+## 12. Muse Lab Framework e i valori propri del prodotto
 
-Questo prodotto segue il capitolo comune (`docs/COMMON.md`, versione 1.2.0).
-La versione del quadro di riferimento che segue è la 1.2.0.
-Se il capitolo comune e questa specifica non concordano, si segue il capitolo comune.
+Questo prodotto segue Muse Lab Framework (`docs/COMMON.md`, versione 1.2.1).
+La versione del quadro di riferimento che segue è la 1.2.1.
+Se Muse Lab Framework e questa specifica non concordano, si segue Muse Lab Framework.
 La forma comune della versione, della conferma della versione e
 dell'aggiornamento, degli errori e del registro di attività, dell'avviso
 automatico degli errori, delle più lingue, dell'installazione, dei dati,
-della schermata e del confronto è quella del capitolo comune.
+della schermata e del confronto è quella di Muse Lab Framework.
 Qui si scrivono soltanto i valori propri del prodotto.
 
 | Valore | Valore del Quaderno del garage |
@@ -168,8 +168,8 @@ Qui si scrivono soltanto i valori propri del prodotto.
 | Indirizzo del luogo di distribuzione | https://github.com/moonstone-jp/garage-notebook |
 | Dove si conferma la versione | Il `version.json` del luogo di distribuzione (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). La versione minima supportata e gli avvisi importanti si ricevono con l'avviso del server di gestione (il nome del prodotto è `garage_notebook`) |
 | Il nucleo del prodotto | Far sapere il momento della manutenzione. Il calcolo del consumo di carburante è la ragione per continuare a tenere il registro e non è il nucleo |
-| Che cosa chiedere per prima cosa | La lingua e il paese, il modello del veicolo, se è nuovo o usato, il chilometraggio attuale. Se fare l'aggiornamento automatico lo si chiede una sola volta, come nel capitolo comune |
-| Che cosa aggiungere alla schermata delle impostazioni | La lingua, le unità di distanza e di quantità, la valuta. La base del capitolo comune (aggiornamento automatico, conferma della versione a mano, indicazione della versione) si mette così com'è |
+| Che cosa chiedere per prima cosa | La lingua e il paese, il modello del veicolo, se è nuovo o usato, il chilometraggio attuale. Se fare l'aggiornamento automatico lo si chiede una sola volta, come nel Muse Lab Framework |
+| Che cosa aggiungere alla schermata delle impostazioni | La lingua, le unità di distanza e di quantità, la valuta. La base di Muse Lab Framework (aggiornamento automatico, conferma della versione a mano, indicazione della versione) si mette così com'è |
 
 Le parole sullo schermo per la conferma a mano sono «Cerca aggiornamenti».
 | Forma dei dati, limite di conservazione, come estrarli, come smettere | Capitolo 13 |
@@ -194,7 +194,7 @@ Le parole sullo schermo per la conferma a mano sono «Cerca aggiornamenti».
 
 ## 14. Elenco delle operazioni (codice del motivo, fase, condizione di riuscita, tempo massimo di attesa)
 
-I codici comuni sono quelli della tabella del capitolo comune, con il nome
+I codici comuni sono quelli della tabella di Muse Lab Framework, con il nome
 del prodotto `garage_notebook` davanti.
 Le operazioni proprie del prodotto sono le seguenti.
 La riuscita la si dice dopo aver confermato la risposta.

@@ -151,15 +151,14 @@ The reference screens are in `../../../docs/reference/`. They are samples arrang
 
 The agreement about enlarging and shrinking: the arrangement of one vehicle on each screen does not fall apart on a smartphone or on a wide screen. The relationship between the tabs, the odometer reading, the fuel consumption, the next maintenance task, and the photograph button is kept. The photograph button stays in the same place, below.
 
-## 12. The Common Chapter and the values specific to this product
+## 12. Muse Lab Framework and the values specific to this product
 
-This product follows the Common Chapter (`COMMON.md`, version 1.2.0).
-The version of the framework it follows is 1.2.0.
-Where the Common Chapter and this specification disagree, the Common
-Chapter prevails. The common form for versions, checking the version and
+This product follows Muse Lab Framework (`COMMON.md`, version 1.2.1).
+The version of the framework it follows is 1.2.1.
+Where Muse Lab Framework and this specification disagree, Muse Lab Framework prevails. The common form for versions, checking the version and
 updating, errors and the operation log, automatic error notices,
-languages, installation, data, the screen and checking follows the
-Common Chapter. Only the values specific to this product are written
+languages, installation, data, the screen and checking follows
+Muse Lab Framework. Only the values specific to this product are written
 here.
 
 | Value | The value for Garage Notebook |
@@ -168,8 +167,8 @@ here.
 | Address of the place of distribution | https://github.com/moonstone-jp/garage-notebook |
 | Where the version is checked | `version.json` at the place of distribution (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). The minimum supported version and important notices are received in the notice from the operating server (the product name is `garage_notebook`) |
 | The core of the product | Letting the owner know when maintenance is due. Working out fuel consumption is the motivation for keeping the record, and is not the core |
-| What is asked first | Language and country, the model of the vehicle, whether it was bought new or used, and the current odometer reading. Whether updating is automatic is asked once, as in the Common Chapter |
-| What is added to the settings screen | Language, units for distance and volume, and currency. The basics from the Common Chapter (automatic updating, a manual check of the version, and showing the version) are placed as they are |
+| What is asked first | Language and country, the model of the vehicle, whether it was bought new or used, and the current odometer reading. Whether updating is automatic is asked once, as in Muse Lab Framework |
+| What is added to the settings screen | Language, units for distance and volume, and currency. The basics from Muse Lab Framework (automatic updating, a manual check of the version, and showing the version) are placed as they are |
 
 The words on screen for the manual check are "Check for updates".
 | Shape of the data, upper limit on storage, how it is taken out, how use is ended | Chapter 13 |
@@ -193,7 +192,7 @@ The words on screen for the manual check are "Check for updates".
 
 ## 14. List of operations (reason codes, stages, conditions for success, upper limits on waiting time)
 
-The common codes follow the table in the Common Chapter, with the
+The common codes follow the table in Muse Lab Framework, with the
 product name `garage_notebook` placed at the front. The operations
 specific to this product are as follows. Success is spoken of only after
 the response has been confirmed.

@@ -49,10 +49,10 @@ Mettete l'intera cartella che contiene `SKILL.md` nel luogo in cui il vostro age
 |---|---|
 | `SKILL.md` | Punto di partenza per le persone: presentazione dello strumento e regole |
 | `docs/SPEC.md` | Specifica (descrizione della forma compiuta: schermata, ingresso delle fotografie, riconoscimento del veicolo, conteggio della manutenzione, forma degli avvisi, lingua e unità, procedimento per rifarlo e distribuirlo) |
-| `docs/COMMON.md` | Capitolo comune (testo uguale in tutti i prodotti: la forma comune della versione, dell'aggiornamento, degli errori, delle più lingue e altro) |
+| `docs/COMMON.md` | Muse Lab Framework (testo uguale in tutti i prodotti: la forma comune della versione, dell'aggiornamento, degli errori, delle più lingue e altro) |
 | `../../docs/reference/` | Schermate di riferimento (esempi dai quali non si riconoscono registrazioni personali) |
 | `../../docs/updates/` | Documenti di aggiornamento per ciascuna versione (la forma completa e attuale delle parti cambiate) |
-| `i18n/` | Versioni nelle varie lingue (punto di partenza, specifica, capitolo comune, documenti di aggiornamento) |
+| `i18n/` | Versioni nelle varie lingue (punto di partenza, specifica, Muse Lab Framework, documenti di aggiornamento) |
 | `version.json` | Versione attuale |
 | `CHANGELOG.md` | Registro delle modifiche |
 

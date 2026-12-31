@@ -49,10 +49,10 @@ Placez le dossier entier qui contient `SKILL.md` à l'endroit où votre agent ra
 |---|---|
 | `SKILL.md` | Entrée pour les personnes. Présentation de l'outil et ses règles |
 | `docs/SPEC.md` | Spécification (description de la forme terminée : écran, entrée des photos, détermination du véhicule, manière de compter l'entretien, forme des avis, langues et unités, et procédure pour le refaire et le distribuer) |
-| `docs/COMMON.md` | Chapitre commun (le même texte dans tous les produits : la forme commune pour les versions, les mises à jour, les erreurs, les langues et les choses semblables) |
+| `docs/COMMON.md` | Muse Lab Framework (le même texte dans tous les produits : la forme commune pour les versions, les mises à jour, les erreurs, les langues et les choses semblables) |
 | `../../docs/reference/` | Écrans de référence (exemples dans lesquels on ne distingue pas les enregistrements personnels) |
 | `../../docs/updates/` | Documents de mise à jour de chaque version (la forme complète et actuelle de la partie qui a changé) |
-| `../` | Versions dans chaque langue (entrée, spécification, chapitre commun et documents de mise à jour) |
+| `../` | Versions dans chaque langue (entrée, spécification, Muse Lab Framework et documents de mise à jour) |
 | `../../version.json` | Version actuelle |
 | `../../CHANGELOG.md` | Historique des changements |
 

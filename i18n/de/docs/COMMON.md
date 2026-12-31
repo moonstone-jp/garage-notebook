@@ -1,6 +1,6 @@
-# Gemeinsames Kapitel
+# Muse Lab Framework
 
-Fassung des gemeinsamen Kapitels: 1.2.0
+Fassung von Muse Lab Framework: 1.2.1
 
 Diese Unterlage beschreibt die fertige Form, die allen Erzeugnissen
 gemeinsam ist. Der Space, den das Muse der empfangenden Person baut,
@@ -429,7 +429,7 @@ Beschreibung der fertigen Form hinzugefügt.
    - Das tatsächliche Ergebnis: der Wortlaut auf dem Bildschirm, der
      Grundcode und die Stufe, genau so, wie sie sind, wenn vorhanden.
    - Was versucht wurde: die versuchte Methode und ihr Ergebnis. Ist bekannt,
-     welche Stelle der Spezifikation oder des gemeinsamen Kapitels unsicher
+     welche Stelle der Spezifikation oder von Muse Lab Framework unsicher
      gemacht hat, wird auch diese Kapitelnummer geschrieben.
    Keine persönlichen Angaben, keinen Namen oder keine Anschrift des
    Besitzers, keine Inhalte von Aufzeichnungen, keine Fotos und keine
@@ -441,7 +441,7 @@ Beschreibung der fertigen Form hinzugefügt.
    Die eine Sache, bei der ich feststecke: Ich weiß nicht, wo die Fassung auf dem Einstellungsbildschirm gezeigt wird.
    Erwartetes Ergebnis: Die Fassung sollte unten auf dem Einstellungsbildschirm erscheinen.
    Tatsächliches Ergebnis: Der Einstellungsbildschirm öffnet sich, aber es gibt keine Fassungsanzeige.
-   Was ich versucht habe: Ich habe Kapitel 1 des gemeinsamen Kapitels und Kapitel 12 der Spezifikation erneut gelesen.
+   Was ich versucht habe: Ich habe Kapitel 1 von Muse Lab Framework und Kapitel 12 der Spezifikation erneut gelesen.
    ```
    Dünnes Beispiel: „Es geht nicht. Was soll ich tun?“ allein sagt nicht,
    wo oder was geschehen ist, und kann deshalb nicht beantwortet werden.

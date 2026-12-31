@@ -1,6 +1,6 @@
-# Common Chapter
+# Muse Lab Framework
 
-Version of the Common Chapter: 1.2.0
+Version of Muse Lab Framework: 1.2.1
 
 This document describes the finished form that is common to every product.
 The Space built by the recipient's Muse takes the form written here.
@@ -377,7 +377,7 @@ specification.
    - The actual result: the wording shown on screen, the reason code, and
      the stage, exactly as they are, when you have them.
    - What you tried: the method you tried and its result. If you know which
-     part of the specification or the Common Chapter left you unsure,
+     part of the specification or Muse Lab Framework left you unsure,
      write that chapter number too.
    Do not write personal information, the owner's name or address,
    the contents of records, photographs, or secret values.
@@ -389,7 +389,7 @@ specification.
    The one thing I am stuck on: I do not know where to show the version on the settings screen.
    Expected result: The version should appear at the bottom of the settings screen.
    Actual result: The settings screen opens, but there is no version display.
-   What I tried: I reread Chapter 1 of the Common Chapter and Chapter 12 of the specification.
+   What I tried: I reread Chapter 1 of Muse Lab Framework and Chapter 12 of the specification.
    ```
    A thin example: "It does not work. What should I do?" alone does not say
    where or what happened, so it cannot be answered.

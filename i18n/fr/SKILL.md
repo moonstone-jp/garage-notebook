@@ -8,7 +8,7 @@ description: "Le Carnet du garage donne envie de continuer à tenir le carnet en
 Ce document existe en d'autres langues (sous `i18n/`, en japonais, en anglais, en allemand, en espagnol, en italien, en coréen, en caractères simplifiés et en caractères traditionnels). S'il existe une version dans la langue de la personne utilisatrice, il convient de la guider avec cette version.
 
 Responsable : moonstone (gestion personnelle)
-Documents joints : spécification `docs/SPEC.md`／chapitre commun `docs/COMMON.md`／écrans de référence `../../docs/reference/`／documents de mise à jour `../../docs/updates/`
+Documents joints : spécification `docs/SPEC.md`／Muse Lab Framework `docs/COMMON.md`／écrans de référence `../../docs/reference/`／documents de mise à jour `../../docs/updates/`
 
 ## À propos de ce document
 
@@ -50,7 +50,7 @@ Ceci est un guide pour vous, la personne utilisatrice qui s'intéresse au Carnet
 6. Une fois terminé, le comparer aux écrans de référence joints et corriger les écarts.
 7. Vous raconter ce qui a été construit et ce qui a été corrigé.
 
-La forme commune pour les versions, les mises à jour, les erreurs, les langues et les choses semblables suit le chapitre commun joint, `docs/COMMON.md`. Lorsqu'il se contredit avec la spécification, le chapitre commun l'emporte.
+La forme commune pour les versions, les mises à jour, les erreurs, les langues et les choses semblables suit Muse Lab Framework joint, `docs/COMMON.md`. Lorsqu'il se contredit avec la spécification, Muse Lab Framework l'emporte.
 
 Lorsqu'une opération a échoué, seuls le nom et la version du produit, l'opération et le code de raison, l'étape, le moment où cela s'est produit, la langue de l'écran et le genre d'appareil sont avertis automatiquement au point de réception commun du côté de l'exploitation (lab.moonstone.jp). Les corps de texte, les images, les valeurs secrètes et les informations qui pourraient identifier la personne utilisatrice ne sont pas envoyés. Au moment de l'installation, veuillez l'expliquer à la personne utilisatrice.
 

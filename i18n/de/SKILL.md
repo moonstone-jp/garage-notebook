@@ -8,7 +8,7 @@ description: "Das Garagen-Notizbuch schafft die Motivation zum Festhalten, indem
 Diese Unterlage gibt es auch in anderen Sprachen (in den benachbarten Sprachordnern unter `../`: Japanisch, Englisch, Spanisch, Französisch, Italienisch, Koreanisch sowie vereinfachte Schriftzeichen und traditionelle Schriftzeichen). Wenn es eine Ausgabe in der Sprache der Person gibt, die es nutzt, führe sie bitte mit dieser Ausgabe.
 
 Herausgegeben von moonstone (ein einzelner Herausgeber)
-Enthaltenes Material: die Beschreibung der fertigen Form in `docs/SPEC.md`, das gemeinsame Kapitel in `docs/COMMON.md`, Referenzbilder unter `../../docs/reference/` und Unterlagen zur Aktualisierung unter `../../docs/updates/`
+Enthaltenes Material: die Beschreibung der fertigen Form in `docs/SPEC.md`, Muse Lab Framework in `docs/COMMON.md`, Referenzbilder unter `../../docs/reference/` und Unterlagen zur Aktualisierung unter `../../docs/updates/`
 
 ## Zu dieser Unterlage
 
@@ -50,7 +50,7 @@ Dies ist eine Anleitung für dich, die Person, die sich für das Garagen-Notizbu
 6. Sobald es gebaut ist, es mit den enthaltenen Referenzbildern vergleichen und alles in Ordnung bringen, was nicht übereinstimmt.
 7. Dir berichten, was gebaut wurde und was in Ordnung gebracht wurde.
 
-Die gemeinsame Gestalt für Fassungen, Aktualisierungen, Fehler, Sprachen und dergleichen folgt dem enthaltenen gemeinsamen Kapitel, `docs/COMMON.md`. Wo es der Beschreibung der fertigen Form widerspricht, geht das gemeinsame Kapitel vor.
+Die gemeinsame Gestalt für Fassungen, Aktualisierungen, Fehler, Sprachen und dergleichen folgt dem enthaltenen Muse Lab Framework, `docs/COMMON.md`. Wo es der Beschreibung der fertigen Form widerspricht, geht Muse Lab Framework vor.
 
 Wenn ein Vorgang misslungen ist, werden nur der Name und die Fassung des Erzeugnisses, der Vorgang und der Grund als Code, die Stufe, der Zeitpunkt, zu dem es geschehen ist, die Sprache des Bildschirms und die Art des Geräts selbsttätig an den gemeinsamen Empfangsort auf der Betriebsseite (lab.moonstone.jp) gemeldet. Textkörper, Bilder, geheime Werte und Angaben, die die Nutzerin oder den Nutzer bestimmen könnten, werden nicht geschickt. Erkläre dies der Person, die es nutzen wird, bitte zum Zeitpunkt des Einrichtens.
 

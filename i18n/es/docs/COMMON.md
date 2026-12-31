@@ -1,6 +1,6 @@
-# Capítulo común
+# Muse Lab Framework
 
-Versión del capítulo común: 1.2.0
+Versión de Muse Lab Framework: 1.2.1
 
 Este documento describe la forma terminada común a todos los productos.
 El espacio creado por el Muse de la persona destinataria toma la forma
@@ -402,7 +402,7 @@ se añaden en su especificación.
    - El resultado real: el texto mostrado en pantalla, el código de
      motivo y la etapa, tal como son, cuando se tengan.
    - Lo que se probó: el método probado y su resultado. Si se sabe qué
-     parte de la especificación o del capítulo común dejó la duda,
+     parte de la especificación o dMuse Lab Framework dejó la duda,
      se escribe también ese número de capítulo.
    No escribir información personal, el nombre o la dirección del
    propietario, el contenido de los registros, fotografías ni valores
@@ -414,7 +414,7 @@ se añaden en su especificación.
    La única cosa en la que estoy atascado: No sé dónde mostrar la versión en la pantalla de ajustes.
    Resultado esperado: La versión debería aparecer en la parte inferior de la pantalla de ajustes.
    Resultado real: La pantalla de ajustes se abre, pero no hay indicación de la versión.
-   Lo que probé: Volví a leer el capítulo 1 del capítulo común y el capítulo 12 de la especificación.
+   Lo que probé: Volví a leer el capítulo 1 dMuse Lab Framework y el capítulo 12 de la especificación.
    ```
    Ejemplo pobre: «No funciona. ¿Qué debo hacer?» por sí solo no dice
    dónde ni qué ocurrió, así que no se puede responder.

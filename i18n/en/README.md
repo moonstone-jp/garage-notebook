@@ -49,10 +49,10 @@ Place the whole folder that contains `SKILL.md` in the skills folder of your own
 |---|---|
 | `SKILL.md` | The entrance written for people: what the tool is and the agreements behind it |
 | `docs/SPEC.md` | The specification (a description of the finished form: the screen, the photograph entrance, working out which vehicle it is, counting maintenance, the shape of notices, languages and units, and the steps for rebuilding and distributing it) |
-| `docs/COMMON.md` | The Common Chapter (the same wording in every product: the common form for versions, updates, errors, languages and the like) |
+| `docs/COMMON.md` | Muse Lab Framework (the same wording in every product: the common form for versions, updates, errors, languages and the like) |
 | `../../docs/reference/` | Reference screens (samples arranged so that no personal record can be recognised) |
 | `../../docs/updates/` | Documents for updating from one version to the next (the complete current form of whatever has changed) |
-| `../` | The editions in the other languages (entrance, specification, Common Chapter and update documents) |
+| `../` | The editions in the other languages (entrance, specification, Muse Lab Framework and update documents) |
 | `../../version.json` | The current version |
 | `../../CHANGELOG.md` | The record of changes |
 

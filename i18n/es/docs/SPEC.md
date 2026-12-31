@@ -151,16 +151,15 @@ Las pantallas de referencia están en `../../../docs/reference/`. Son muestras e
 
 Norma de ampliación y reducción: la disposición de un vehículo por pantalla no se rompe ni en un teléfono inteligente ni en una pantalla ancha. Se mantiene la relación de posición entre las pestañas, el kilometraje, el consumo, el próximo mantenimiento y el botón de las fotos. El botón de las fotos se coloca abajo, en el mismo sitio.
 
-## 12. El capítulo común y los valores propios de este producto
+## 12. Muse Lab Framework y los valores propios de este producto
 
-Este producto sigue el capítulo común (`COMMON.md`, versión 1.2.0).
-La versión del marco que sigue es 1.2.0.
-Cuando el capítulo común y esta especificación se contradicen, el
-capítulo común prevalece. La forma común para las versiones, la
+Este producto sigue Muse Lab Framework (`COMMON.md`, versión 1.2.1).
+La versión del marco que sigue es 1.2.1.
+Cuando Muse Lab Framework y esta especificación se contradicen,
+Muse Lab Framework prevalece. La forma común para las versiones, la
 comprobación de la versión y la actualización, los errores y el
 registro de actividad, los avisos de error automáticos, los idiomas, la
-instalación, los datos, la pantalla y la comparación sigue el capítulo
-común. Aquí solo se escriben los valores propios de este producto.
+instalación, los datos, la pantalla y la comparación sigue Muse Lab Framework. Aquí solo se escriben los valores propios de este producto.
 
 | Valor | Valor para el Cuaderno del garaje |
 |---|---|
@@ -168,8 +167,8 @@ común. Aquí solo se escriben los valores propios de este producto.
 | Dirección del lugar de distribución | https://github.com/moonstone-jp/garage-notebook |
 | Lugar donde se comprueba la versión | El archivo `version.json` del lugar de distribución (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). La versión mínima admitida y los avisos importantes se reciben en el aviso del servidor de explotación (el nombre del producto es `garage_notebook`) |
 | El núcleo del producto | Hacer saber cuándo llega el momento del mantenimiento. El cálculo del consumo de combustible es la motivación para llevar el registro, y no es el núcleo |
-| Lo que se pregunta primero | El idioma y el país, el modelo del vehículo, si es nuevo o de segunda mano y el kilometraje actual. Se pregunta una sola vez si la actualización es automática, como en el capítulo común |
-| Lo que se añade a la pantalla de ajustes | El idioma, las unidades de distancia y de cantidad, y la moneda. Los elementos básicos del capítulo común (actualización automática, comprobación de la versión a mano y muestra de la versión) se colocan tal cual |
+| Lo que se pregunta primero | El idioma y el país, el modelo del vehículo, si es nuevo o de segunda mano y el kilometraje actual. Se pregunta una sola vez si la actualización es automática, como en Muse Lab Framework |
+| Lo que se añade a la pantalla de ajustes | El idioma, las unidades de distancia y de cantidad, y la moneda. Los elementos básicos dMuse Lab Framework (actualización automática, comprobación de la versión a mano y muestra de la versión) se colocan tal cual |
 
 Las palabras en pantalla para la comprobación a mano son «Buscar actualizaciones».
 | Forma de los datos, límite superior de conservación, manera de retirarlos, manera de cesar el uso | Capítulo 13 |
@@ -195,7 +194,7 @@ Las palabras en pantalla para la comprobación a mano son «Buscar actualizacion
 
 ## 14. Lista de operaciones (códigos de razón, etapas, condiciones de éxito, límites superiores del tiempo de espera)
 
-Los códigos comunes siguen la tabla del capítulo común, con el nombre
+Los códigos comunes siguen la tabla dMuse Lab Framework, con el nombre
 del producto `garage_notebook` puesto al principio. Las operaciones
 propias de este producto son las siguientes. Solo se habla de éxito
 después de confirmar la respuesta.

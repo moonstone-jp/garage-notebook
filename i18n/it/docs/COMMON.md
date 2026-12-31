@@ -1,6 +1,6 @@
-# Capitolo comune
+# Muse Lab Framework
 
-Versione del capitolo comune: 1.2.0
+Versione di Muse Lab Framework: 1.2.1
 
 Questo documento descrive la forma compiuta comune a tutti i prodotti.
 Lo Spazio che il Muse di chi lo riceve realizza avrà la forma scritta qui.
@@ -377,7 +377,7 @@ prodotti. I codici propri di ciascun prodotto si aggiungono nella specifica.
    - Il risultato reale: il testo mostrato sullo schermo, il codice di
      motivo e la fase, così come sono, quando li si ha.
    - Ciò che si è provato: il metodo provato e il suo risultato. Se si
-     sa quale parte della specifica o del capitolo comune ha lasciato
+     sa quale parte della specifica o di Muse Lab Framework ha lasciato
      il dubbio, scrivere anche quel numero di capitolo.
    Non scrivere informazioni personali, il nome o l'indirizzo del
    proprietario, il contenuto delle registrazioni, fotografie o valori
@@ -389,7 +389,7 @@ prodotti. I codici propri di ciascun prodotto si aggiungono nella specifica.
    L'unica cosa su cui sono bloccato: Non so dove mostrare la versione nella schermata delle impostazioni.
    Risultato atteso: La versione dovrebbe apparire in fondo alla schermata delle impostazioni.
    Risultato reale: La schermata delle impostazioni si apre, ma non c'è l'indicazione della versione.
-   Ciò che ho provato: Ho riletto il capitolo 1 del capitolo comune e il capitolo 12 della specifica.
+   Ciò che ho provato: Ho riletto il capitolo 1 di Muse Lab Framework e il capitolo 12 della specifica.
    ```
    Esempio scarso: «Non funziona. Cosa devo fare?» da solo non dice
    dove né che cosa è accaduto, quindi non si può rispondere.

@@ -1,6 +1,6 @@
-# Chapitre commun
+# Muse Lab Framework
 
-Version du chapitre commun : 1.2.0
+Version de Muse Lab Framework : 1.2.1
 
 Ce document décrit la forme terminée commune à tous les produits.
 L'espace créé par le Muse de la personne destinataire prend la forme
@@ -409,7 +409,7 @@ s'emploient sous la même forme dans tous les produits. Les codes propres
    - Le résultat réel : le texte affiché à l'écran, le code de raison
      et l'étape, tels quels, lorsqu'on les a.
    - Ce qui a été essayé : la méthode essayée et son résultat. Si l'on
-     sait quelle partie de la spécification ou du chapitre commun a
+     sait quelle partie de la spécification ou de Muse Lab Framework a
      laissé le doute, écrire aussi ce numéro de chapitre.
    Ne pas écrire d'informations personnelles, le nom ou l'adresse du
    propriétaire, le contenu des enregistrements, des photographies ni
@@ -422,7 +422,7 @@ s'emploient sous la même forme dans tous les produits. Les codes propres
    La seule chose qui me bloque : Je ne sais pas où afficher la version sur l'écran des réglages.
    Résultat attendu : La version devrait apparaître en bas de l'écran des réglages.
    Résultat réel : L'écran des réglages s'ouvre, mais il n'y a pas d'affichage de la version.
-   Ce que j'ai essayé : J'ai relu le chapitre 1 du chapitre commun et le chapitre 12 de la spécification.
+   Ce que j'ai essayé : J'ai relu le chapitre 1 de Muse Lab Framework et le chapitre 12 de la spécification.
    ```
    Exemple maigre : « Ça ne marche pas. Que dois-je faire ? » seul ne dit
    ni où ni ce qui s'est produit, et ne peut donc pas recevoir de réponse.

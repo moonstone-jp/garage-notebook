@@ -49,10 +49,10 @@ Lege den ganzen Ordner, der `SKILL.md` enthält, in den Ordner für Fertigkeiten
 |---|---|
 | `SKILL.md` | Der für Menschen geschriebene Eingang: was das Werkzeug ist und welche Vereinbarungen dahinterstehen |
 | `docs/SPEC.md` | Die Beschreibung der fertigen Form (der Bildschirm, der Eingang für Fotos, das Erkennen des Fahrzeugs, das Zählen der Wartung, die Gestalt der Mitteilungen, Sprachen und Einheiten sowie die Schritte für Neubau und Verteilung) |
-| `docs/COMMON.md` | Das gemeinsame Kapitel (derselbe Wortlaut in jedem Erzeugnis: die gemeinsame Gestalt für Fassungen, Aktualisierungen, Fehler, Sprachen und dergleichen) |
+| `docs/COMMON.md` | Muse Lab Framework (derselbe Wortlaut in jedem Erzeugnis: die gemeinsame Gestalt für Fassungen, Aktualisierungen, Fehler, Sprachen und dergleichen) |
 | `../../docs/reference/` | Referenzbilder (Muster, die so angelegt sind, dass keine persönliche Aufzeichnung erkannt werden kann) |
 | `../../docs/updates/` | Unterlagen für die Aktualisierung von einer Fassung zur nächsten (die vollständige gegenwärtige Gestalt dessen, was sich verändert hat) |
-| `../` | Die Ausgaben in den anderen Sprachen (Eingang, Beschreibung der fertigen Form, gemeinsames Kapitel und Unterlagen zur Aktualisierung) |
+| `../` | Die Ausgaben in den anderen Sprachen (Eingang, Beschreibung der fertigen Form, Muse Lab Framework und Unterlagen zur Aktualisierung) |
 | `../../version.json` | Die gegenwärtige Fassung |
 | `../../CHANGELOG.md` | Die Aufzeichnung der Veränderungen |
 

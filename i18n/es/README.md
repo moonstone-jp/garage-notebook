@@ -49,10 +49,10 @@ Coloca la carpeta completa que contiene `SKILL.md` en el lugar donde tu agente g
 |---|---|
 | `SKILL.md` | Entrada para las personas. Presentación de la herramienta y sus normas |
 | `docs/SPEC.md` | Especificación (descripción de la forma terminada: pantalla, entrada de fotos, determinación del vehículo, manera de contar el mantenimiento, forma de los avisos, idiomas y unidades, y procedimiento para rehacerlo y distribuirlo) |
-| `docs/COMMON.md` | Capítulo común (el mismo texto en todos los productos: la forma común para las versiones, las actualizaciones, los errores, los idiomas y las cosas semejantes) |
+| `docs/COMMON.md` | Muse Lab Framework (el mismo texto en todos los productos: la forma común para las versiones, las actualizaciones, los errores, los idiomas y las cosas semejantes) |
 | `../../docs/reference/` | Pantallas de referencia (muestras en las que no se distinguen los registros personales) |
 | `../../docs/updates/` | Documentos de actualización de cada versión (la forma completa y actual de la parte que ha cambiado) |
-| `../` | Versiones en cada idioma (entrada, especificación, capítulo común y documentos de actualización) |
+| `../` | Versiones en cada idioma (entrada, especificación, Muse Lab Framework y documentos de actualización) |
 | `../../version.json` | Versión actual |
 | `../../CHANGELOG.md` | Registro de cambios |
 

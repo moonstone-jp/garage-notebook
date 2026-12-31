@@ -151,16 +151,15 @@ Les écrans de référence se trouvent dans `../../../docs/reference/`. Ce sont 
 
 Règle d'agrandissement et de réduction : la disposition d'un véhicule par écran ne se casse ni sur un téléphone intelligent ni sur un écran large. On garde le rapport de position entre les onglets, le kilométrage, la consommation, le prochain entretien et le bouton des photos. Le bouton des photos est placé en bas, au même endroit.
 
-## 12. Le chapitre commun et les valeurs propres à ce produit
+## 12. Muse Lab Framework et les valeurs propres à ce produit
 
-Ce produit suit le chapitre commun (`COMMON.md`, version 1.2.0).
-La version du cadre qu'il suit est 1.2.0.
-Lorsque le chapitre commun et cette spécification se contredisent, le
-chapitre commun l'emporte. La forme commune pour les versions, la
+Ce produit suit Muse Lab Framework (`COMMON.md`, version 1.2.1).
+La version du cadre qu'il suit est 1.2.1.
+Lorsque Muse Lab Framework et cette spécification se contredisent,
+Muse Lab Framework l'emporte. La forme commune pour les versions, la
 vérification de la version et la mise à jour, les erreurs et le journal
 d'activité, les avis d'erreur automatiques, les langues,
-l'installation, les données, l'écran et la comparaison suit le chapitre
-commun. On n'écrit ici que les valeurs propres à ce produit.
+l'installation, les données, l'écran et la comparaison suit Muse Lab Framework. On n'écrit ici que les valeurs propres à ce produit.
 
 | Valeur | Valeur pour le Carnet du garage |
 |---|---|
@@ -168,8 +167,8 @@ commun. On n'écrit ici que les valeurs propres à ce produit.
 | Adresse du lieu de distribution | https://github.com/moonstone-jp/garage-notebook |
 | Endroit où la version est vérifiée | Le fichier `version.json` du lieu de distribution (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). La version minimale prise en charge et les avis importants se reçoivent dans l'avis du serveur d'exploitation (le nom du produit est `garage_notebook`) |
 | Le cœur du produit | Faire savoir quand l'entretien arrive à échéance. Le calcul de la consommation de carburant est la motivation pour tenir le carnet, et ce n'est pas le cœur |
-| Ce que l'on demande d'abord | La langue et le pays, le modèle du véhicule, s'il est neuf ou d'occasion et le kilométrage actuel. On demande une seule fois si la mise à jour est automatique, comme dans le chapitre commun |
-| Ce qui est ajouté à l'écran des réglages | La langue, les unités de distance et de quantité, et la monnaie. Les éléments de base du chapitre commun (mise à jour automatique, vérification de la version à la main et affichage de la version) se placent tels quels |
+| Ce que l'on demande d'abord | La langue et le pays, le modèle du véhicule, s'il est neuf ou d'occasion et le kilométrage actuel. On demande une seule fois si la mise à jour est automatique, comme dans Muse Lab Framework |
+| Ce qui est ajouté à l'écran des réglages | La langue, les unités de distance et de quantité, et la monnaie. Les éléments de base de Muse Lab Framework (mise à jour automatique, vérification de la version à la main et affichage de la version) se placent tels quels |
 
 Les mots à l’écran pour la vérification à la main sont « Rechercher des mises à jour ».
 | Forme des données, limite supérieure de conservation, manière de les retirer, manière de cesser l'utilisation | Chapitre 13 |
@@ -196,7 +195,7 @@ Les mots à l’écran pour la vérification à la main sont « Rechercher des m
 
 ## 14. Liste des opérations (codes de raison, étapes, conditions de réussite, limites supérieures du temps d'attente)
 
-Les codes communs suivent le tableau du chapitre commun, avec le nom du
+Les codes communs suivent le tableau de Muse Lab Framework, avec le nom du
 produit `garage_notebook` placé au début. Les opérations propres à ce
 produit sont les suivantes. On ne parle de réussite qu'après avoir
 confirmé la réponse.
