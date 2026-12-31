@@ -1,1 +1,7 @@
-{"version":"1.1.0"}
+{
+  "product": "garage_notebook",
+  "version": "1.2.1",
+  "released": "2027-01-01",
+  "framework": "1.1.11",
+  "common": "1.1.11"
+}

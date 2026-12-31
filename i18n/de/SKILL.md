@@ -5,10 +5,10 @@ description: "Das Garagen-Notizbuch schafft die Motivation zum Festhalten, indem
 
 # Garagen-Notizbuch — Anleitung zum Einrichten
 
-Diese Unterlage gibt es auch in anderen Sprachen (in den benachbarten Sprachordnern unter `../`: Japanisch, Englisch, Spanisch, Französisch, Italienisch, Koreanisch sowie vereinfachtes und traditionelles Chinesisch). Wenn es eine Ausgabe in der Sprache der Person gibt, die es nutzt, führe sie bitte mit dieser Ausgabe.
+Diese Unterlage gibt es auch in anderen Sprachen (in den benachbarten Sprachordnern unter `../`: Japanisch, Englisch, Spanisch, Französisch, Italienisch, Koreanisch sowie vereinfachte Schriftzeichen und traditionelle Schriftzeichen). Wenn es eine Ausgabe in der Sprache der Person gibt, die es nutzt, führe sie bitte mit dieser Ausgabe.
 
 Herausgegeben von moonstone (ein einzelner Herausgeber)
-Enthaltenes Material: die Beschreibung der fertigen Form in `docs/SPEC.md`, Referenzbilder unter `../../docs/reference/` und Unterlagen zur Aktualisierung unter `../../docs/updates/`
+Enthaltenes Material: die Beschreibung der fertigen Form in `docs/SPEC.md`, das gemeinsame Kapitel in `docs/COMMON.md`, Referenzbilder unter `../../docs/reference/` und Unterlagen zur Aktualisierung unter `../../docs/updates/`
 
 ## Zu dieser Unterlage
 
@@ -49,6 +49,10 @@ Dies ist eine Anleitung für dich, die Person, die sich für das Garagen-Notizbu
 5. Es bauen und sich dabei bei jedem Schritt mit dir abstimmen.
 6. Sobald es gebaut ist, es mit den enthaltenen Referenzbildern vergleichen und alles in Ordnung bringen, was nicht übereinstimmt.
 7. Dir berichten, was gebaut wurde und was in Ordnung gebracht wurde.
+
+Die gemeinsame Gestalt für Fassungen, Aktualisierungen, Fehler, Sprachen und dergleichen folgt dem enthaltenen gemeinsamen Kapitel, `docs/COMMON.md`. Wo es der Beschreibung der fertigen Form widerspricht, geht das gemeinsame Kapitel vor.
+
+Wenn ein Vorgang misslungen ist, werden nur der Name und die Fassung des Erzeugnisses, der Vorgang und der Grund als Code, die Stufe, der Zeitpunkt, zu dem es geschehen ist, die Sprache des Bildschirms und die Art des Geräts selbsttätig an den gemeinsamen Empfangsort auf der Betriebsseite (lab.moonstone.jp) gemeldet. Textkörper, Bilder, geheime Werte und Angaben, die die Nutzerin oder den Nutzer bestimmen könnten, werden nicht geschickt. Die Mitteilungen können auf dem Einstellungsbildschirm angehalten werden, und die Voreinstellung ist, sie zu schicken. Erkläre dies der Person, die es nutzen wird, bitte zum Zeitpunkt des Einrichtens.
 
 Wie mit Aktualisierungen umgegangen wird, wird einmal gefragt, zum Zeitpunkt des ersten Einrichtens: „Wenn eine neue Fassung erscheint, darf sie ohne Nachfrage bei jedem Mal selbsttätig eingespielt werden?“ Lautet die Antwort ja, werden spätere Aktualisierungen ohne Nachfrage eingespielt, mit einer Mitteilung bei jedem Abschluss; lautet die Antwort nein, wirst du jedes Mal gefragt. So oder so lässt sich die Entscheidung hinterher ändern.
 

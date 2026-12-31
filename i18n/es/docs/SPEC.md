@@ -2,7 +2,7 @@
 
 Esta especificación describe la forma terminada del Cuaderno del garaje. Explica cómo es la pantalla, cómo se reciben las fotos, cómo se determina el vehículo, cómo se cuenta el mantenimiento y cómo se dan los avisos. Las normas se escriben como acuerdos del tipo «se hace así». Se acompañan de su razón y de ejemplos buenos y ejemplos pobres. Quien lo construye debe hacerlo de modo que coincida con esta forma terminada y, al terminar, compararlo con las pantallas de referencia y corregirlo.
 
-El nombre en los nueve idiomas es el siguiente: en japonés, 愛車手帳; en inglés, Garage Notebook; en alemán, Garagen-Notizbuch; en español, Cuaderno del garaje; en francés, Carnet du garage; en italiano, Quaderno del garage; en coreano, 차고 수첩; en chino simplificado, 车库手帐; y en chino tradicional, 車庫手帳.
+El nombre en los nueve idiomas es el siguiente: en japonés, 愛車手帳; en inglés, Garage Notebook; en alemán, Garagen-Notizbuch; en español, Cuaderno del garaje; en francés, Carnet du garage; en italiano, Quaderno del garage; en coreano, 차고 수첩; en caracteres simplificados, 车库手帐; y en caracteres tradicionales, 車庫手帳.
 
 La frase de presentación «Al calcular el consumo de combustible en cada repostaje, se crea la motivación para seguir llevando el registro» se escribe solo en los textos de publicación. No se escribe dentro de la pantalla. La pantalla debe ser fácil de ver, sin explicar de más, y pensarse de forma sencilla.
 
@@ -120,7 +120,7 @@ Ejemplo pobre: enviar el mismo aviso cada vez que se abre la pantalla, o recoger
 
 ## 8. Idiomas, unidades y moneda
 
-- Hay nueve idiomas: japonés, inglés, alemán, español, francés, italiano, coreano, chino simplificado y chino tradicional. Los nombres son los del principio.
+- Hay nueve idiomas: japonés, inglés, alemán, español, francés, italiano, coreano, caracteres simplificados y caracteres tradicionales. Los nombres son los del principio.
 - El idioma elegido se recuerda en el lado del servidor. Aunque te vayas y vuelvas, aunque lo abras de nuevo o aunque uses otro aparato, sigue en ese idioma.
 - Los nombres de las piezas se muestran con las palabras habituales de cada país. En español son filtro de aire, filtro de aceite, filtro del habitáculo, bujía de encendido, líquido de frenos, líquido refrigerante, batería, cadena y correa de transmisión. No se sustituyen por expresiones inventadas. No se usan abreviaturas.
 - La manera de escribir las fechas y las cifras se ajusta a cada país. Las notas escritas por la persona usuaria se conservan tal como están escritas.
@@ -162,3 +162,90 @@ Cuando no se puede construir lo verdadero, no se sale del paso con otra cosa que
 Las pantallas de referencia están en `../../../docs/reference/`. Son muestras en las que no se distinguen los registros personales. Sirven para comparar la disposición de la pantalla, los colores, el lugar del botón de las fotos y la forma de la entrada de fotos. Las cifras y los nombres de los vehículos son de muestra, no registros reales.
 
 Norma de ampliación y reducción: la disposición de un vehículo por pantalla no se rompe ni en un teléfono inteligente ni en una pantalla ancha. Se mantiene la relación de posición entre las pestañas, el kilometraje, el consumo, el próximo mantenimiento y el botón de las fotos. El botón de las fotos se coloca abajo, en el mismo sitio.
+
+## 12. El capítulo común y los valores propios de este producto
+
+Este producto sigue el capítulo común (`COMMON.md`, versión 1.1.11).
+La versión del marco que sigue es 1.1.11.
+Cuando el capítulo común y esta especificación se contradicen, el
+capítulo común prevalece. La forma común para las versiones, la
+comprobación de la versión y la actualización, los errores y el
+registro de actividad, los avisos de error automáticos, los idiomas, la
+instalación, los datos, la pantalla y la comparación sigue el capítulo
+común. Aquí solo se escriben los valores propios de este producto.
+
+| Valor | Valor para el Cuaderno del garaje |
+|---|---|
+| Nombre del producto (para los códigos) | `garage_notebook` |
+| Dirección del lugar de distribución | https://github.com/moonstone-jp/garage-notebook |
+| Lugar donde se comprueba la versión | El archivo `version.json` del lugar de distribución (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). La versión mínima admitida y los avisos importantes se reciben en el aviso del servidor de explotación (el nombre del producto es `garage_notebook`) |
+| El núcleo del producto | Hacer saber cuándo llega el momento del mantenimiento. El cálculo del consumo de combustible es la motivación para llevar el registro, y no es el núcleo |
+| Lo que se pregunta primero | El idioma y el país, el modelo del vehículo, si es nuevo o de segunda mano y el kilometraje actual. Se pregunta una sola vez si la actualización es automática, como en el capítulo común |
+| Lo que se añade a la pantalla de ajustes | El idioma, las unidades de distancia y de cantidad, y la moneda. Los elementos básicos del capítulo común (actualización automática, comprobación de la versión a mano, ajuste para detener los avisos de error, copia de la información de diagnóstico y muestra de la versión) se colocan tal cual |
+| Forma de los datos, límite superior de conservación, manera de retirarlos, manera de cesar el uso | Capítulo 13 |
+| Rondas que van a mirar fuera | Ninguna. La versión y el aviso solo se comprueban al abrir el espacio y en una comprobación a mano |
+| Si el registro de actividad se muestra en pantalla | No se muestra. No se crea una pantalla para él |
+
+La versión se muestra en la parte inferior de la pantalla de ajustes.
+Durante la actualización solo se muestra en pantalla «Actualizando». El
+texto en pantalla en caso de fracaso es únicamente «Se ha producido un
+error» (en cada idioma), y la razón y las disposiciones internas no se
+muestran en pantalla. Los avisos de error se envían automáticamente al
+punto de recepción común, como en el capítulo común, y su envío se
+escribe también en las indicaciones de la entrada. Un ajuste para
+detenerlos se coloca en la pantalla de ajustes y, por defecto, se
+envían.
+
+## 13. Conservación de los datos, retirada y fin del uso
+
+- Los registros de repostaje, los registros de mantenimiento, las
+  inscripciones de vehículos, los ajustes y la elección del idioma se
+  conservan en el espacio de la persona propietaria, y no se pone ningún
+  límite superior al número de líneas.
+- El límite superior del registro de actividad es de 500 líneas. Por
+  encima, se suprime empezando por las más antiguas y no se suprimen los
+  registros no terminados.
+- Las fotos se leen, se registran y después se tiran sin conservarse
+  (capítulos 3 y 9).
+- Manera de retirar los datos: ninguna. La lista de registros puede
+  verse en pantalla, pero no se coloca ninguna entrada para retirarla en
+  forma de archivo.
+- Cuando cesa el uso: suprimir el espacio suprime los vehículos, los
+  registros, los ajustes y el registro de actividad. Los avisos de error
+  enviados al servidor de explotación solo quedan durante el tiempo de
+  conservación (90 días) y se suprimen después. Anulación de una
+  inscripción: ninguna (no hay inscripción ante el exterior).
+
+## 14. Lista de operaciones (códigos de razón, etapas, condiciones de éxito, límites superiores del tiempo de espera)
+
+Los códigos comunes siguen la tabla del capítulo común, con el nombre
+del producto `garage_notebook` puesto al principio. Las operaciones
+propias de este producto son las siguientes. Solo se habla de éxito
+después de confirmar la respuesta.
+
+| Operación | Código de razón (en caso de fracaso) | Etapa | Condición de éxito | Límite superior del tiempo de espera | ¿Se puede deshacer? |
+|---|---|---|---|---|---|
+| Reducir una foto | `garage_notebook.photo_read.shrink_failed` | `shrink` | Se ha obtenido una foto cuyo lado más largo es de 1280 píxeles como máximo | 30 segundos | Se puede deshacer |
+| Leer una foto | `garage_notebook.photo_read.unreadable` | `read` | Los valores leídos han entrado en los campos. Cuando no se pueden leer, se vuelve a preguntar a la persona usuaria | 120 segundos | Se puede deshacer |
+| Conservar un registro | `garage_notebook.record_save.save_failed` | `save` | Se vuelve a leer el registro conservado y vuelven los mismos valores | 30 segundos | Se puede deshacer (se puede corregir y suprimir) |
+| Investigar el modelo | `garage_notebook.vehicle_register.research_failed` | `research` | La lista de piezas ha sido mostrada a la persona propietaria. Una pieza que no se puede investigar se deja como provisional o se pregunta a la persona propietaria | 300 segundos | Se puede deshacer |
+| Avisar a la conversación principal | `garage_notebook.maintenance_notify.send_failed` | `send` | Se ha confirmado en la respuesta que el aviso ha llegado | 60 segundos | No se puede deshacer. No se duplica para el mismo vehículo, la misma pieza, la misma etapa y el mismo valor orientativo |
+
+## 15. Tabla de condiciones de aceptación
+
+| Número | Punto de partida | Operación | Resultado esperado |
+|---|---|---|---|
+| 1 | Un vehículo está inscrito | Entregar las fotos del recibo y del cuentakilómetros | El vehículo se determina, el consumo aparece y la pantalla pasa a ese vehículo |
+| 2 | Un vehículo está inscrito | Pulsar «De acuerdo» con solo una foto del cuentakilómetros | Se pregunta «¿Mantenimiento?» y la respuesta queda en el registro de mantenimiento |
+| 3 | Un registro está conservado | Volver a abrir la pantalla | No se muestra ninguna foto y solo quedan los datos del registro |
+| 4 | Un vehículo nuevo | Dar el modelo e inscribirlo | La lista de piezas se muestra y se pregunta qué sobra y qué se quiere añadir antes de confirmarla |
+| 5 | Un vehículo de segunda mano | Inscribirlo | Las piezas empiezan a contarse como provisionales y no se tratan como confirmadas |
+| 6 | Hay un registro cuyo momento de mantenimiento se acerca | Añadir un registro de repostaje | Se avisa a la conversación principal una sola vez y no se repite |
+| 7 | Seis horas como mínimo desde la última comprobación de la versión | Abrir el espacio | Se comprueban el archivo `version.json` del lugar de distribución y el aviso del servidor de explotación |
+| 8 | Menos de seis horas desde la última comprobación de la versión | Abrir el espacio | La comprobación al abrir no se hace |
+| 9 | La pantalla de ajustes está abierta | Comprobar la versión a mano | Aparece uno de estos textos: «No hay una versión nueva», «La versión tal y cual está disponible» y «No se ha podido comprobar» |
+| 10 | La pantalla de ajustes está abierta | Mirar la parte inferior de la pantalla | La versión actual se muestra |
+| 11 | Condiciones en las que una operación fracasa | Efectuar esa operación | Solo aparece en pantalla «Se ha producido un error», el código y la etapa quedan en el registro de actividad y un aviso se envía al punto de recepción común |
+| 12 | El ajuste para detener los avisos de error está activado | Una operación fracasa | No se envía ningún aviso y no queda ningún aviso en espera de envío |
+| 13 | Cualquiera de los nueve idiomas | Abrir la pantalla | Se muestra en ese idioma y el idioma elegido se recuerda |
+| 14 | Una actualización está terminada | Abrir la pantalla | Los datos, los ajustes y el idioma quedan y la versión mostrada es la nueva versión |
