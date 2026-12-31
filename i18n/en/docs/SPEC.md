@@ -2,7 +2,7 @@
 
 This specification describes the finished form of Garage Notebook. It sets out what the screen looks like, how photographs are received, how the vehicle is worked out, how maintenance is counted, and how notices are given. Each rule is written as an agreement — "this is how it is done" — together with the reason for it and both a good example and a thin example. Whoever builds it builds towards this finished form, and when the building is done, compares the result with the reference screens and puts right anything that is out of line.
 
-The name in the nine languages is as follows. In Japanese it is 愛車手帳, in English Garage Notebook, in German Garagen-Notizbuch, in Spanish Cuaderno del garaje, in French Carnet du garage, in Italian Quaderno del garage, in Korean 차고 수첩, in Simplified Chinese 车库手帐, and in Traditional Chinese 車庫手帳.
+The name in the nine languages is as follows. In Japanese it is 愛車手帳, in English Garage Notebook, in German Garagen-Notizbuch, in Spanish Cuaderno del garaje, in French Carnet du garage, in Italian Quaderno del garage, in Korean 차고 수첩, in simplified characters 车库手帐, and in traditional characters 車庫手帳.
 
 The line "Working out your fuel consumption every time you fill up gives you a reason to keep the record going" is written only in the words that accompany publication. It is not written anywhere on the screen. The screen is kept easy to look at, does not explain too much, and is thought about simply.
 
@@ -120,7 +120,7 @@ Thin example: the same notice is sent every time the screen is opened, or it is 
 
 ## 8. Languages, units, and currency
 
-- There are nine languages: Japanese, English, German, Spanish, French, Italian, Korean, Simplified Chinese, and Traditional Chinese. The names are as given at the beginning.
+- There are nine languages: Japanese, English, German, Spanish, French, Italian, Korean, simplified characters, and traditional characters. The names are as given at the beginning.
 - The chosen language is remembered on the server side. It stays the same when the person leaves and comes back, when the screen is opened again, and on a different device.
 - Part names appear in the everyday words of each country. In English they are air filter, oil filter, cabin air filter, spark plug, brake fluid, coolant, battery, chain, and drive belt. They are never replaced with invented paraphrases. No abbreviations are used.
 - The writing of dates and numbers follows the country. A note written by the person using the notebook is kept exactly as written.
@@ -162,3 +162,87 @@ When the real thing cannot be built, it is not papered over with something else 
 The reference screens are in `../../../docs/reference/`. They are samples arranged so that no personal record can be recognised. They exist so that the arrangement of the screen, the colours, the place of the photograph button, and the form of the photograph entrance can be compared. The numbers and vehicle names are those of a sample, not real records.
 
 The agreement about enlarging and shrinking: the arrangement of one vehicle on each screen does not fall apart on a smartphone or on a wide screen. The relationship between the tabs, the odometer reading, the fuel consumption, the next maintenance task, and the photograph button is kept. The photograph button stays in the same place, below.
+
+## 12. The Common Chapter and the values specific to this product
+
+This product follows the Common Chapter (`COMMON.md`, version 1.1.8).
+The version of the framework it follows is 1.1.8.
+Where the Common Chapter and this specification disagree, the Common
+Chapter prevails. The common form for versions, checking the version and
+updating, errors and the operation log, automatic error notices,
+languages, installation, data, the screen and checking follows the
+Common Chapter. Only the values specific to this product are written
+here.
+
+| Value | The value for Garage Notebook |
+|---|---|
+| Product name (for codes) | `garage_notebook` |
+| Address of the place of distribution | https://github.com/moonstone-jp/garage-notebook |
+| Where the version is checked | `version.json` at the place of distribution (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). The minimum supported version and important notices are received in the notice from the operating server (the product name is `garage_notebook`) |
+| The core of the product | Letting the owner know when maintenance is due. Working out fuel consumption is the motivation for keeping the record, and is not the core |
+| What is asked first | Language and country, the model of the vehicle, whether it was bought new or used, and the current odometer reading. Whether updating is automatic is asked once, as in the Common Chapter |
+| What is added to the settings screen | Language, units for distance and volume, and currency. The basics from the Common Chapter (automatic updating, a manual check of the version, the setting to stop the error notices, copying diagnostic information, and showing the version) are placed as they are |
+| Shape of the data, upper limit on storage, how it is taken out, how use is ended | Chapter 13 |
+| Patrols that go and look outside | None. The version and the notice are checked only when the Space is opened and when checking by hand |
+| Whether the operation log is shown on screen | It is not shown. No screen is built for it |
+
+The version is shown at the bottom of the settings screen. While
+updating, only "Updating" is shown on screen. The wording on screen when
+something has failed is only "An error has occurred" (in each language),
+and the reason and the internal arrangements are not shown on screen.
+Error notices are sent automatically to the common receiving point, as
+in the Common Chapter, and sending them is also written in the guidance
+at the entrance. A setting to stop them is placed on the settings
+screen, and the default is to send them.
+
+## 13. Storing the data, taking it out, and ending use
+
+- Records of filling up, records of maintenance, registrations of
+  vehicles, settings and the choice of language are stored inside the
+  owner's Space, and no upper limit is placed on the number of entries.
+- The upper limit for the operation log is 500 entries. Beyond that,
+  entries are removed from the oldest, and records that are not
+  complete are not removed.
+- Photographs are read, recorded, and then discarded without being
+  stored (chapters 3 and 9).
+- How the data is taken out: none. The list of records can be seen on
+  screen, but no entrance for taking it out as a file is placed.
+- When use is ended: removing the Space removes the vehicles, the
+  records, the settings and the operation log. Error notices sent to
+  the operating server remain only for the storage period (90 days) and
+  are removed after that. Cancelling a registration: none (there is no
+  registration with anything outside).
+
+## 14. List of operations (reason codes, stages, conditions for success, upper limits on waiting time)
+
+The common codes follow the table in the Common Chapter, with the
+product name `garage_notebook` placed at the front. The operations
+specific to this product are as follows. Success is spoken of only after
+the response has been confirmed.
+
+| Operation | Reason code (when it fails) | Stage | Condition for success | Upper limit on waiting time | Can it be undone |
+|---|---|---|---|---|---|
+| Making a photograph smaller | `garage_notebook.photo_read.shrink_failed` | `shrink` | A photograph whose long side is at most 1280 pixels has been obtained | 30 seconds | It can be undone |
+| Reading a photograph | `garage_notebook.photo_read.unreadable` | `read` | The values read have gone into the fields. Where they cannot be read, the user is asked again | 120 seconds | It can be undone |
+| Storing a record | `garage_notebook.record_save.save_failed` | `save` | The stored record is read back and the same values come back | 30 seconds | It can be undone (it can be corrected and removed) |
+| Researching the model | `garage_notebook.vehicle_register.research_failed` | `research` | The list of parts has been shown to the owner. A part that cannot be researched is placed provisionally or the owner is asked about it | 300 seconds | It can be undone |
+| Notifying the main chat | `garage_notebook.maintenance_notify.send_failed` | `send` | That the notice arrived has been confirmed in the response | 60 seconds | It cannot be undone. It is not duplicated for the same vehicle, part, stage and guide value |
+
+## 15. Table of acceptance conditions
+
+| Number | Starting point | Operation | Expected result |
+|---|---|---|---|
+| 1 | A vehicle is registered | Hand over photographs of the receipt and the meter | The vehicle is worked out, the fuel consumption appears, and the screen switches to that vehicle |
+| 2 | A vehicle is registered | Press "OK" with only a photograph of the meter | The user is asked "Maintenance?", and what they answer remains in the maintenance record |
+| 3 | A record is stored | Open the screen again | No photograph is shown, and only the data of the record remains |
+| 4 | A new vehicle | Give the model and register it | The list of parts is shown, and the user is asked what is not needed and what is wanted before it is confirmed |
+| 5 | A used vehicle | Register it | The parts begin to be counted provisionally and are not treated as confirmed |
+| 6 | There is a record whose maintenance time is approaching | Add a record of filling up | The main chat is notified once only, and it is not repeated |
+| 7 | At least six hours since the last check of the version | Open the Space | `version.json` at the place of distribution and the notice from the operating server are checked |
+| 8 | Less than six hours since the last check of the version | Open the Space | The check on opening is not made |
+| 9 | The settings screen is open | Check the version by hand | One of "There is no new version", "Version such-and-such is available" and "It could not be checked" appears |
+| 10 | The settings screen is open | Look at the bottom of the screen | The current version is shown |
+| 11 | Conditions under which an operation fails | Carry out that operation | Only "An error has occurred" appears on screen, the code and stage remain in the operation log, and a notice is sent to the common receiving point |
+| 12 | The setting to stop the error notices is on | An operation fails | No notice is sent, and no notice waiting to be sent remains |
+| 13 | Any of the nine languages | Open the screen | It is shown in that language, and the chosen language is remembered |
+| 14 | An update has finished | Open the screen | The data, settings and language remain, and the version shown is the new version |

@@ -1,6 +1,6 @@
 # Garagen-Notizbuch
 
-Dieses Notizbuch gibt es auch in anderen Sprachen: [日本語](../../README.md) / [English](../en/README.md) / [Español](../es/README.md) / [Français](../fr/README.md) / [Italiano](../it/README.md) / [한국어](../ko/README.md) / [简体中文](../zh-Hans/README.md) / [繁體中文](../zh-Hant/README.md)
+Dieses Notizbuch gibt es auch in anderen Sprachen: [日本語](../../README.md) / [English](../en/README.md) / [Español](../es/README.md) / [Français](../fr/README.md) / [Italiano](../it/README.md) / [한국어](../ko/README.md) / [简体字](../zh-Hans/README.md) / [繁體字](../zh-Hant/README.md)
 
 **Die Berechnung des Kraftstoffverbrauchs bei jedem Tanken schafft die Motivation, alles festzuhalten.**
 
@@ -11,7 +11,7 @@ Du kannst mehrere Fahrzeuge eintragen. Jeder Bildschirm zeigt ein Fahrzeug, und 
 - Zwei Räder und vier Räder funktionieren in ein und derselben Form. Auch Roller gehören dazu.
 - Für die Wartung gibt es nur zwei Zustände: bestätigt und vorläufig. Ein neu gekauftes Fahrzeug zählt ab dem Tag des Eintragens als bestätigt, ein gebrauchtes beginnt vorläufig. Geht der wirkliche Wechselzeitpunkt vorüber, solange ein Teil noch vorläufig ist, fällt die Warnung ernst aus.
 - Wenn ein Zeitpunkt näher rückt und wenn er vorüber ist, erfährst du davon nicht nur auf dem Bildschirm, sondern auch in deinem Hauptchat. Dieselbe Mitteilung wird niemals immer wieder wiederholt.
-- Es gibt neun Sprachen: Japanisch, Englisch, Deutsch, Spanisch, Französisch, Italienisch, Koreanisch, vereinfachtes Chinesisch und traditionelles Chinesisch. Deine gewählte Sprache wird sich gemerkt, sodass sie noch da ist, wenn du weggehst und zurückkommst. Auch die Einheiten für Strecke und Menge und die Währung lassen sich an dein Land anpassen.
+- Es gibt neun Sprachen: Japanisch, Englisch, Deutsch, Spanisch, Französisch, Italienisch, Koreanisch, vereinfachte Schriftzeichen und traditionelle Schriftzeichen. Deine gewählte Sprache wird sich gemerkt, sodass sie noch da ist, wenn du weggehst und zurückkommst. Auch die Einheiten für Strecke und Menge und die Währung lassen sich an dein Land anpassen.
 - Die Namen der Teile erscheinen in den alltäglichen Worten des jeweiligen Landes. Auf Deutsch heißt das Luftfilter, Ölfilter, Innenraumfilter, Zündkerze, Bremsflüssigkeit, Kühlflüssigkeit, Batterie, Kette und Antriebsriemen.
 - Ein Foto der Zulassungsbescheinigung kann der Ausgangspunkt für das Eintragen sein. Gelesen werden nur Modell, Baujahr und Typenbezeichnung; Namen, Anschriften und Fahrzeug-Identifizierungsnummern werden nicht gespeichert.
 - Fotos des Belegs und des Tachos werden gelesen, aufgezeichnet und dann verworfen; sie werden nicht gespeichert. Übrig bleiben nur die Daten: Datum, Kilometerstand, Menge, Geldbetrag, Preis für jeden Liter, ob der Tank vollständig gefüllt wurde, eine Anmerkung und die ausgeführte Wartung. In der Übersicht der Aufzeichnungen werden keine Fotos gezeigt, und es gibt auch keinen Weg, einer Aufzeichnung nachträglich ein Foto anzuhängen. Bevor ein Foto geschickt wird, wird es so verkleinert, dass seine lange Seite höchstens 1280 Pixel misst, und die Fotos werden eines nach dem anderen gelesen.
@@ -49,12 +49,19 @@ Lege den ganzen Ordner, der `SKILL.md` enthält, in den Ordner für Fertigkeiten
 |---|---|
 | `SKILL.md` | Der für Menschen geschriebene Eingang: was das Werkzeug ist und welche Vereinbarungen dahinterstehen |
 | `docs/SPEC.md` | Die Beschreibung der fertigen Form (der Bildschirm, der Eingang für Fotos, das Erkennen des Fahrzeugs, das Zählen der Wartung, die Gestalt der Mitteilungen, Sprachen und Einheiten sowie die Schritte für Neubau und Verteilung) |
+| `docs/COMMON.md` | Das gemeinsame Kapitel (derselbe Wortlaut in jedem Erzeugnis: die gemeinsame Gestalt für Fassungen, Aktualisierungen, Fehler, Sprachen und dergleichen) |
 | `../../docs/reference/` | Referenzbilder (Muster, die so angelegt sind, dass keine persönliche Aufzeichnung erkannt werden kann) |
 | `../../docs/updates/` | Unterlagen für die Aktualisierung von einer Fassung zur nächsten (die vollständige gegenwärtige Gestalt dessen, was sich verändert hat) |
-| `../` | Die Ausgaben in den anderen Sprachen (Eingang und Beschreibung der fertigen Form) |
+| `../` | Die Ausgaben in den anderen Sprachen (Eingang, Beschreibung der fertigen Form, gemeinsames Kapitel und Unterlagen zur Aktualisierung) |
 | `../../version.json` | Die gegenwärtige Fassung |
 | `../../CHANGELOG.md` | Die Aufzeichnung der Veränderungen |
 
 ## Zu den Fassungen
 
 Die Fassung wird in `version.json` veröffentlicht, und die Aufzeichnung der Veränderungen wird in `CHANGELOG.md` geführt.
+
+## Zu den Fehlermitteilungen
+
+Wenn ein Vorgang misslungen ist, werden nur der Name und die Fassung des Erzeugnisses, der Vorgang und der Grund als Code, die Stufe, der Zeitpunkt, zu dem es geschehen ist, die Sprache des Bildschirms und die Art des Geräts selbsttätig an den gemeinsamen Empfangsort auf der Betriebsseite (lab.moonstone.jp) gemeldet. Textkörper, der Name der anderen Person, Bilder, geheime Werte, Adressen und Orte und Angaben, die die Nutzerin oder den Nutzer bestimmen könnten, werden nicht geschickt. Die Mitteilungen können auf dem Einstellungsbildschirm angehalten werden (die Voreinstellung ist, sie zu schicken).
+
+Wenn du in Schwierigkeiten gerätst, benutze bitte zuerst das Kopieren von Angaben zur Fehlersuche auf dem Einstellungsbildschirm. Der Ort für Anfragen ist der Verteilungsort, https://github.com/moonstone-jp/garage-notebook.
