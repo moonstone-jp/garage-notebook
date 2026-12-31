@@ -107,7 +107,7 @@ Tyres are kept separately for the front and the rear, because on a scooter the r
 
 When the time comes, the person is told not only on the screen but also in the main chat.
 
-- Patrolling a Space is absolutely forbidden. The inputs and the state inside a Space are never picked up by going and looking at intervals of time. A notice takes the form in which the server side of the Space sets work in motion at the moment of the operation itself. Judgement happens at the very moment a record changes: when a fuel record is added, when a maintenance record is added, when a vehicle is registered, when the odometer reading becomes known from reading a photograph, and at moments of that kind.
+- A notice takes the form in which the server side of the Space sets work in motion at the moment of the operation itself. Judgement happens at the very moment a record changes: when a fuel record is added, when a maintenance record is added, when a vehicle is registered, when the odometer reading becomes known from reading a photograph, and at moments of that kind.
 - There are three stages of notice: when the time is approaching (within 500 kilometres of the guide figure, or within 30 days of it), when the time has passed, and the serious alert when the time has passed while the part is still provisional.
 - A provisional part is announced, as its time approaches, as a request for confirmation. If the real replacement point passes without any record arriving, the alert is a serious one.
 - For the same vehicle, the same part, the same stage, and the same guide figure, the notice is not given again and again. A record of what has been announced is kept on the server side and used for the judgement. When a maintenance record arrives and the guide figure moves on to the next one, the new guide figure is announced afresh.
@@ -120,14 +120,10 @@ Thin example: the same notice is sent every time the screen is opened, or it is 
 
 ## 8. Languages, units, and currency
 
-- There are nine languages: Japanese, English, German, Spanish, French, Italian, Korean, simplified characters, and traditional characters. The names are as given at the beginning.
-- The chosen language is remembered on the server side. It stays the same when the person leaves and comes back, when the screen is opened again, and on a different device.
 - Part names appear in the everyday words of each country. In English they are air filter, oil filter, cabin air filter, spark plug, brake fluid, coolant, battery, chain, and drive belt. They are never replaced with invented paraphrases. No abbreviations are used.
-- The writing of dates and numbers follows the country. A note written by the person using the notebook is kept exactly as written.
 - Units for distance and volume (kilometres and miles, litres and gallons) and the currency symbol can be changed to suit the country. Stored values are kept uniform in kilometres and litres, and the change is made in the display.
 - The way fuel consumption is expressed follows the form of the country: for example, kilometres for each litre, litres for each 100 kilometres, or miles for each gallon.
 - The notes from reading photographs, and the list of parts researched for a model, also appear in the chosen language.
-- The documents in each language are written in fine detail and to the same quality. The Japanese examples are not simply translated as they stand; the turns of phrase proper to each country are taken into account as well.
 
 ## 9. Records and calculations
 
@@ -136,8 +132,6 @@ Thin example: the same notice is sent every time the screen is opened, or it is 
 - A maintenance record holds the date, the odometer reading, what was done, and the amount of money. It does not include a photograph of the meter or anything of that kind: once a photograph has been read and recorded, it is discarded and not stored. A record that names a part makes the notice for that part confirmed, and counting for that part starts again from that record.
 - Photographs are not shown in the history, and there is no entrance for attaching a photograph to a record afterwards. When an update brings an existing installation to this form, photographs already stored inside are deleted. The records themselves are not deleted.
 - Records can be corrected and deleted. Deleting a vehicle is arranged so that, before anything is deleted, it is clear that the records of that vehicle disappear along with it.
-- Material used for testing, such as trial records, is not left behind in the real thing. When checking is finished, it is deleted on the spot.
-- Personal records are kept only inside that person's Space. No personal records, secret values, or testing material go into the distributed package.
 
 ## 10. How it is built, with a check at each stage
 
@@ -151,12 +145,6 @@ The way the builder proceeds takes the following form.
 6. Once it is built, compare it with the included reference screens and put right anything that is out of line.
 7. Report to the person what was built and what was put right.
 
-How updates are handled is asked once, at the time of the first setting up: "When a new version comes out, may it be updated automatically without asking you each time?" If the answer is yes, later updates are applied without asking, with a note each time one finishes; if the answer is no, the person is asked each time. Either way, the choice can be changed afterwards.
-
-Secret values are kept only in the server-side settings of the screen that was built. Values are never written into conversation, logs, or documents. Any arrangement that moves on its own is written out openly, without hiding its conditions, in a form the person using it can change.
-
-When the real thing cannot be built, it is not papered over with something else that merely pretends to work. The work stops, and the matter is talked over.
-
 ## 11. About the reference screens
 
 The reference screens are in `../../../docs/reference/`. They are samples arranged so that no personal record can be recognised. They exist so that the arrangement of the screen, the colours, the place of the photograph button, and the form of the photograph entrance can be compared. The numbers and vehicle names are those of a sample, not real records.
@@ -165,8 +153,8 @@ The agreement about enlarging and shrinking: the arrangement of one vehicle on e
 
 ## 12. The Common Chapter and the values specific to this product
 
-This product follows the Common Chapter (`COMMON.md`, version 1.1.12).
-The version of the framework it follows is 1.1.12.
+This product follows the Common Chapter (`COMMON.md`, version 1.2.0).
+The version of the framework it follows is 1.2.0.
 Where the Common Chapter and this specification disagree, the Common
 Chapter prevails. The common form for versions, checking the version and
 updating, errors and the operation log, automatic error notices,
@@ -188,22 +176,11 @@ The words on screen for the manual check are "Check for updates".
 | Patrols that go and look outside | None. The version and the notice are checked only when the Space is opened and when checking by hand |
 | Whether the operation log is shown on screen | It is not shown. No screen is built for it |
 
-The version is shown at the bottom of the settings screen. While
-updating, only "Updating" is shown on screen. The wording on screen when
-something has failed is only "An error has occurred" (in each language),
-and the reason and the internal arrangements are not shown on screen.
-Error notices are sent automatically to the common receiving point, as
-in the Common Chapter, and sending them is also written in the guidance
-at the entrance. No setting item to stop them is placed on screen.
-
 ## 13. Storing the data, taking it out, and ending use
 
 - Records of filling up, records of maintenance, registrations of
   vehicles, settings and the choice of language are stored inside the
   owner's Space, and no upper limit is placed on the number of entries.
-- The upper limit for the operation log is 500 entries. Beyond that,
-  entries are removed from the oldest, and records that are not
-  complete are not removed.
 - Photographs are read, recorded, and then discarded without being
   stored (chapters 3 and 9).
 - How the data is taken out: none. The list of records can be seen on
@@ -239,11 +216,3 @@ the response has been confirmed.
 | 4 | A new vehicle | Give the model and register it | The list of parts is shown, and the user is asked what is not needed and what is wanted before it is confirmed |
 | 5 | A used vehicle | Register it | The parts begin to be counted provisionally and are not treated as confirmed |
 | 6 | There is a record whose maintenance time is approaching | Add a record of filling up | The main chat is notified once only, and it is not repeated |
-| 7 | At least six hours since the last check of the version | Open the Space | `version.json` at the place of distribution and the notice from the operating server are checked |
-| 8 | Less than six hours since the last check of the version | Open the Space | The check on opening is not made |
-| 9 | The settings screen is open | Check the version by hand | One of "There is no new version", "Version such-and-such is available" and "It could not be checked" appears |
-| 10 | The settings screen is open | Look at the bottom of the screen | The current version is shown |
-| 11 | Conditions under which an operation fails | Carry out that operation | Only "An error has occurred" appears on screen, the code and stage remain in the operation log, and a notice is sent to the common receiving point |
-| 12 | The settings screen is open | Look at the screen | There is no setting item to stop the error notices |
-| 13 | Any of the nine languages | Open the screen | It is shown in that language, and the chosen language is remembered |
-| 14 | An update has finished | Open the screen | The data, settings and language remain, and the version shown is the new version |

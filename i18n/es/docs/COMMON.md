@@ -1,6 +1,6 @@
 # Capítulo común
 
-Versión del capítulo común: 1.1.12
+Versión del capítulo común: 1.2.0
 
 Este documento describe la forma terminada común a todos los productos.
 El espacio creado por el Muse de la persona destinataria toma la forma

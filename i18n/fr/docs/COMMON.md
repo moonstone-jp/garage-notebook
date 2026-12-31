@@ -1,6 +1,6 @@
 # Chapitre commun
 
-Version du chapitre commun : 1.1.12
+Version du chapitre commun : 1.2.0
 
 Ce document décrit la forme terminée commune à tous les produits.
 L'espace créé par le Muse de la personne destinataire prend la forme

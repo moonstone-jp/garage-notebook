@@ -107,7 +107,7 @@ Les pneus sont conservés séparément en pneus avant et pneus arrière, parce q
 
 Quand le moment arrive, l'avis est donné non seulement sur l'écran, mais aussi dans la discussion principale.
 
-- Les rondes de vérification de l'espace sont absolument interdites. On ne fait pas une forme qui irait voir, selon l'heure, les saisies ou l'état à l'intérieur de l'espace. Les avis se font en réveillant le travail depuis le côté serveur de l'espace au moment de l'opération. On décide au moment même où un enregistrement change : à l'ajout d'un enregistrement de plein, à l'ajout d'un enregistrement d'entretien, à l'enregistrement d'un véhicule, quand la lecture d'une photo fait connaître le kilométrage, et dans les cas de ce genre.
+- Les avis se font en réveillant le travail depuis le côté serveur de l'espace au moment de l'opération. On décide au moment même où un enregistrement change : à l'ajout d'un enregistrement de plein, à l'ajout d'un enregistrement d'entretien, à l'enregistrement d'un véhicule, quand la lecture d'une photo fait connaître le kilométrage, et dans les cas de ce genre.
 - Il y a trois étapes d'avis : quand le moment approche (à 500 kilomètres ou moins de la valeur indicative, ou à 30 jours ou moins), quand le moment est déjà passé et l'alerte sérieuse quand quelque chose reste provisoire et que le moment est déjà passé.
 - Pour ce qui est provisoire, quand le moment approche, on avertit sous la forme d'une demande de confirmation. Si aucun enregistrement n'arrive et que le moment du changement passe pour de bon, l'alerte est donnée sérieusement.
 - Avec le même véhicule, la même pièce, la même étape et la même valeur indicative, on n'avertit pas sans cesse. L'enregistrement de ce qui a déjà été signalé est conservé du côté serveur et c'est avec cela que l'on décide. Quand un enregistrement d'entretien entre et que la valeur indicative passe à la suivante, on avertit de nouveau avec la nouvelle valeur.
@@ -120,14 +120,10 @@ Exemple décevant : envoyer le même avis chaque fois que l'écran est ouvert, o
 
 ## 8. Langues, unités et monnaie
 
-- Il y a neuf langues : le japonais, l'anglais, l'allemand, l'espagnol, le français, l'italien, le coréen, les caractères simplifiés et les caractères traditionnels. Les noms sont ceux du début.
-- La langue choisie est retenue du côté serveur. Même si vous partez et revenez, même si vous rouvrez ou même si vous utilisez un autre appareil, elle reste la même.
 - Les noms des pièces sont montrés avec les mots habituels de chaque pays. En français, ce sont filtre à air, filtre à huile, filtre d'habitacle, bougie d'allumage, liquide de frein, liquide de refroidissement, batterie, chaîne et courroie de transmission. On ne les remplace pas par des expressions inventées. On n'utilise pas d'abréviations.
-- La manière d'écrire les dates et les chiffres s'ajuste à chaque pays. Les remarques écrites par la personne utilisatrice sont conservées telles qu'elles sont écrites.
 - Les unités de distance et de quantité (kilomètres ou miles, litres ou gallons) et le symbole de la monnaie peuvent être changés selon le pays. Les valeurs conservées sont unifiées en kilomètres et en litres, et changées au moment de l'affichage.
 - La manière d'exprimer la consommation s'ajuste à la forme de chaque pays, par exemple en kilomètres par litre, en litres aux 100 kilomètres ou en miles par gallon.
 - Les notes de lecture des photos et la liste de pièces recherchée pour le modèle sont aussi montrées dans la langue choisie.
-- Les documents de chaque langue sont écrits avec le même détail et la même qualité. On ne traduit pas tels quels les exemples du japonais ; on tient aussi compte des expressions propres à chaque pays.
 
 ## 9. Enregistrements et calculs
 
@@ -136,8 +132,6 @@ Exemple décevant : envoyer le même avis chaque fois que l'écran est ouvert, o
 - Un enregistrement d'entretien conserve la date, le kilométrage, le contenu et le montant. Il ne comprend pas de photo du compteur ni rien de ce genre : une fois lue et enregistrée, la photo est jetée et n'est pas conservée. Un enregistrement qui désigne une pièce rend confirmé l'avis de cette pièce et recommence le compte à partir de cet enregistrement.
 - Aucune photo n'est montrée dans l'historique, et il n'existe pas d'entrée pour joindre une photo à un enregistrement après coup. Quand une mise à jour amène une installation existante à cette forme, les photos déjà conservées à l'intérieur sont supprimées. Les enregistrements eux-mêmes ne sont pas supprimés.
 - Les enregistrements peuvent être corrigés et supprimés. Quand on supprime un véhicule, avant de l'effacer, on montre clairement que les enregistrements de ce véhicule disparaissent aussi.
-- Les matériaux d'essai, comme les enregistrements d'essai, ne sont pas laissés dans l'usage réel. Quand la vérification se termine, on les efface sur le moment.
-- Les enregistrements personnels ne sont conservés qu'à l'intérieur de l'espace de cette personne. Le matériel distribué ne contient ni enregistrements personnels, ni valeurs secrètes, ni matériaux d'essai.
 
 ## 10. Manière de le construire et confirmation par étapes
 
@@ -151,12 +145,6 @@ La manière d'avancer de la personne qui le construit est la suivante :
 6. Une fois terminé, le comparer aux écrans de référence joints et corriger les écarts.
 7. Raconter à la personne utilisatrice ce qui a été construit et ce qui a été corrigé.
 
-Le traitement des mises à jour est demandé une seule fois, lors de la configuration initiale : « Quand une nouvelle version sortira, puis-je la mettre à jour automatiquement sans vous le demander à chaque fois ? ». Si cela lui convient, les mises à jour suivantes sont appliquées sans demander et un avis est donné chaque fois qu'elles se terminent ; sinon, on demande à chaque occasion. Dans les deux cas, cela peut être changé par la suite.
-
-Les valeurs secrètes sont conservées uniquement dans la configuration du côté serveur de l'écran construit. On n'écrit aucune valeur dans les conversations, les journaux d'activité ni les documents. Les mécanismes automatiques sont écrits ouvertement, sans cacher leurs conditions, sous une forme que la personne utilisatrice peut changer.
-
-Quand on ne peut pas construire la chose véritable, on ne s'en tire pas avec autre chose qui fait semblant de fonctionner. On s'arrête et l'on consulte.
-
 ## 11. À propos des écrans de référence
 
 Les écrans de référence se trouvent dans `../../../docs/reference/`. Ce sont des exemples dans lesquels on ne distingue pas les enregistrements personnels. Ils servent à comparer la disposition de l'écran, les couleurs, l'endroit du bouton des photos et la forme de l'entrée des photos. Les chiffres et les noms de véhicules sont des exemples, pas des enregistrements réels.
@@ -165,8 +153,8 @@ Règle d'agrandissement et de réduction : la disposition d'un véhicule par éc
 
 ## 12. Le chapitre commun et les valeurs propres à ce produit
 
-Ce produit suit le chapitre commun (`COMMON.md`, version 1.1.12).
-La version du cadre qu'il suit est 1.1.12.
+Ce produit suit le chapitre commun (`COMMON.md`, version 1.2.0).
+La version du cadre qu'il suit est 1.2.0.
 Lorsque le chapitre commun et cette spécification se contredisent, le
 chapitre commun l'emporte. La forme commune pour les versions, la
 vérification de la version et la mise à jour, les erreurs et le journal
@@ -188,24 +176,12 @@ Les mots à l’écran pour la vérification à la main sont « Rechercher des m
 | Rondes qui vont regarder à l'extérieur | Aucune. La version et l'avis ne se vérifient qu'à l'ouverture de l'espace et lors d'une vérification à la main |
 | Le journal d'activité est-il montré à l'écran | Il ne se montre pas. On ne crée pas d'écran pour lui |
 
-La version s'affiche au bas de l'écran des réglages. Pendant la mise à
-jour, on n'affiche à l'écran que « Mise à jour en cours ». Le texte à
-l'écran en cas d'échec est uniquement « Une erreur s'est produite »
-(dans chaque langue), et la raison et les dispositions internes ne
-s'affichent pas à l'écran. Les avis d'erreur s'envoient automatiquement
-au point de réception commun, comme dans le chapitre commun, et leur
-envoi s'écrit aussi dans les indications de l'entrée. Aucun élément de
-réglage pour les arrêter ne se place à l'écran.
-
 ## 13. Conservation des données, retrait et fin de l'utilisation
 
 - Les enregistrements de pleins, les enregistrements d'entretien, les
   inscriptions de véhicules, les réglages et le choix de la langue sont
   conservés dans l'espace de la personne propriétaire, et l'on ne met
   aucune limite supérieure au nombre de lignes.
-- La limite supérieure du journal d'activité est de 500 lignes. Au-delà,
-  on supprime en partant des plus anciennes et l'on ne supprime pas les
-  enregistrements non terminés.
 - Les photos sont lues, enregistrées, puis jetées sans être conservées
   (chapitres 3 et 9).
 - Manière de retirer les données : aucune. La liste des enregistrements
@@ -243,11 +219,3 @@ confirmé la réponse.
 | 4 | Un nouveau véhicule | Donner le modèle et l'inscrire | La liste des pièces est montrée et l'on demande ce qui est en trop et ce que l'on veut ajouter avant de la confirmer |
 | 5 | Un véhicule d'occasion | L'inscrire | Les pièces commencent à se compter en provisoire et ne sont pas traitées comme confirmées |
 | 6 | Il y a un enregistrement dont le moment d'entretien approche | Ajouter un enregistrement de plein | La discussion principale est avertie une seule fois et cela ne se répète pas |
-| 7 | Six heures au moins depuis la dernière vérification de la version | Ouvrir l'espace | Le fichier `version.json` du lieu de distribution et l'avis du serveur d'exploitation sont vérifiés |
-| 8 | Moins de six heures depuis la dernière vérification de la version | Ouvrir l'espace | La vérification à l'ouverture ne se fait pas |
-| 9 | L'écran des réglages est ouvert | Vérifier la version à la main | L'un de ces textes apparaît : « Il n'y a pas de nouvelle version », « La version telle et telle est disponible » et « La vérification n'a pas pu se faire » |
-| 10 | L'écran des réglages est ouvert | Regarder le bas de l'écran | La version actuelle s'affiche |
-| 11 | Des conditions dans lesquelles une opération échoue | Effectuer cette opération | Seul « Une erreur s'est produite » apparaît à l'écran, le code et l'étape restent dans le journal d'activité et un avis s'envoie au point de réception commun |
-| 12 | L'écran des réglages est ouvert | Regarder l'écran | Il n'y a aucun élément de réglage pour arrêter les avis d'erreur |
-| 13 | L'une quelconque des neuf langues | Ouvrir l'écran | Il s'affiche dans cette langue et la langue choisie est retenue |
-| 14 | Une mise à jour est terminée | Ouvrir l'écran | Les données, les réglages et la langue restent et la version affichée est la nouvelle version |

@@ -1,6 +1,6 @@
 # Gemeinsames Kapitel
 
-Fassung des gemeinsamen Kapitels: 1.1.12
+Fassung des gemeinsamen Kapitels: 1.2.0
 
 Diese Unterlage beschreibt die fertige Form, die allen Erzeugnissen
 gemeinsam ist. Der Space, den das Muse der empfangenden Person baut,

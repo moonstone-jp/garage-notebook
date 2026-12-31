@@ -1,6 +1,6 @@
 # Common Chapter
 
-Version of the Common Chapter: 1.1.12
+Version of the Common Chapter: 1.2.0
 
 This document describes the finished form that is common to every product.
 The Space built by the recipient's Muse takes the form written here.

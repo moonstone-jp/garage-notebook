@@ -107,7 +107,7 @@ Gli pneumatici si tengono separati tra anteriori e posteriori, perché sugli sco
 
 Quando arriva una scadenza, si avvisa non solo sulla schermata, ma anche nella conversazione principale.
 
-- È assolutamente vietato andare a controllare lo Spazio a intervalli. Non si fa una forma in cui si vanno a vedere a tempo gli inserimenti o lo stato dentro lo Spazio. Gli avvisi si danno facendo partire il lavoro dal lato del server dello Spazio nel momento dell'operazione: si giudica nel momento stesso in cui una registrazione cambia, come l'aggiunta di una registrazione di rifornimento, l'aggiunta di una registrazione di manutenzione, la registrazione di un veicolo o il momento in cui, dalla lettura di una fotografia, si conosce il chilometraggio.
+- Gli avvisi si danno facendo partire il lavoro dal lato del server dello Spazio nel momento dell'operazione: si giudica nel momento stesso in cui una registrazione cambia, come l'aggiunta di una registrazione di rifornimento, l'aggiunta di una registrazione di manutenzione, la registrazione di un veicolo o il momento in cui, dalla lettura di una fotografia, si conosce il chilometraggio.
 - Le fasi dell'avviso sono tre: quando la scadenza si avvicina (entro 500 chilometri dal valore di riferimento, oppure entro 30 giorni), quando la scadenza è superata e l'avviso serio di quando, restando provvisoria, la scadenza viene superata.
 - Le parti provvisorie, quando la scadenza si avvicina, si segnalano come richiesta di conferma. Se non arriva nessuna registrazione e si supera la vera scadenza di sostituzione, l'avviso diventa serio.
 - Per lo stesso veicolo, la stessa parte, la stessa fase e lo stesso valore di riferimento, non si avvisa più e più volte in modo duplicato. Si lascia dal lato del server la registrazione dell'avviso dato e su quella si giudica. Quando una registrazione di manutenzione fa avanzare il valore di riferimento al successivo, per il nuovo valore si avvisa di nuovo.
@@ -120,14 +120,10 @@ Esempio scarso: si invia lo stesso avviso ogni volta che si apre la schermata, o
 
 ## 8. Lingua, unità, valuta
 
-- Le lingue sono nove: giapponese, inglese, tedesco, spagnolo, francese, italiano, coreano, caratteri semplificati e caratteri tradizionali. I nomi sono quelli indicati all'inizio.
-- La lingua scelta si ricorda dal lato del server. Anche allontanandosi e tornando, riaprendo o usando un altro apparecchio, resta quella lingua.
 - I nomi delle parti si danno con le parole di uso comune di quel paese. In italiano: filtro dell'aria, filtro dell'olio, filtro dell'abitacolo, candele di accensione, liquido dei freni, liquido di raffreddamento, batteria, catena, cinghia di trasmissione. Non li si sostituisce con espressioni inventate. Non si usano abbreviazioni.
-- Il modo di scrivere date e numeri si adatta al paese. Le note scritte dalla persona si conservano così come sono state scritte.
 - Le unità di distanza e di quantità (chilometri o miglia, litri o galloni) e il simbolo della valuta si possono adattare al paese. I valori conservati si uniformano a chilometri e litri e si cambiano nella visualizzazione.
 - Il modo di esprimere il consumo si adatta alla forma del paese: per esempio chilometri per litro, litri per 100 chilometri, miglia per gallone.
 - Anche le annotazioni sulla lettura delle fotografie e l'elenco delle parti cercato per il modello si mostrano nella lingua scelta.
-- I documenti in ciascuna lingua si scrivono con la stessa qualità e lo stesso dettaglio. Non si traducono così come sono gli esempi giapponesi: si tiene conto anche delle espressioni proprie di quel paese.
 
 ## 9. Registrazioni e calcoli
 
@@ -136,8 +132,6 @@ Esempio scarso: si invia lo stesso avviso ogni volta che si apre la schermata, o
 - Una registrazione di manutenzione contiene data, chilometraggio, contenuto e importo. Non comprende una fotografia del contachilometri né nulla del genere: una volta letta e registrata, la fotografia viene buttata via e non viene conservata. Una registrazione che indica una parte rende confermato l'avviso di quella parte e fa ricominciare il conteggio da quella registrazione.
 - Nella cronologia non si mostrano fotografie, e non esiste un ingresso per allegare una fotografia a una registrazione in un secondo momento. Quando un aggiornamento porta un'installazione esistente a questa forma, le fotografie già conservate all'interno vengono eliminate. Le registrazioni in sé non vengono eliminate.
 - Le registrazioni si possono correggere e cancellare. La cancellazione di un veicolo deve avere una forma in cui, prima di cancellare, si capisce che vengono cancellate anche le sue registrazioni.
-- Il materiale di prova, come le registrazioni di prova, non si lascia nella versione in uso. Finita la verifica, lo si cancella sul momento.
-- Le registrazioni personali si mettono soltanto dentro lo Spazio di quella persona. Nel materiale distribuito non si mettono registrazioni personali, valori segreti né materiale di prova.
 
 ## 10. Come si realizza e le conferme per fase
 
@@ -151,12 +145,6 @@ Il modo di procedere di chi lo realizza è il seguente.
 6. Una volta finito, confrontarlo con le schermate di riferimento allegate e correggere le differenze.
 7. Riferire alla persona che cosa è stato realizzato e che cosa è stato corretto.
 
-Il modo di trattare gli aggiornamenti si chiede una sola volta, al momento della prima impostazione: «Quando esce una nuova versione, posso aggiornarla automaticamente senza chiedervelo ogni volta?» Se va bene, gli aggiornamenti successivi vengono applicati senza chiedere e vengono riferiti ogni volta che sono conclusi; se non va bene, si chiede ogni volta. In entrambi i casi, si può cambiare in seguito.
-
-I valori segreti si mettono soltanto nelle impostazioni dal lato del server della schermata realizzata. Non si scrivono valori nelle conversazioni, nei registri di attività o nei documenti. I meccanismi che funzionano automaticamente si scrivono apertamente, senza nasconderne le condizioni, in una forma che la persona può cambiare.
-
-Quando la cosa vera non si riesce a realizzare, non la si sostituisce con qualcos'altro che finge di funzionare. Ci si ferma e ci si consulta.
-
 ## 11. A proposito delle schermate di riferimento
 
 Le schermate di riferimento si trovano in [../../../docs/reference/](../../../docs/reference/). Sono esempi dai quali non si riconoscono registrazioni personali. Servono a confrontare la disposizione della schermata, i colori, il posto del pulsante delle fotografie e la forma dell'ingresso delle fotografie. I numeri e i nomi dei veicoli sono quelli degli esempi e non sono registrazioni reali.
@@ -165,8 +153,8 @@ Regola per l'ingrandimento e la riduzione: la disposizione di una schermata per 
 
 ## 12. Il capitolo comune e i valori propri del prodotto
 
-Questo prodotto segue il capitolo comune (`docs/COMMON.md`, versione 1.1.12).
-La versione del quadro di riferimento che segue è la 1.1.12.
+Questo prodotto segue il capitolo comune (`docs/COMMON.md`, versione 1.2.0).
+La versione del quadro di riferimento che segue è la 1.2.0.
 Se il capitolo comune e questa specifica non concordano, si segue il capitolo comune.
 La forma comune della versione, della conferma della versione e
 dell'aggiornamento, degli errori e del registro di attività, dell'avviso
@@ -188,23 +176,12 @@ Le parole sullo schermo per la conferma a mano sono «Cerca aggiornamenti».
 | Controlli periodici verso l'esterno | Nessuno. La conferma della versione e dell'avviso si fa soltanto all'apertura e nella conferma a mano |
 | Se mostrare il registro di attività sulla schermata | Non si mostra. La schermata non si crea |
 
-Nella parte bassa della schermata delle impostazioni si mostra la versione.
-Durante l'aggiornamento, sulla schermata si mostra soltanto «Aggiornamento in corso».
-Il testo della schermata quando qualcosa fallisce è soltanto
-«Si è verificato un errore» (versione in ciascuna lingua) e il motivo o il
-meccanismo interno non si mostrano sulla schermata.
-L'avviso degli errori si invia automaticamente alla destinazione comune,
-come nel capitolo comune, e l'invio lo si scrive anche nella guida iniziale.
-Nessuna voce di impostazione per fermarlo si mette sullo schermo.
-
 ## 13. Conservazione dei dati, estrazione, come smettere
 
 - Le registrazioni dei rifornimenti, le registrazioni della manutenzione,
   la registrazione dei veicoli, le impostazioni e la scelta della lingua si
   conservano dentro lo Spazio della persona proprietaria e non si mette un
   limite al numero di voci.
-- Il limite del registro di attività è di 500 voci. Oltre, si cancella dalle
-  più vecchie e le registrazioni non completate non si cancellano.
 - Le fotografie, una volta lette e registrate, si buttano via senza
   conservarle (capitolo 3, capitolo 9).
 - Come estrarre i dati: nessuno. L'elenco delle registrazioni si può vedere
@@ -240,11 +217,3 @@ La riuscita la si dice dopo aver confermato la risposta.
 | 4 | Veicolo nuovo | Comunicare il modello e registrarlo | Viene mostrato l'elenco delle parti e, dopo aver chiesto che cosa non serve e che cosa si desidera, si conferma |
 | 5 | Veicolo usato | Registrarlo | Le parti cominciano a contarsi in modo provvisorio e non vengono trattate come confermate |
 | 6 | C'è una registrazione con il momento della manutenzione vicino | Aggiungere una registrazione di rifornimento | Si avvisa una sola volta nella conversazione principale e non si ripete |
-| 7 | Dall'ultima conferma della versione sono passate almeno 6 ore | Aprire lo Spazio | Vengono confermati il `version.json` del luogo di distribuzione e l'avviso del server di gestione |
-| 8 | Dall'ultima conferma della versione sono passate meno di 6 ore | Aprire lo Spazio | La conferma all'apertura non si fa |
-| 9 | La schermata delle impostazioni è aperta | Confermare la versione a mano | Esce uno tra «Non c'è una nuova versione», «C'è la versione ○○» e «Non si è potuto confermare» |
-| 10 | La schermata delle impostazioni è aperta | Guardare la parte bassa della schermata | La versione attuale è mostrata |
-| 11 | Condizione in cui l'operazione fallisce | Fare quell'operazione | Sulla schermata esce soltanto «Si è verificato un errore», nel registro di attività restano codice e fase e l'avviso viene inviato alla destinazione comune |
-| 12 | La schermata delle impostazioni è aperta | Guardare la schermata | Non c'è nessuna voce di impostazione per fermare l'avviso degli errori |
-| 13 | Una delle nove lingue | Aprire la schermata | Si mostra in quella lingua e la lingua scelta è ricordata |
-| 14 | L'aggiornamento è finito | Aprire la schermata | Dati, impostazioni e lingua restano e l'indicazione della versione è la nuova versione |

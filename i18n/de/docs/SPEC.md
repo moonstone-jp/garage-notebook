@@ -107,7 +107,7 @@ Reifen werden für vorn und hinten getrennt geführt, weil sich bei einem Roller
 
 Wenn die Zeit kommt, erfährt die Person davon nicht nur auf dem Bildschirm, sondern auch im Hauptchat.
 
-- Einen Space zu bestreifen ist unbedingt verboten. Die Eingaben und der Zustand in einem Space werden niemals dadurch aufgegriffen, dass man in zeitlichen Abständen nachsehen geht. Eine Mitteilung hat die Form, in der die Serverseite des Space im Augenblick des Vorgangs selbst Arbeit in Gang setzt. Die Beurteilung geschieht in dem Augenblick, in dem sich eine Aufzeichnung verändert: wenn eine Tankaufzeichnung hinzugefügt wird, wenn eine Wartungsaufzeichnung hinzugefügt wird, wenn ein Fahrzeug eingetragen wird, wenn der Kilometerstand durch das Lesen eines Fotos bekannt wird, und in Augenblicken dieser Art.
+- Eine Mitteilung hat die Form, in der die Serverseite des Space im Augenblick des Vorgangs selbst Arbeit in Gang setzt. Die Beurteilung geschieht in dem Augenblick, in dem sich eine Aufzeichnung verändert: wenn eine Tankaufzeichnung hinzugefügt wird, wenn eine Wartungsaufzeichnung hinzugefügt wird, wenn ein Fahrzeug eingetragen wird, wenn der Kilometerstand durch das Lesen eines Fotos bekannt wird, und in Augenblicken dieser Art.
 - Es gibt drei Stufen der Mitteilung: wenn die Zeit näher rückt (innerhalb von 500 Kilometern vom Richtwert oder innerhalb von 30 Tagen davon), wenn die Zeit vorüber ist, und die ernste Warnung, wenn die Zeit vorüber ist, solange das Teil noch vorläufig ist.
 - Ein vorläufiges Teil wird, wenn seine Zeit näher rückt, als Bitte um Bestätigung angekündigt. Geht der wirkliche Wechselzeitpunkt vorüber, ohne dass eine Aufzeichnung eintrifft, fällt die Warnung ernst aus.
 - Für dasselbe Fahrzeug, dasselbe Teil, dieselbe Stufe und denselben Richtwert wird die Mitteilung nicht immer wieder gegeben. Eine Aufzeichnung dessen, was angekündigt wurde, wird auf der Serverseite aufbewahrt und für die Beurteilung verwendet. Trifft eine Wartungsaufzeichnung ein und rückt der Richtwert zum nächsten weiter, wird der neue Richtwert von Neuem angekündigt.
@@ -120,14 +120,10 @@ Karges Beispiel: Dieselbe Mitteilung wird jedes Mal geschickt, wenn der Bildschi
 
 ## 8. Sprachen, Einheiten und Währung
 
-- Es gibt neun Sprachen: Japanisch, Englisch, Deutsch, Spanisch, Französisch, Italienisch, Koreanisch, vereinfachte Schriftzeichen und traditionelle Schriftzeichen. Die Namen lauten wie zu Beginn angegeben.
-- Die gewählte Sprache wird auf der Serverseite sich gemerkt. Sie bleibt dieselbe, wenn die Person weggeht und zurückkommt, wenn der Bildschirm erneut geöffnet wird und auf einem anderen Gerät.
 - Die Namen der Teile erscheinen in den alltäglichen Worten des jeweiligen Landes. Auf Deutsch lauten sie Luftfilter, Ölfilter, Innenraumfilter, Zündkerze, Bremsflüssigkeit, Kühlflüssigkeit, Batterie, Kette und Antriebsriemen. Sie werden niemals durch erfundene Umschreibungen ersetzt. Es werden keine Abkürzungen verwendet.
-- Die Schreibweise von Daten und Zahlen folgt dem Land. Eine Anmerkung, die von der Person geschrieben wurde, die das Notizbuch nutzt, wird genau so aufbewahrt, wie sie geschrieben wurde.
 - Die Einheiten für Strecke und Menge (Kilometer und Meilen, Liter und Gallonen) und das Währungszeichen lassen sich an das Land anpassen. Gespeicherte Werte werden einheitlich in Kilometern und Litern gehalten, und die Veränderung geschieht in der Anzeige.
 - Die Art, den Kraftstoffverbrauch auszudrücken, folgt der Form des Landes: zum Beispiel Kilometer für jeden Liter, Liter für jeweils 100 Kilometer oder Meilen für jede Gallone.
 - Die Anmerkungen aus dem Lesen von Fotos und die für ein Modell recherchierte Liste von Teilen erscheinen ebenfalls in der gewählten Sprache.
-- Die Unterlagen in jeder Sprache werden in feiner Einzelheit und in derselben Güte geschrieben. Die japanischen Beispiele werden nicht einfach so übersetzt, wie sie dastehen; auch die Wendungen, die dem jeweiligen Land eigen sind, werden berücksichtigt.
 
 ## 9. Aufzeichnungen und Berechnungen
 
@@ -136,8 +132,6 @@ Karges Beispiel: Dieselbe Mitteilung wird jedes Mal geschickt, wenn der Bildschi
 - Eine Wartungsaufzeichnung hält das Datum, den Kilometerstand, was gemacht wurde, und den Geldbetrag. Ein Foto des Tachos oder dergleichen gehört nicht dazu: Ist ein Foto gelesen und aufgezeichnet, wird es verworfen und nicht gespeichert. Eine Aufzeichnung, die ein Teil nennt, macht die Mitteilung für dieses Teil bestätigt, und die Zählung für dieses Teil beginnt von dieser Aufzeichnung an von Neuem.
 - In der Übersicht der Aufzeichnungen werden keine Fotos gezeigt, und es gibt keinen Eingang, um einer Aufzeichnung nachträglich ein Foto anzuhängen. Bringt eine Aktualisierung eine bestehende Einrichtung in diese Form, werden die darin bereits gespeicherten Fotos gelöscht. Die Aufzeichnungen selbst werden nicht gelöscht.
 - Aufzeichnungen lassen sich berichtigen und löschen. Das Löschen eines Fahrzeugs ist so angelegt, dass vor dem Löschen von irgendetwas klar ist, dass die Aufzeichnungen dieses Fahrzeugs mit ihm verschwinden.
-- Material, das zur Prüfung verwendet wird, wie Probeaufzeichnungen, wird im wirklichen Werk nicht zurückgelassen. Ist die Prüfung beendet, wird es an Ort und Stelle gelöscht.
-- Persönliche Aufzeichnungen werden nur im Space dieser Person aufbewahrt. Keine persönlichen Aufzeichnungen, geheimen Werte oder Prüfmaterialien kommen in das verteilte Paket.
 
 ## 10. Wie es gebaut wird, mit einer Abstimmung bei jedem Schritt
 
@@ -151,12 +145,6 @@ Die Art, wie die bauende Seite vorgeht, hat die folgende Form.
 6. Sobald es gebaut ist, es mit den enthaltenen Referenzbildern vergleichen und alles in Ordnung bringen, was nicht übereinstimmt.
 7. Der Person berichten, was gebaut wurde und was in Ordnung gebracht wurde.
 
-Wie mit Aktualisierungen umgegangen wird, wird einmal gefragt, zum Zeitpunkt des ersten Einrichtens: „Wenn eine neue Fassung erscheint, darf sie ohne Nachfrage bei jedem Mal selbsttätig eingespielt werden?“ Lautet die Antwort ja, werden spätere Aktualisierungen ohne Nachfrage eingespielt, mit einer Mitteilung bei jedem Abschluss; lautet die Antwort nein, wird die Person jedes Mal gefragt. So oder so lässt sich die Entscheidung hinterher ändern.
-
-Geheime Werte werden nur in den Einstellungen auf der Serverseite des gebauten Bildschirms aufbewahrt. Werte werden niemals in Gespräche, Protokolle oder Unterlagen geschrieben. Jede Anordnung, die sich von selbst bewegt, wird offen ausgeschrieben, ohne ihre Bedingungen zu verbergen, in einer Form, die die Person verändern kann, die sie nutzt.
-
-Wenn das wirkliche Werk nicht gebaut werden kann, wird es nicht mit etwas anderem überdeckt, das nur so tut, als funktionierte es. Die Arbeit hält an, und die Angelegenheit wird besprochen.
-
 ## 11. Zu den Referenzbildern
 
 Die Referenzbilder befinden sich unter `../../../docs/reference/`. Sie sind Muster, die so angelegt sind, dass keine persönliche Aufzeichnung erkannt werden kann. Sie bestehen, damit die Anordnung des Bildschirms, die Farben, der Ort der Schaltfläche für Fotos und die Form des Eingangs für Fotos verglichen werden können. Die Zahlen und die Namen der Fahrzeuge sind die eines Musters, keine wirklichen Aufzeichnungen.
@@ -166,7 +154,7 @@ Die Vereinbarung über Vergrößern und Verkleinern: Die Anordnung eines Fahrzeu
 ## 12. Das gemeinsame Kapitel und die Werte, die diesem Erzeugnis eigen sind
 
 Dieses Erzeugnis folgt dem gemeinsamen Kapitel (`COMMON.md`, Fassung
-1.1.12). Die Fassung des Rahmenwerks, dem es folgt, ist 1.1.12.
+1.2.0). Die Fassung des Rahmenwerks, dem es folgt, ist 1.2.0.
 Wo das gemeinsame Kapitel und diese Beschreibung der fertigen Form
 einander widersprechen, geht das gemeinsame Kapitel vor. Die gemeinsame
 Gestalt für Fassungen, die Prüfung der Fassung und die Aktualisierung,
@@ -189,25 +177,12 @@ Die Worte auf dem Bildschirm für die Prüfung von Hand sind „Nach Updates suc
 | Streifen, die nach außen sehen gehen | Keine. Die Fassung und die Mitteilung werden nur geprüft, wenn der Space geöffnet wird und wenn von Hand geprüft wird |
 | Ob das Tätigkeitsprotokoll auf dem Bildschirm gezeigt wird | Es wird nicht gezeigt. Kein Bildschirm wird dafür gebaut |
 
-Die Fassung wird am unteren Rand des Einstellungsbildschirms gezeigt.
-Während der Aktualisierung wird auf dem Bildschirm nur „Aktualisierung
-läuft“ gezeigt. Der Wortlaut auf dem Bildschirm, wenn etwas misslungen
-ist, ist nur „Ein Fehler ist aufgetreten“ (in jeder Sprache), und der
-Grund und die inneren Anordnungen werden nicht auf dem Bildschirm
-gezeigt. Fehlermitteilungen werden selbsttätig an den gemeinsamen
-Empfangsort geschickt, wie im gemeinsamen Kapitel, und ihr Schicken wird
-auch in der Anleitung am Eingang geschrieben. Kein
-Einstellungseintrag, sie anzuhalten, wird auf den Bildschirm gesetzt.
-
 ## 13. Aufbewahrung der Daten, Entnahme und Beendigung der Nutzung
 
 - Aufzeichnungen des Tankens, Aufzeichnungen der Wartung, Eintragungen
   von Fahrzeugen, Einstellungen und die Wahl der Sprache werden im
   Space der Eigentümerin oder des Eigentümers aufbewahrt, und keine
   Obergrenze wird für die Zahl der Einträge gesetzt.
-- Die Obergrenze für das Tätigkeitsprotokoll ist 500 Einträge. Darüber
-  hinaus werden Einträge vom ältesten an entfernt, und Aufzeichnungen,
-  die nicht abgeschlossen sind, werden nicht entfernt.
 - Fotos werden gelesen, aufgezeichnet und dann verworfen, ohne
   aufbewahrt zu werden (Kapitel 3 und 9).
 - Art der Entnahme der Daten: keine. Die Liste der Aufzeichnungen kann
@@ -245,11 +220,3 @@ Erfolg wird erst gesprochen, nachdem die Antwort bestätigt worden ist.
 | 4 | Ein neues Fahrzeug | Das Modell angeben und es eintragen | Die Liste der Teile wird gezeigt, und die Nutzerin oder der Nutzer wird gefragt, was nicht gebraucht wird und was gewünscht ist, bevor sie bestätigt wird |
 | 5 | Ein gebrauchtes Fahrzeug | Es eintragen | Die Teile beginnen, vorläufig gezählt zu werden, und werden nicht als bestätigt behandelt |
 | 6 | Es gibt eine Aufzeichnung, deren Wartungszeit näher rückt | Eine Aufzeichnung des Tankens hinzufügen | Der Hauptchat wird nur einmal benachrichtigt, und es wird nicht wiederholt |
-| 7 | Mindestens sechs Stunden seit der letzten Prüfung der Fassung | Den Space öffnen | `version.json` am Verteilungsort und die Mitteilung vom Betriebsserver werden geprüft |
-| 8 | Weniger als sechs Stunden seit der letzten Prüfung der Fassung | Den Space öffnen | Die Prüfung beim Öffnen wird nicht vorgenommen |
-| 9 | Der Einstellungsbildschirm ist offen | Die Fassung von Hand prüfen | Eines von „Es gibt keine neue Fassung“, „Fassung Soundso ist vorhanden“ und „Es konnte nicht geprüft werden“ erscheint |
-| 10 | Der Einstellungsbildschirm ist offen | Den unteren Rand des Bildschirms ansehen | Die gegenwärtige Fassung wird gezeigt |
-| 11 | Bedingungen, unter denen ein Vorgang misslingt | Diesen Vorgang ausführen | Nur „Ein Fehler ist aufgetreten“ erscheint auf dem Bildschirm, der Code und die Stufe bleiben im Tätigkeitsprotokoll, und eine Mitteilung wird an den gemeinsamen Empfangsort geschickt |
-| 12 | Der Einstellungsbildschirm ist geöffnet | Den Bildschirm ansehen | Es gibt keinen Einstellungseintrag, die Fehlermitteilungen anzuhalten |
-| 13 | Irgendeine der neun Sprachen | Den Bildschirm öffnen | Er wird in dieser Sprache gezeigt, und die gewählte Sprache wird sich gemerkt |
-| 14 | Eine Aktualisierung ist beendet | Den Bildschirm öffnen | Die Daten, die Einstellungen und die Sprache bleiben, und die gezeigte Fassung ist die neue Fassung |

@@ -1,6 +1,6 @@
 # Capitolo comune
 
-Versione del capitolo comune: 1.1.12
+Versione del capitolo comune: 1.2.0
 
 Questo documento descrive la forma compiuta comune a tutti i prodotti.
 Lo Spazio che il Muse di chi lo riceve realizza avrà la forma scritta qui.

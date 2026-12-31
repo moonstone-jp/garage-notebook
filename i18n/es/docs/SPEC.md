@@ -107,7 +107,7 @@ Los neumáticos se guardan separados en delanteros y traseros, porque en un esc�
 
 Cuando llega el momento, se avisa no solo en la pantalla, sino también en el chat principal.
 
-- Las rondas de comprobación del espacio están absolutamente prohibidas. No se hace una forma que vaya a ver, según la hora, las entradas o el estado dentro del espacio. Los avisos se hacen despertando el trabajo desde el lado del servidor del espacio en el momento de la operación. Se decide en el mismo momento en que cambia un registro: al añadir un registro de repostaje, al añadir un registro de mantenimiento, al registrar un vehículo, cuando al leer una foto se conoce el kilometraje, y en casos parecidos.
+- Los avisos se hacen despertando el trabajo desde el lado del servidor del espacio en el momento de la operación. Se decide en el mismo momento en que cambia un registro: al añadir un registro de repostaje, al añadir un registro de mantenimiento, al registrar un vehículo, cuando al leer una foto se conoce el kilometraje, y en casos parecidos.
 - Hay tres etapas de aviso: cuando se acerca el momento (a 500 kilómetros o menos del valor orientativo, o a 30 días o menos), cuando el momento ya ha pasado y la alerta en serio cuando algo provisional sigue así y el momento ya ha pasado.
 - Para lo provisional, cuando se acerca el momento, se avisa como una petición de confirmación. Si no llega ningún registro y pasa de verdad el momento del cambio, se da la alerta en serio.
 - Con el mismo vehículo, la misma pieza, la misma etapa y el mismo valor orientativo, no se avisa una y otra vez. El registro de lo ya avisado se guarda en el lado del servidor y con eso se decide. Cuando entra un registro de mantenimiento y el valor orientativo pasa al siguiente, con el nuevo valor se vuelve a avisar.
@@ -120,14 +120,10 @@ Ejemplo pobre: enviar el mismo aviso cada vez que se abre la pantalla, o recoger
 
 ## 8. Idiomas, unidades y moneda
 
-- Hay nueve idiomas: japonés, inglés, alemán, español, francés, italiano, coreano, caracteres simplificados y caracteres tradicionales. Los nombres son los del principio.
-- El idioma elegido se recuerda en el lado del servidor. Aunque te vayas y vuelvas, aunque lo abras de nuevo o aunque uses otro aparato, sigue en ese idioma.
 - Los nombres de las piezas se muestran con las palabras habituales de cada país. En español son filtro de aire, filtro de aceite, filtro del habitáculo, bujía de encendido, líquido de frenos, líquido refrigerante, batería, cadena y correa de transmisión. No se sustituyen por expresiones inventadas. No se usan abreviaturas.
-- La manera de escribir las fechas y las cifras se ajusta a cada país. Las notas escritas por la persona usuaria se conservan tal como están escritas.
 - Las unidades de distancia y de cantidad (kilómetros o millas, litros o galones) y el símbolo de la moneda se pueden cambiar según el país. Los valores guardados se unifican en kilómetros y litros, y se cambian al mostrarlos.
 - La manera de expresar el consumo se ajusta a la forma de cada país, por ejemplo kilómetros por litro, litros cada 100 kilómetros o millas por galón.
 - Las notas de la lectura de las fotos y la lista de piezas investigada para el modelo también se muestran en el idioma elegido.
-- Los documentos de cada idioma se escriben con el mismo detalle y la misma calidad. No se traducen tal cual los ejemplos del japonés; también se tienen en cuenta las expresiones propias de cada país.
 
 ## 9. Registros y cálculos
 
@@ -136,8 +132,6 @@ Ejemplo pobre: enviar el mismo aviso cada vez que se abre la pantalla, o recoger
 - Un registro de mantenimiento guarda la fecha, el kilometraje, el contenido y el importe. No incluye una foto del cuentakilómetros ni nada parecido: una vez leída y registrada, la foto se desecha y no se guarda. Un registro que indica una pieza hace confirmado el aviso de esa pieza y vuelve a contar desde ese registro.
 - En el historial no se muestran fotos, y tampoco hay ninguna entrada para añadir una foto a un registro después. Cuando una actualización lleva una instalación existente a esta forma, se borran las fotos que ya estuvieran guardadas dentro. Los registros en sí no se borran.
 - Los registros se pueden corregir y eliminar. Al eliminar un vehículo, antes de borrarlo se muestra de forma clara que también desaparecen los registros de ese vehículo.
-- Los materiales de prueba, como registros de ensayo, no se dejan en el uso real. Cuando termina la comprobación, se borran en ese momento.
-- Los registros personales se guardan solo dentro del espacio de esa persona. En el material distribuido no se incluyen registros personales, valores secretos ni materiales de prueba.
 
 ## 10. Manera de construirlo y confirmación por etapas
 
@@ -151,12 +145,6 @@ La manera de avanzar de quien lo construye es la siguiente:
 6. Al terminar, compararlo con las pantallas de referencia incluidas y corregir las diferencias.
 7. Contar a la persona usuaria qué se ha construido y qué se ha corregido.
 
-El tratamiento de las actualizaciones se pregunta una sola vez, en la configuración inicial: «Cuando salga una versión nueva, ¿puedo actualizarla automáticamente sin preguntarte cada vez?». Si le parece bien, las actualizaciones posteriores se aplican sin preguntar y se avisa cada vez que terminan; si no, se pregunta en cada ocasión. En ambos casos, se puede cambiar después.
-
-Los valores secretos se guardan solo en la configuración del lado del servidor de la pantalla construida. No se escriben valores en conversaciones, registros de actividad ni documentos. Los mecanismos automáticos se escriben abiertamente, sin ocultar sus condiciones, en una forma que la persona usuaria pueda cambiar.
-
-Cuando no se puede construir lo verdadero, no se sale del paso con otra cosa que finge funcionar. Se detiene y se consulta.
-
 ## 11. Sobre las pantallas de referencia
 
 Las pantallas de referencia están en `../../../docs/reference/`. Son muestras en las que no se distinguen los registros personales. Sirven para comparar la disposición de la pantalla, los colores, el lugar del botón de las fotos y la forma de la entrada de fotos. Las cifras y los nombres de los vehículos son de muestra, no registros reales.
@@ -165,8 +153,8 @@ Norma de ampliación y reducción: la disposición de un vehículo por pantalla 
 
 ## 12. El capítulo común y los valores propios de este producto
 
-Este producto sigue el capítulo común (`COMMON.md`, versión 1.1.12).
-La versión del marco que sigue es 1.1.12.
+Este producto sigue el capítulo común (`COMMON.md`, versión 1.2.0).
+La versión del marco que sigue es 1.2.0.
 Cuando el capítulo común y esta especificación se contradicen, el
 capítulo común prevalece. La forma común para las versiones, la
 comprobación de la versión y la actualización, los errores y el
@@ -188,24 +176,12 @@ Las palabras en pantalla para la comprobación a mano son «Buscar actualizacion
 | Rondas que van a mirar fuera | Ninguna. La versión y el aviso solo se comprueban al abrir el espacio y en una comprobación a mano |
 | Si el registro de actividad se muestra en pantalla | No se muestra. No se crea una pantalla para él |
 
-La versión se muestra en la parte inferior de la pantalla de ajustes.
-Durante la actualización solo se muestra en pantalla «Actualizando». El
-texto en pantalla en caso de fracaso es únicamente «Se ha producido un
-error» (en cada idioma), y la razón y las disposiciones internas no se
-muestran en pantalla. Los avisos de error se envían automáticamente al
-punto de recepción común, como en el capítulo común, y su envío se
-escribe también en las indicaciones de la entrada. Ningún elemento de
-ajuste para detenerlos se coloca en pantalla.
-
 ## 13. Conservación de los datos, retirada y fin del uso
 
 - Los registros de repostaje, los registros de mantenimiento, las
   inscripciones de vehículos, los ajustes y la elección del idioma se
   conservan en el espacio de la persona propietaria, y no se pone ningún
   límite superior al número de líneas.
-- El límite superior del registro de actividad es de 500 líneas. Por
-  encima, se suprime empezando por las más antiguas y no se suprimen los
-  registros no terminados.
 - Las fotos se leen, se registran y después se tiran sin conservarse
   (capítulos 3 y 9).
 - Manera de retirar los datos: ninguna. La lista de registros puede
@@ -242,11 +218,3 @@ después de confirmar la respuesta.
 | 4 | Un vehículo nuevo | Dar el modelo e inscribirlo | La lista de piezas se muestra y se pregunta qué sobra y qué se quiere añadir antes de confirmarla |
 | 5 | Un vehículo de segunda mano | Inscribirlo | Las piezas empiezan a contarse como provisionales y no se tratan como confirmadas |
 | 6 | Hay un registro cuyo momento de mantenimiento se acerca | Añadir un registro de repostaje | Se avisa a la conversación principal una sola vez y no se repite |
-| 7 | Seis horas como mínimo desde la última comprobación de la versión | Abrir el espacio | Se comprueban el archivo `version.json` del lugar de distribución y el aviso del servidor de explotación |
-| 8 | Menos de seis horas desde la última comprobación de la versión | Abrir el espacio | La comprobación al abrir no se hace |
-| 9 | La pantalla de ajustes está abierta | Comprobar la versión a mano | Aparece uno de estos textos: «No hay una versión nueva», «La versión tal y cual está disponible» y «No se ha podido comprobar» |
-| 10 | La pantalla de ajustes está abierta | Mirar la parte inferior de la pantalla | La versión actual se muestra |
-| 11 | Condiciones en las que una operación fracasa | Efectuar esa operación | Solo aparece en pantalla «Se ha producido un error», el código y la etapa quedan en el registro de actividad y un aviso se envía al punto de recepción común |
-| 12 | La pantalla de ajustes está abierta | Mirar la pantalla | No hay ningún elemento de ajuste para detener los avisos de error |
-| 13 | Cualquiera de los nueve idiomas | Abrir la pantalla | Se muestra en ese idioma y el idioma elegido se recuerda |
-| 14 | Una actualización está terminada | Abrir la pantalla | Los datos, los ajustes y el idioma quedan y la versión mostrada es la nueva versión |
