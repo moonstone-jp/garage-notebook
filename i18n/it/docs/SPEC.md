@@ -2,7 +2,7 @@
 
 Questa specifica descrive la forma compiuta di Quaderno del garage. Dice com'è fatta la schermata, come si ricevono le fotografie, come si riconosce il veicolo, come si conta la manutenzione e come si danno gli avvisi. Le regole sono scritte come accordi del tipo «si fa così», accompagnati dalla ragione e da un buon esempio e da un esempio scarso. Chi lo realizza deve farlo in modo che corrisponda a questa forma compiuta e, una volta finito, confrontarlo con le schermate di riferimento e correggerlo.
 
-I nomi nelle nove lingue sono i seguenti: in giapponese 愛車手帳, in inglese Garage Notebook, in tedesco Garagen-Notizbuch, in spagnolo Cuaderno del garaje, in francese Carnet du garage, in italiano Quaderno del garage, in coreano 차고 수첩, in caratteri semplificati 车库手帐, in caratteri tradizionali 車庫手帳.
+I nomi nelle nove lingue sono i seguenti: in giapponese 愛車手帳, in inglese Garage Notebook, in tedesco Garagen-Notizbuch, in spagnolo Cuaderno del garaje, in francese Carnet du garage, in italiano Quaderno del garage, in coreano 차고 수첩, in cinese semplificato 车库手帐, in cinese tradizionale 車庫手帳.
 
 La frase di presentazione «Calcolando il consumo di carburante a ogni rifornimento, diamo una ragione per continuare a tenere il registro» va scritta soltanto nei testi di pubblicazione. Non va scritta dentro la schermata. La schermata deve essere facile da guardare, senza spiegazioni eccessive, e pensata in modo semplice.
 
@@ -120,7 +120,7 @@ Esempio scarso: si invia lo stesso avviso ogni volta che si apre la schermata, o
 
 ## 8. Lingua, unità, valuta
 
-- Le lingue sono nove: giapponese, inglese, tedesco, spagnolo, francese, italiano, coreano, caratteri semplificati e caratteri tradizionali. I nomi sono quelli indicati all'inizio.
+- Le lingue sono nove: giapponese, inglese, tedesco, spagnolo, francese, italiano, coreano, cinese semplificato e cinese tradizionale. I nomi sono quelli indicati all'inizio.
 - La lingua scelta si ricorda dal lato del server. Anche allontanandosi e tornando, riaprendo o usando un altro apparecchio, resta quella lingua.
 - I nomi delle parti si danno con le parole di uso comune di quel paese. In italiano: filtro dell'aria, filtro dell'olio, filtro dell'abitacolo, candele di accensione, liquido dei freni, liquido di raffreddamento, batteria, catena, cinghia di trasmissione. Non li si sostituisce con espressioni inventate. Non si usano abbreviazioni.
 - Il modo di scrivere date e numeri si adatta al paese. Le note scritte dalla persona si conservano così come sono state scritte.
@@ -162,88 +162,3 @@ Quando la cosa vera non si riesce a realizzare, non la si sostituisce con qualco
 Le schermate di riferimento si trovano in [../../../docs/reference/](../../../docs/reference/). Sono esempi dai quali non si riconoscono registrazioni personali. Servono a confrontare la disposizione della schermata, i colori, il posto del pulsante delle fotografie e la forma dell'ingresso delle fotografie. I numeri e i nomi dei veicoli sono quelli degli esempi e non sono registrazioni reali.
 
 Regola per l'ingrandimento e la riduzione: la disposizione di una schermata per veicolo non deve rompersi né su un telefono intelligente né su una schermata larga. Si mantiene il rapporto di posizione tra schede, chilometraggio, consumo, prossima manutenzione e pulsante delle fotografie. Il pulsante delle fotografie sta in basso, nello stesso posto.
-
-## 12. Il capitolo comune e i valori propri del prodotto
-
-Questo prodotto segue il capitolo comune (`docs/COMMON.md`, versione 1.1.8).
-La versione del quadro di riferimento che segue è la 1.1.8.
-Se il capitolo comune e questa specifica non concordano, si segue il capitolo comune.
-La forma comune della versione, della conferma della versione e
-dell'aggiornamento, degli errori e del registro di attività, dell'avviso
-automatico degli errori, delle più lingue, dell'installazione, dei dati,
-della schermata e del confronto è quella del capitolo comune.
-Qui si scrivono soltanto i valori propri del prodotto.
-
-| Valore | Valore del Quaderno del garage |
-|---|---|
-| Nome del prodotto (per i codici) | `garage_notebook` |
-| Indirizzo del luogo di distribuzione | https://github.com/moonstone-jp/garage-notebook |
-| Dove si conferma la versione | Il `version.json` del luogo di distribuzione (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). La versione minima supportata e gli avvisi importanti si ricevono con l'avviso del server di gestione (il nome del prodotto è `garage_notebook`) |
-| Il nucleo del prodotto | Far sapere il momento della manutenzione. Il calcolo del consumo di carburante è la ragione per continuare a tenere il registro e non è il nucleo |
-| Che cosa chiedere per prima cosa | La lingua e il paese, il modello del veicolo, se è nuovo o usato, il chilometraggio attuale. Se fare l'aggiornamento automatico lo si chiede una sola volta, come nel capitolo comune |
-| Che cosa aggiungere alla schermata delle impostazioni | La lingua, le unità di distanza e di quantità, la valuta. La base del capitolo comune (aggiornamento automatico, conferma della versione a mano, impostazione per fermare l'avviso degli errori, copia delle informazioni di diagnosi, indicazione della versione) si mette così com'è |
-| Forma dei dati, limite di conservazione, come estrarli, come smettere | Capitolo 13 |
-| Controlli periodici verso l'esterno | Nessuno. La conferma della versione e dell'avviso si fa soltanto all'apertura e nella conferma a mano |
-| Se mostrare il registro di attività sulla schermata | Non si mostra. La schermata non si crea |
-
-Nella parte bassa della schermata delle impostazioni si mostra la versione.
-Durante l'aggiornamento, sulla schermata si mostra soltanto «Aggiornamento in corso».
-Il testo della schermata quando qualcosa fallisce è soltanto
-«Si è verificato un errore» (versione in ciascuna lingua) e il motivo o il
-meccanismo interno non si mostrano sulla schermata.
-L'avviso degli errori si invia automaticamente alla destinazione comune,
-come nel capitolo comune, e l'invio lo si scrive anche nella guida iniziale.
-L'impostazione per fermarlo si mette nella schermata delle impostazioni e
-l'impostazione iniziale è inviarlo.
-
-## 13. Conservazione dei dati, estrazione, come smettere
-
-- Le registrazioni dei rifornimenti, le registrazioni della manutenzione,
-  la registrazione dei veicoli, le impostazioni e la scelta della lingua si
-  conservano dentro lo Spazio della persona proprietaria e non si mette un
-  limite al numero di voci.
-- Il limite del registro di attività è di 500 voci. Oltre, si cancella dalle
-  più vecchie e le registrazioni non completate non si cancellano.
-- Le fotografie, una volta lette e registrate, si buttano via senza
-  conservarle (capitolo 3, capitolo 9).
-- Come estrarre i dati: nessuno. L'elenco delle registrazioni si può vedere
-  sulla schermata, ma un ingresso per estrarlo come documento non si mette.
-- Quando si smette: cancellando lo Spazio, i veicoli, le registrazioni, le
-  impostazioni e il registro di attività si cancellano. Gli avvisi di errore
-  inviati al server di gestione restano soltanto per il periodo di
-  conservazione (90 giorni) e dopo si cancellano.
-  Annullamento della registrazione: nessuno (non c'è una registrazione verso l'esterno).
-
-## 14. Elenco delle operazioni (codice del motivo, fase, condizione di riuscita, tempo massimo di attesa)
-
-I codici comuni sono quelli della tabella del capitolo comune, con il nome
-del prodotto `garage_notebook` davanti.
-Le operazioni proprie del prodotto sono le seguenti.
-La riuscita la si dice dopo aver confermato la risposta.
-
-| Operazione | Codice del motivo (in caso di fallimento) | Fase | Condizione di riuscita | Tempo massimo di attesa | Si può annullare |
-|---|---|---|---|---|---|
-| Ridurre la fotografia | `garage_notebook.photo_read.shrink_failed` | `shrink` | Si è ottenuta una fotografia con il lato lungo di al massimo 1280 pixel | 30 secondi | Si può annullare |
-| Leggere la fotografia | `garage_notebook.photo_read.unreadable` | `read` | I valori letti sono entrati nei campi. Se non si legge, si chiede di nuovo | 120 secondi | Si può annullare |
-| Conservare la registrazione | `garage_notebook.record_save.save_failed` | `save` | Rileggendo la registrazione conservata, tornano gli stessi valori | 30 secondi | Si può annullare (si può correggere e cancellare) |
-| Cercare informazioni sul modello | `garage_notebook.vehicle_register.research_failed` | `research` | L'elenco delle parti è stato mostrato alla persona proprietaria. Le parti che non si riescono a cercare si lasciano provvisorie o si chiede | 300 secondi | Si può annullare |
-| Avvisare nella conversazione principale | `garage_notebook.maintenance_notify.send_failed` | `send` | Si è potuto confermare dalla risposta che l'avviso è arrivato | 60 secondi | Non si può annullare. Per lo stesso veicolo, la stessa parte, la stessa fase e lo stesso riferimento, non si raddoppia |
-
-## 15. Tabella delle condizioni di accettazione
-
-| Numero | Premessa | Operazione | Risultato atteso |
-|---|---|---|---|
-| 1 | Veicolo già registrato | Consegnare le fotografie dello scontrino e del contachilometri | Il veicolo viene riconosciuto, esce il consumo e si passa alla schermata di quel veicolo |
-| 2 | Veicolo già registrato | Premere «Va bene» con la sola fotografia del contachilometri | Viene chiesto «Manutenzione?» e il contenuto della risposta resta nella registrazione della manutenzione |
-| 3 | Registrazione già conservata | Riaprire la schermata | Le fotografie non si mostrano e restano soltanto i dati della registrazione |
-| 4 | Veicolo nuovo | Comunicare il modello e registrarlo | Viene mostrato l'elenco delle parti e, dopo aver chiesto che cosa non serve e che cosa si desidera, si conferma |
-| 5 | Veicolo usato | Registrarlo | Le parti cominciano a contarsi in modo provvisorio e non vengono trattate come confermate |
-| 6 | C'è una registrazione con il momento della manutenzione vicino | Aggiungere una registrazione di rifornimento | Si avvisa una sola volta nella conversazione principale e non si ripete |
-| 7 | Dall'ultima conferma della versione sono passate almeno 6 ore | Aprire lo Spazio | Vengono confermati il `version.json` del luogo di distribuzione e l'avviso del server di gestione |
-| 8 | Dall'ultima conferma della versione sono passate meno di 6 ore | Aprire lo Spazio | La conferma all'apertura non si fa |
-| 9 | La schermata delle impostazioni è aperta | Confermare la versione a mano | Esce uno tra «Non c'è una nuova versione», «C'è la versione ○○» e «Non si è potuto confermare» |
-| 10 | La schermata delle impostazioni è aperta | Guardare la parte bassa della schermata | La versione attuale è mostrata |
-| 11 | Condizione in cui l'operazione fallisce | Fare quell'operazione | Sulla schermata esce soltanto «Si è verificato un errore», nel registro di attività restano codice e fase e l'avviso viene inviato alla destinazione comune |
-| 12 | Impostazione che ferma l'avviso degli errori | L'operazione fallisce | L'avviso non viene inviato e non restano nemmeno avvisi non inviati |
-| 13 | Una delle nove lingue | Aprire la schermata | Si mostra in quella lingua e la lingua scelta è ricordata |
-| 14 | L'aggiornamento è finito | Aprire la schermata | Dati, impostazioni e lingua restano e l'indicazione della versione è la nuova versione |

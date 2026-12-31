@@ -2,7 +2,7 @@
 
 Diese Beschreibung stellt die fertige Form des Garagen-Notizbuchs dar. Sie legt fest, wie der Bildschirm aussieht, wie Fotos entgegengenommen werden, wie das Fahrzeug erkannt wird, wie die Wartung gezählt wird und wie Mitteilungen gegeben werden. Jede Regel ist als Vereinbarung geschrieben — „so wird es gemacht“ — zusammen mit ihrem Grund und sowohl einem guten Beispiel als auch einem kargen Beispiel. Wer es baut, baut auf diese fertige Form hin und vergleicht das Ergebnis, sobald der Bau fertig ist, mit den Referenzbildern und bringt alles in Ordnung, was nicht übereinstimmt.
 
-Der Name lautet in den neun Sprachen wie folgt. Auf Japanisch heißt es 愛車手帳, auf Englisch Garage Notebook, auf Deutsch Garagen-Notizbuch, auf Spanisch Cuaderno del garaje, auf Französisch Carnet du garage, auf Italienisch Quaderno del garage, auf Koreanisch 차고 수첩, in vereinfachten Schriftzeichen 车库手帐 und in traditionellen Schriftzeichen 車庫手帳.
+Der Name lautet in den neun Sprachen wie folgt. Auf Japanisch heißt es 愛車手帳, auf Englisch Garage Notebook, auf Deutsch Garagen-Notizbuch, auf Spanisch Cuaderno del garaje, auf Französisch Carnet du garage, auf Italienisch Quaderno del garage, auf Koreanisch 차고 수첩, auf vereinfachtem Chinesisch 车库手帐 und auf traditionellem Chinesisch 車庫手帳.
 
 Der Satz „Die Berechnung des Kraftstoffverbrauchs bei jedem Tanken schafft die Motivation, alles festzuhalten“ wird nur in den Worten geschrieben, die die Veröffentlichung begleiten. Er wird nirgendwo auf dem Bildschirm geschrieben. Der Bildschirm bleibt leicht anzusehen, erklärt nicht zu viel und wird einfach gedacht.
 
@@ -120,7 +120,7 @@ Karges Beispiel: Dieselbe Mitteilung wird jedes Mal geschickt, wenn der Bildschi
 
 ## 8. Sprachen, Einheiten und Währung
 
-- Es gibt neun Sprachen: Japanisch, Englisch, Deutsch, Spanisch, Französisch, Italienisch, Koreanisch, vereinfachte Schriftzeichen und traditionelle Schriftzeichen. Die Namen lauten wie zu Beginn angegeben.
+- Es gibt neun Sprachen: Japanisch, Englisch, Deutsch, Spanisch, Französisch, Italienisch, Koreanisch, vereinfachtes Chinesisch und traditionelles Chinesisch. Die Namen lauten wie zu Beginn angegeben.
 - Die gewählte Sprache wird auf der Serverseite sich gemerkt. Sie bleibt dieselbe, wenn die Person weggeht und zurückkommt, wenn der Bildschirm erneut geöffnet wird und auf einem anderen Gerät.
 - Die Namen der Teile erscheinen in den alltäglichen Worten des jeweiligen Landes. Auf Deutsch lauten sie Luftfilter, Ölfilter, Innenraumfilter, Zündkerze, Bremsflüssigkeit, Kühlflüssigkeit, Batterie, Kette und Antriebsriemen. Sie werden niemals durch erfundene Umschreibungen ersetzt. Es werden keine Abkürzungen verwendet.
 - Die Schreibweise von Daten und Zahlen folgt dem Land. Eine Anmerkung, die von der Person geschrieben wurde, die das Notizbuch nutzt, wird genau so aufbewahrt, wie sie geschrieben wurde.
@@ -162,93 +162,3 @@ Wenn das wirkliche Werk nicht gebaut werden kann, wird es nicht mit etwas andere
 Die Referenzbilder befinden sich unter `../../../docs/reference/`. Sie sind Muster, die so angelegt sind, dass keine persönliche Aufzeichnung erkannt werden kann. Sie bestehen, damit die Anordnung des Bildschirms, die Farben, der Ort der Schaltfläche für Fotos und die Form des Eingangs für Fotos verglichen werden können. Die Zahlen und die Namen der Fahrzeuge sind die eines Musters, keine wirklichen Aufzeichnungen.
 
 Die Vereinbarung über Vergrößern und Verkleinern: Die Anordnung eines Fahrzeugs auf jedem Bildschirm fällt auf einem Smartphone oder auf einem breiten Bildschirm nicht auseinander. Die Beziehung zwischen den Reitern, dem Kilometerstand, dem Kraftstoffverbrauch, der nächsten Wartungsaufgabe und der Schaltfläche für Fotos bleibt bestehen. Die Schaltfläche für Fotos bleibt am selben Ort, darunter.
-
-## 12. Das gemeinsame Kapitel und die Werte, die diesem Erzeugnis eigen sind
-
-Dieses Erzeugnis folgt dem gemeinsamen Kapitel (`COMMON.md`, Fassung
-1.1.8). Die Fassung des Rahmenwerks, dem es folgt, ist 1.1.8.
-Wo das gemeinsame Kapitel und diese Beschreibung der fertigen Form
-einander widersprechen, geht das gemeinsame Kapitel vor. Die gemeinsame
-Gestalt für Fassungen, die Prüfung der Fassung und die Aktualisierung,
-Fehler und das Tätigkeitsprotokoll, selbsttätige Fehlermitteilungen,
-Sprachen, das Einrichten, Daten, den Bildschirm und den Abgleich folgt
-dem gemeinsamen Kapitel. Hier werden nur die Werte geschrieben, die
-diesem Erzeugnis eigen sind.
-
-| Wert | Der Wert für das Garagen-Notizbuch |
-|---|---|
-| Name des Erzeugnisses (für Codes) | `garage_notebook` |
-| Adresse des Verteilungsortes | https://github.com/moonstone-jp/garage-notebook |
-| Ort, an dem die Fassung geprüft wird | `version.json` am Verteilungsort (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). Die kleinste unterstützte Fassung und wichtige Mitteilungen werden in der Mitteilung vom Betriebsserver entgegengenommen (der Name des Erzeugnisses ist `garage_notebook`) |
-| Der Kern des Erzeugnisses | Wissen zu lassen, wann die Wartung fällig ist. Die Berechnung des Kraftstoffverbrauchs ist die Motivation, die Aufzeichnung zu führen, und ist nicht der Kern |
-| Was zuerst gefragt wird | Sprache und Land, das Modell des Fahrzeugs, ob es neu oder gebraucht gekauft wurde, und der gegenwärtige Kilometerstand. Ob die Aktualisierung selbsttätig ist, wird einmal gefragt, wie im gemeinsamen Kapitel |
-| Was zum Einstellungsbildschirm hinzukommt | Sprache, Einheiten für Strecke und Menge und Währung. Die Grundlagen aus dem gemeinsamen Kapitel (selbsttätige Aktualisierung, eine Prüfung der Fassung von Hand, die Einstellung, die Fehlermitteilungen anzuhalten, das Kopieren von Angaben zur Fehlersuche und das Zeigen der Fassung) werden so gesetzt, wie sie sind |
-| Gestalt der Daten, Obergrenze der Aufbewahrung, Art der Entnahme, Art der Beendigung der Nutzung | Kapitel 13 |
-| Streifen, die nach außen sehen gehen | Keine. Die Fassung und die Mitteilung werden nur geprüft, wenn der Space geöffnet wird und wenn von Hand geprüft wird |
-| Ob das Tätigkeitsprotokoll auf dem Bildschirm gezeigt wird | Es wird nicht gezeigt. Kein Bildschirm wird dafür gebaut |
-
-Die Fassung wird am unteren Rand des Einstellungsbildschirms gezeigt.
-Während der Aktualisierung wird auf dem Bildschirm nur „Aktualisierung
-läuft“ gezeigt. Der Wortlaut auf dem Bildschirm, wenn etwas misslungen
-ist, ist nur „Ein Fehler ist aufgetreten“ (in jeder Sprache), und der
-Grund und die inneren Anordnungen werden nicht auf dem Bildschirm
-gezeigt. Fehlermitteilungen werden selbsttätig an den gemeinsamen
-Empfangsort geschickt, wie im gemeinsamen Kapitel, und ihr Schicken wird
-auch in der Anleitung am Eingang geschrieben. Eine Einstellung, sie
-anzuhalten, wird auf den Einstellungsbildschirm gesetzt, und die
-Voreinstellung ist, sie zu schicken.
-
-## 13. Aufbewahrung der Daten, Entnahme und Beendigung der Nutzung
-
-- Aufzeichnungen des Tankens, Aufzeichnungen der Wartung, Eintragungen
-  von Fahrzeugen, Einstellungen und die Wahl der Sprache werden im
-  Space der Eigentümerin oder des Eigentümers aufbewahrt, und keine
-  Obergrenze wird für die Zahl der Einträge gesetzt.
-- Die Obergrenze für das Tätigkeitsprotokoll ist 500 Einträge. Darüber
-  hinaus werden Einträge vom ältesten an entfernt, und Aufzeichnungen,
-  die nicht abgeschlossen sind, werden nicht entfernt.
-- Fotos werden gelesen, aufgezeichnet und dann verworfen, ohne
-  aufbewahrt zu werden (Kapitel 3 und 9).
-- Art der Entnahme der Daten: keine. Die Liste der Aufzeichnungen kann
-  auf dem Bildschirm gesehen werden, aber kein Eingang, sie als Datei
-  zu entnehmen, wird gesetzt.
-- Wenn die Nutzung beendet wird: Das Entfernen des Space entfernt die
-  Fahrzeuge, die Aufzeichnungen, die Einstellungen und das
-  Tätigkeitsprotokoll. Fehlermitteilungen, die an den Betriebsserver
-  geschickt worden sind, bleiben nur für die Zeit der Aufbewahrung (90
-  Tage) und werden danach entfernt. Aufhebung einer Eintragung: keine
-  (es gibt keine Eintragung bei etwas Äußerem).
-
-## 14. Liste der Vorgänge (Gründe als Code, Stufen, Bedingungen für den Erfolg, Obergrenzen der Wartezeit)
-
-Die gemeinsamen Codes folgen der Tabelle im gemeinsamen Kapitel, mit dem
-Namen des Erzeugnisses `garage_notebook` an den Anfang gesetzt. Die
-Vorgänge, die diesem Erzeugnis eigen sind, sind die folgenden. Von
-Erfolg wird erst gesprochen, nachdem die Antwort bestätigt worden ist.
-
-| Vorgang | Grund als Code (wenn er misslingt) | Stufe | Bedingung für den Erfolg | Obergrenze der Wartezeit | Kann er rückgängig gemacht werden |
-|---|---|---|---|---|---|
-| Ein Foto kleiner machen | `garage_notebook.photo_read.shrink_failed` | `shrink` | Ein Foto, dessen lange Seite höchstens 1280 Bildpunkte ist, ist erlangt worden | 30 Sekunden | Er kann rückgängig gemacht werden |
-| Ein Foto lesen | `garage_notebook.photo_read.unreadable` | `read` | Die gelesenen Werte sind in die Felder gegangen. Wo sie nicht gelesen werden können, wird die Nutzerin oder der Nutzer noch einmal gefragt | 120 Sekunden | Er kann rückgängig gemacht werden |
-| Eine Aufzeichnung aufbewahren | `garage_notebook.record_save.save_failed` | `save` | Die aufbewahrte Aufzeichnung wird zurückgelesen und dieselben Werte kommen zurück | 30 Sekunden | Er kann rückgängig gemacht werden (sie kann berichtigt und entfernt werden) |
-| Das Modell recherchieren | `garage_notebook.vehicle_register.research_failed` | `research` | Die Liste der Teile ist der Eigentümerin oder dem Eigentümer gezeigt worden. Ein Teil, das nicht recherchiert werden kann, wird vorläufig eingeordnet oder die Eigentümerin oder der Eigentümer wird dazu gefragt | 300 Sekunden | Er kann rückgängig gemacht werden |
-| Den Hauptchat benachrichtigen | `garage_notebook.maintenance_notify.send_failed` | `send` | Dass die Mitteilung angekommen ist, ist in der Antwort bestätigt worden | 60 Sekunden | Er kann nicht rückgängig gemacht werden. Er wird für dasselbe Fahrzeug, dasselbe Teil, dieselbe Stufe und denselben Richtwert nicht verdoppelt |
-
-## 15. Tabelle der Abnahmebedingungen
-
-| Nummer | Ausgangspunkt | Vorgang | Erwartetes Ergebnis |
-|---|---|---|---|
-| 1 | Ein Fahrzeug ist eingetragen | Fotos des Belegs und des Tachos weitergeben | Das Fahrzeug wird erkannt, der Kraftstoffverbrauch erscheint, und der Bildschirm wechselt zu diesem Fahrzeug |
-| 2 | Ein Fahrzeug ist eingetragen | Mit nur einem Foto des Tachos „In Ordnung“ drücken | Die Nutzerin oder der Nutzer wird „Wartung?“ gefragt, und was sie oder er antwortet, bleibt in der Aufzeichnung der Wartung |
-| 3 | Eine Aufzeichnung ist aufbewahrt | Den Bildschirm noch einmal öffnen | Kein Foto wird gezeigt, und nur die Daten der Aufzeichnung bleiben |
-| 4 | Ein neues Fahrzeug | Das Modell angeben und es eintragen | Die Liste der Teile wird gezeigt, und die Nutzerin oder der Nutzer wird gefragt, was nicht gebraucht wird und was gewünscht ist, bevor sie bestätigt wird |
-| 5 | Ein gebrauchtes Fahrzeug | Es eintragen | Die Teile beginnen, vorläufig gezählt zu werden, und werden nicht als bestätigt behandelt |
-| 6 | Es gibt eine Aufzeichnung, deren Wartungszeit näher rückt | Eine Aufzeichnung des Tankens hinzufügen | Der Hauptchat wird nur einmal benachrichtigt, und es wird nicht wiederholt |
-| 7 | Mindestens sechs Stunden seit der letzten Prüfung der Fassung | Den Space öffnen | `version.json` am Verteilungsort und die Mitteilung vom Betriebsserver werden geprüft |
-| 8 | Weniger als sechs Stunden seit der letzten Prüfung der Fassung | Den Space öffnen | Die Prüfung beim Öffnen wird nicht vorgenommen |
-| 9 | Der Einstellungsbildschirm ist offen | Die Fassung von Hand prüfen | Eines von „Es gibt keine neue Fassung“, „Fassung Soundso ist vorhanden“ und „Es konnte nicht geprüft werden“ erscheint |
-| 10 | Der Einstellungsbildschirm ist offen | Den unteren Rand des Bildschirms ansehen | Die gegenwärtige Fassung wird gezeigt |
-| 11 | Bedingungen, unter denen ein Vorgang misslingt | Diesen Vorgang ausführen | Nur „Ein Fehler ist aufgetreten“ erscheint auf dem Bildschirm, der Code und die Stufe bleiben im Tätigkeitsprotokoll, und eine Mitteilung wird an den gemeinsamen Empfangsort geschickt |
-| 12 | Die Einstellung, die Fehlermitteilungen anzuhalten, ist eingeschaltet | Ein Vorgang misslingt | Keine Mitteilung wird geschickt, und keine Mitteilung, die auf das Schicken wartet, bleibt |
-| 13 | Irgendeine der neun Sprachen | Den Bildschirm öffnen | Er wird in dieser Sprache gezeigt, und die gewählte Sprache wird sich gemerkt |
-| 14 | Eine Aktualisierung ist beendet | Den Bildschirm öffnen | Die Daten, die Einstellungen und die Sprache bleiben, und die gezeigte Fassung ist die neue Fassung |

@@ -5,10 +5,10 @@ description: "Garage Notebook gives you a reason to keep records by working out 
 
 # Garage Notebook — a guide to setting it up
 
-This document exists in other languages as well (in the neighbouring language folders under `../`: Japanese, German, Spanish, French, Italian, Korean, and simplified characters and traditional characters). If there is an edition in the language of the person using it, please guide them with that edition.
+This document exists in other languages as well (in the neighbouring language folders under `../`: Japanese, German, Spanish, French, Italian, Korean, and Simplified and Traditional Chinese). If there is an edition in the language of the person using it, please guide them with that edition.
 
 Published by moonstone (an individual publisher)
-Included material: the specification in `docs/SPEC.md`, the Common Chapter in `docs/COMMON.md`, reference screens in `../../docs/reference/`, and update documents in `../../docs/updates/`
+Included material: the specification in `docs/SPEC.md`, reference screens in `../../docs/reference/`, and update documents in `../../docs/updates/`
 
 ## About this document
 
@@ -49,10 +49,6 @@ This is a guide for you, the person who has taken an interest in Garage Notebook
 5. Build it, checking with you at each stage.
 6. Once it is built, compare it with the included reference screens and put right anything that is out of line.
 7. Report to you what was built and what was put right.
-
-The common form for versions, updates, errors, languages and the like follows the included Common Chapter, `docs/COMMON.md`. Where it disagrees with the specification, the Common Chapter prevails.
-
-When an operation has failed, only the product name and version, the operation and reason code, the stage, the time it occurred, the language of the screen and the kind of device are notified automatically to the common receiving point on the operating side (lab.moonstone.jp). Bodies of text, images, secret values, and information that could identify the user are not sent. The notices can be stopped on the settings screen, and the default is to send them. At the time of installation, please explain this to the person who will use it.
 
 How updates are handled is asked once, at the time of the first setting up: "When a new version comes out, may it be updated automatically without asking you each time?" If the answer is yes, later updates are applied without asking, with a note each time one finishes; if the answer is no, you are asked each time. Either way, the choice can be changed afterwards.
 

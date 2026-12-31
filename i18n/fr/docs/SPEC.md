@@ -2,7 +2,7 @@
 
 Cette spécification décrit la forme terminée du Carnet du garage. Elle explique comment est l'écran, comment les photos sont reçues, comment le véhicule est déterminé, comment l'entretien est compté et comment les avis sont donnés. Les règles sont écrites comme des accords du genre « on fait ainsi ». Elles sont accompagnées de leur raison et d'exemples réussis et d'exemples décevants. La personne qui le construit doit le faire de manière à correspondre à cette forme terminée et, une fois le travail fini, le comparer aux écrans de référence et le corriger.
 
-Le nom dans les neuf langues est le suivant : en japonais, 愛車手帳 ; en anglais, Garage Notebook ; en allemand, Garagen-Notizbuch ; en espagnol, Cuaderno del garaje ; en français, Carnet du garage ; en italien, Quaderno del garage ; en coréen, 차고 수첩 ; en caractères simplifiés, 车库手帐 ; et en caractères traditionnels, 車庫手帳.
+Le nom dans les neuf langues est le suivant : en japonais, 愛車手帳 ; en anglais, Garage Notebook ; en allemand, Garagen-Notizbuch ; en espagnol, Cuaderno del garaje ; en français, Carnet du garage ; en italien, Quaderno del garage ; en coréen, 차고 수첩 ; en chinois simplifié, 车库手帐 ; et en chinois traditionnel, 車庫手帳.
 
 La phrase de présentation « En calculant la consommation de carburant à chaque plein, on donne envie de continuer à tenir le carnet » ne s'écrit que dans les textes de publication. Elle ne s'écrit pas dans l'écran. L'écran doit être facile à regarder, sans trop expliquer, et pensé simplement.
 
@@ -120,7 +120,7 @@ Exemple décevant : envoyer le même avis chaque fois que l'écran est ouvert, o
 
 ## 8. Langues, unités et monnaie
 
-- Il y a neuf langues : le japonais, l'anglais, l'allemand, l'espagnol, le français, l'italien, le coréen, les caractères simplifiés et les caractères traditionnels. Les noms sont ceux du début.
+- Il y a neuf langues : le japonais, l'anglais, l'allemand, l'espagnol, le français, l'italien, le coréen, le chinois simplifié et le chinois traditionnel. Les noms sont ceux du début.
 - La langue choisie est retenue du côté serveur. Même si vous partez et revenez, même si vous rouvrez ou même si vous utilisez un autre appareil, elle reste la même.
 - Les noms des pièces sont montrés avec les mots habituels de chaque pays. En français, ce sont filtre à air, filtre à huile, filtre d'habitacle, bougie d'allumage, liquide de frein, liquide de refroidissement, batterie, chaîne et courroie de transmission. On ne les remplace pas par des expressions inventées. On n'utilise pas d'abréviations.
 - La manière d'écrire les dates et les chiffres s'ajuste à chaque pays. Les remarques écrites par la personne utilisatrice sont conservées telles qu'elles sont écrites.
@@ -162,91 +162,3 @@ Quand on ne peut pas construire la chose véritable, on ne s'en tire pas avec au
 Les écrans de référence se trouvent dans `../../../docs/reference/`. Ce sont des exemples dans lesquels on ne distingue pas les enregistrements personnels. Ils servent à comparer la disposition de l'écran, les couleurs, l'endroit du bouton des photos et la forme de l'entrée des photos. Les chiffres et les noms de véhicules sont des exemples, pas des enregistrements réels.
 
 Règle d'agrandissement et de réduction : la disposition d'un véhicule par écran ne se casse ni sur un téléphone intelligent ni sur un écran large. On garde le rapport de position entre les onglets, le kilométrage, la consommation, le prochain entretien et le bouton des photos. Le bouton des photos est placé en bas, au même endroit.
-
-## 12. Le chapitre commun et les valeurs propres à ce produit
-
-Ce produit suit le chapitre commun (`COMMON.md`, version 1.1.8).
-La version du cadre qu'il suit est 1.1.8.
-Lorsque le chapitre commun et cette spécification se contredisent, le
-chapitre commun l'emporte. La forme commune pour les versions, la
-vérification de la version et la mise à jour, les erreurs et le journal
-d'activité, les avis d'erreur automatiques, les langues,
-l'installation, les données, l'écran et la comparaison suit le chapitre
-commun. On n'écrit ici que les valeurs propres à ce produit.
-
-| Valeur | Valeur pour le Carnet du garage |
-|---|---|
-| Nom du produit (pour les codes) | `garage_notebook` |
-| Adresse du lieu de distribution | https://github.com/moonstone-jp/garage-notebook |
-| Endroit où la version est vérifiée | Le fichier `version.json` du lieu de distribution (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). La version minimale prise en charge et les avis importants se reçoivent dans l'avis du serveur d'exploitation (le nom du produit est `garage_notebook`) |
-| Le cœur du produit | Faire savoir quand l'entretien arrive à échéance. Le calcul de la consommation de carburant est la motivation pour tenir le carnet, et ce n'est pas le cœur |
-| Ce que l'on demande d'abord | La langue et le pays, le modèle du véhicule, s'il est neuf ou d'occasion et le kilométrage actuel. On demande une seule fois si la mise à jour est automatique, comme dans le chapitre commun |
-| Ce qui est ajouté à l'écran des réglages | La langue, les unités de distance et de quantité, et la monnaie. Les éléments de base du chapitre commun (mise à jour automatique, vérification de la version à la main, réglage pour arrêter les avis d'erreur, copie des informations de diagnostic et affichage de la version) se placent tels quels |
-| Forme des données, limite supérieure de conservation, manière de les retirer, manière de cesser l'utilisation | Chapitre 13 |
-| Rondes qui vont regarder à l'extérieur | Aucune. La version et l'avis ne se vérifient qu'à l'ouverture de l'espace et lors d'une vérification à la main |
-| Le journal d'activité est-il montré à l'écran | Il ne se montre pas. On ne crée pas d'écran pour lui |
-
-La version s'affiche au bas de l'écran des réglages. Pendant la mise à
-jour, on n'affiche à l'écran que « Mise à jour en cours ». Le texte à
-l'écran en cas d'échec est uniquement « Une erreur s'est produite »
-(dans chaque langue), et la raison et les dispositions internes ne
-s'affichent pas à l'écran. Les avis d'erreur s'envoient automatiquement
-au point de réception commun, comme dans le chapitre commun, et leur
-envoi s'écrit aussi dans les indications de l'entrée. Un réglage pour
-les arrêter se place sur l'écran des réglages et, par défaut, on les
-envoie.
-
-## 13. Conservation des données, retrait et fin de l'utilisation
-
-- Les enregistrements de pleins, les enregistrements d'entretien, les
-  inscriptions de véhicules, les réglages et le choix de la langue sont
-  conservés dans l'espace de la personne propriétaire, et l'on ne met
-  aucune limite supérieure au nombre de lignes.
-- La limite supérieure du journal d'activité est de 500 lignes. Au-delà,
-  on supprime en partant des plus anciennes et l'on ne supprime pas les
-  enregistrements non terminés.
-- Les photos sont lues, enregistrées, puis jetées sans être conservées
-  (chapitres 3 et 9).
-- Manière de retirer les données : aucune. La liste des enregistrements
-  peut se voir à l'écran, mais on ne place aucune entrée pour la retirer
-  sous forme de fichier.
-- Lorsque l'utilisation cesse : supprimer l'espace supprime les
-  véhicules, les enregistrements, les réglages et le journal d'activité.
-  Les avis d'erreur envoyés au serveur d'exploitation ne restent que
-  pendant la durée de conservation (90 jours) et se suppriment ensuite.
-  Annulation d'une inscription : aucune (il n'y a pas d'inscription
-  auprès de l'extérieur).
-
-## 14. Liste des opérations (codes de raison, étapes, conditions de réussite, limites supérieures du temps d'attente)
-
-Les codes communs suivent le tableau du chapitre commun, avec le nom du
-produit `garage_notebook` placé au début. Les opérations propres à ce
-produit sont les suivantes. On ne parle de réussite qu'après avoir
-confirmé la réponse.
-
-| Opération | Code de raison (en cas d'échec) | Étape | Condition de réussite | Limite supérieure du temps d'attente | Peut-elle s'annuler |
-|---|---|---|---|---|---|
-| Réduire une photo | `garage_notebook.photo_read.shrink_failed` | `shrink` | On a obtenu une photo dont le côté le plus long fait au plus 1280 pixels | 30 secondes | Elle peut s'annuler |
-| Lire une photo | `garage_notebook.photo_read.unreadable` | `read` | Les valeurs lues sont entrées dans les champs. Lorsqu'elles ne peuvent pas se lire, on redemande à la personne utilisatrice | 120 secondes | Elle peut s'annuler |
-| Conserver un enregistrement | `garage_notebook.record_save.save_failed` | `save` | On relit l'enregistrement conservé et les mêmes valeurs reviennent | 30 secondes | Elle peut s'annuler (on peut le corriger et le supprimer) |
-| Rechercher le modèle | `garage_notebook.vehicle_register.research_failed` | `research` | La liste des pièces a été montrée à la personne propriétaire. Une pièce que l'on ne peut pas rechercher se laisse en provisoire ou se demande à la personne propriétaire | 300 secondes | Elle peut s'annuler |
-| Avertir la discussion principale | `garage_notebook.maintenance_notify.send_failed` | `send` | On a confirmé dans la réponse que l'avis est arrivé | 60 secondes | Elle ne peut pas s'annuler. Elle ne se dédouble pas pour le même véhicule, la même pièce, la même étape et la même valeur indicative |
-
-## 15. Tableau des conditions d'acceptation
-
-| Numéro | Point de départ | Opération | Résultat attendu |
-|---|---|---|---|
-| 1 | Un véhicule est inscrit | Remettre les photos du reçu et du compteur kilométrique | Le véhicule est déterminé, la consommation apparaît et l'écran passe à ce véhicule |
-| 2 | Un véhicule est inscrit | Appuyer sur « D'accord » avec seulement une photo du compteur kilométrique | On demande « Entretien ? » et la réponse reste dans l'enregistrement d'entretien |
-| 3 | Un enregistrement est conservé | Rouvrir l'écran | Aucune photo ne s'affiche et seules les données de l'enregistrement restent |
-| 4 | Un nouveau véhicule | Donner le modèle et l'inscrire | La liste des pièces est montrée et l'on demande ce qui est en trop et ce que l'on veut ajouter avant de la confirmer |
-| 5 | Un véhicule d'occasion | L'inscrire | Les pièces commencent à se compter en provisoire et ne sont pas traitées comme confirmées |
-| 6 | Il y a un enregistrement dont le moment d'entretien approche | Ajouter un enregistrement de plein | La discussion principale est avertie une seule fois et cela ne se répète pas |
-| 7 | Six heures au moins depuis la dernière vérification de la version | Ouvrir l'espace | Le fichier `version.json` du lieu de distribution et l'avis du serveur d'exploitation sont vérifiés |
-| 8 | Moins de six heures depuis la dernière vérification de la version | Ouvrir l'espace | La vérification à l'ouverture ne se fait pas |
-| 9 | L'écran des réglages est ouvert | Vérifier la version à la main | L'un de ces textes apparaît : « Il n'y a pas de nouvelle version », « La version telle et telle est disponible » et « La vérification n'a pas pu se faire » |
-| 10 | L'écran des réglages est ouvert | Regarder le bas de l'écran | La version actuelle s'affiche |
-| 11 | Des conditions dans lesquelles une opération échoue | Effectuer cette opération | Seul « Une erreur s'est produite » apparaît à l'écran, le code et l'étape restent dans le journal d'activité et un avis s'envoie au point de réception commun |
-| 12 | Le réglage pour arrêter les avis d'erreur est activé | Une opération échoue | Aucun avis ne s'envoie et aucun avis en attente d'envoi ne reste |
-| 13 | L'une quelconque des neuf langues | Ouvrir l'écran | Il s'affiche dans cette langue et la langue choisie est retenue |
-| 14 | Une mise à jour est terminée | Ouvrir l'écran | Les données, les réglages et la langue restent et la version affichée est la nouvelle version |

@@ -1,6 +1,6 @@
 # Quaderno del garage
 
-Le versioni nelle altre lingue si trovano in `i18n/`: [日本語](../../README.md)／[English](../en/README.md)／[Deutsch](../de/README.md)／[Español](../es/README.md)／[Français](../fr/README.md)／[한국어](../ko/README.md)／[简体字](../zh-Hans/README.md)／[繁體字](../zh-Hant/README.md)
+Le versioni nelle altre lingue si trovano in `i18n/`: [日本語](../../README.md)／[English](../en/README.md)／[Deutsch](../de/README.md)／[Español](../es/README.md)／[Français](../fr/README.md)／[한국어](../ko/README.md)／[简体中文](../zh-Hans/README.md)／[繁體中文](../zh-Hant/README.md)
 
 **Calcolando il consumo di carburante a ogni rifornimento, diamo una ragione per continuare a tenere il registro.**
 
@@ -11,7 +11,7 @@ Si possono registrare più veicoli. Ogni schermata mostra un solo veicolo e si p
 - Automobili e motociclette si usano nella stessa forma. Anche gli scooter ne fanno parte.
 - Lo stato della manutenzione è soltanto di due tipi: «confermato» e «provvisorio». Per un veicolo nuovo si conta in modo confermato dal momento della registrazione; per un veicolo usato si comincia a contare in modo provvisorio. Se, restando provvisorio, si supera la vera scadenza di sostituzione, l'avviso diventa serio.
 - Quando una scadenza si avvicina o viene superata, l'avviso arriva non solo sulla schermata, ma anche nella conversazione principale. Lo stesso avviso non viene ripetuto più e più volte.
-- Le lingue sono nove: giapponese, inglese, tedesco, spagnolo, francese, italiano, coreano, caratteri semplificati e caratteri tradizionali. La lingua scelta viene ricordata e resta la stessa anche dopo essersi allontanati e tornati. Anche le unità di distanza e di quantità e la valuta si possono adattare al proprio paese.
+- Le lingue sono nove: giapponese, inglese, tedesco, spagnolo, francese, italiano, coreano, cinese semplificato e cinese tradizionale. La lingua scelta viene ricordata e resta la stessa anche dopo essersi allontanati e tornati. Anche le unità di distanza e di quantità e la valuta si possono adattare al proprio paese.
 - I nomi delle parti sono quelli di uso comune nel proprio paese. In italiano, per esempio: filtro dell'aria, filtro dell'olio, filtro dell'abitacolo, candele di accensione, liquido dei freni, liquido di raffreddamento, batteria, catena, cinghia di trasmissione.
 - La fotografia del libretto di circolazione può servire come punto di partenza per la registrazione. Si leggono soltanto modello, anno e tipo; nome, indirizzo, numero di telaio e simili non vengono conservati.
 - Le fotografie dello scontrino e del contachilometri vengono lette, registrate e poi buttate via; non vengono conservate. Restano soltanto i dati: la data, il chilometraggio, la quantità, l'importo, il prezzo per unità, se a serbatoio pieno o no, le note e la manutenzione eseguita. Nella cronologia non si mostrano fotografie, e non esiste nemmeno un ingresso per allegare una fotografia a una registrazione in un secondo momento. Prima di inviare una fotografia, la si riduce in modo che il lato lungo misuri al massimo 1280 pixel, e le fotografie si leggono una alla volta.
@@ -49,19 +49,12 @@ Mettete l'intera cartella che contiene `SKILL.md` nel luogo in cui il vostro age
 |---|---|
 | `SKILL.md` | Punto di partenza per le persone: presentazione dello strumento e regole |
 | `docs/SPEC.md` | Specifica (descrizione della forma compiuta: schermata, ingresso delle fotografie, riconoscimento del veicolo, conteggio della manutenzione, forma degli avvisi, lingua e unità, procedimento per rifarlo e distribuirlo) |
-| `docs/COMMON.md` | Capitolo comune (testo uguale in tutti i prodotti: la forma comune della versione, dell'aggiornamento, degli errori, delle più lingue e altro) |
 | `../../docs/reference/` | Schermate di riferimento (esempi dai quali non si riconoscono registrazioni personali) |
 | `../../docs/updates/` | Documenti di aggiornamento per ciascuna versione (la forma completa e attuale delle parti cambiate) |
-| `i18n/` | Versioni nelle varie lingue (punto di partenza, specifica, capitolo comune, documenti di aggiornamento) |
+| `i18n/` | Versioni nelle varie lingue (punto di partenza e specifica) |
 | `version.json` | Versione attuale |
 | `CHANGELOG.md` | Registro delle modifiche |
 
 ## A proposito della versione
 
 La versione viene pubblicata in `version.json` e il registro delle modifiche si trova in `CHANGELOG.md`.
-
-## A proposito dell'avviso degli errori
-
-Quando un'operazione fallisce, soltanto il nome e la versione del prodotto, l'operazione e il codice del motivo, la fase, l'ora in cui è avvenuto, la lingua della schermata e il tipo di dispositivo vengono avvisati automaticamente alla destinazione comune della parte che gestisce (lab.moonstone.jp). Non vengono inviati testi, nomi delle altre persone, immagini, valori segreti, indirizzi o posizioni, né informazioni che possano identificare la persona che usa. Si può fermare nella schermata delle impostazioni (l'impostazione iniziale è inviarlo).
-
-Quando avete difficoltà, usate prima di tutto la copia delle informazioni di diagnosi nella schermata delle impostazioni. Il contatto per le domande è il luogo di distribuzione https://github.com/moonstone-jp/garage-notebook.

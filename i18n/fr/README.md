@@ -1,6 +1,6 @@
 # Carnet du garage
 
-Les versions dans les autres langues se trouvent dans `i18n/` : [日本語](../../README.md)／[English](../en/README.md)／[Deutsch](../de/README.md)／[Español](../es/README.md)／[Italiano](../it/README.md)／[한국어](../ko/README.md)／[简体字](../zh-Hans/README.md)／[繁體字](../zh-Hant/README.md)
+Les versions dans les autres langues se trouvent dans `i18n/` : [日本語](../../README.md)／[English](../en/README.md)／[Deutsch](../de/README.md)／[Español](../es/README.md)／[Italiano](../it/README.md)／[한국어](../ko/README.md)／[简体中文](../zh-Hans/README.md)／[繁體中文](../zh-Hant/README.md)
 
 **En calculant la consommation de carburant à chaque plein, on donne envie de continuer à tenir le carnet.**
 
@@ -11,7 +11,7 @@ Plusieurs véhicules peuvent être enregistrés. Chaque écran montre un seul v�
 - Les motos et les voitures s'utilisent sous une même forme. Les scooters y entrent aussi.
 - L'état de l'entretien ne peut être que « confirmé » ou « provisoire ». Un véhicule neuf est compté comme confirmé dès l'enregistrement ; un véhicule d'occasion commence à être compté comme provisoire. Si quelque chose reste provisoire et que le moment du changement passe pour de bon, l'alerte est donnée sérieusement.
 - Quand le moment approche et quand il est passé, l'avis est donné non seulement sur l'écran, mais aussi dans la discussion principale. Le même avis n'est pas répété sans cesse.
-- Il y a neuf langues : le japonais, l'anglais, l'allemand, l'espagnol, le français, l'italien, le coréen, les caractères simplifiés et les caractères traditionnels. La langue choisie est retenue et, même si vous partez et revenez, elle reste la même. Les unités de distance et de quantité, ainsi que la monnaie, peuvent aussi être changées selon le pays.
+- Il y a neuf langues : le japonais, l'anglais, l'allemand, l'espagnol, le français, l'italien, le coréen, le chinois simplifié et le chinois traditionnel. La langue choisie est retenue et, même si vous partez et revenez, elle reste la même. Les unités de distance et de quantité, ainsi que la monnaie, peuvent aussi être changées selon le pays.
 - Les noms des pièces s'affichent avec les mots habituels de chaque pays. En français, ce sera par exemple filtre à air, filtre à huile, filtre d'habitacle, bougie d'allumage, liquide de frein, liquide de refroidissement, batterie, chaîne et courroie de transmission.
 - Une photo du certificat d'immatriculation peut servir de point de départ à l'enregistrement. Seuls le modèle, l'année et la variante sont lus ; le nom, l'adresse, le numéro de série et les autres données de ce genre ne sont pas conservés.
 - Les photos du reçu et du compteur sont lues, enregistrées, puis jetées ; elles ne sont pas conservées. Il ne reste que les données : la date, le kilométrage, la quantité, le montant, le prix par unité, si le réservoir a été rempli ou non, les remarques et l'entretien effectué. Aucune photo n'est montrée dans l'historique, et il n'existe pas non plus d'entrée pour joindre une photo à un enregistrement après coup. Avant d'envoyer une photo, on la réduit pour que son grand côté mesure au plus 1280 pixels, et les photos sont lues une par une.
@@ -49,19 +49,12 @@ Placez le dossier entier qui contient `SKILL.md` à l'endroit où votre agent ra
 |---|---|
 | `SKILL.md` | Entrée pour les personnes. Présentation de l'outil et ses règles |
 | `docs/SPEC.md` | Spécification (description de la forme terminée : écran, entrée des photos, détermination du véhicule, manière de compter l'entretien, forme des avis, langues et unités, et procédure pour le refaire et le distribuer) |
-| `docs/COMMON.md` | Chapitre commun (le même texte dans tous les produits : la forme commune pour les versions, les mises à jour, les erreurs, les langues et les choses semblables) |
 | `../../docs/reference/` | Écrans de référence (exemples dans lesquels on ne distingue pas les enregistrements personnels) |
 | `../../docs/updates/` | Documents de mise à jour de chaque version (la forme complète et actuelle de la partie qui a changé) |
-| `../` | Versions dans chaque langue (entrée, spécification, chapitre commun et documents de mise à jour) |
+| `../` | Versions dans chaque langue (entrée et spécification) |
 | `../../version.json` | Version actuelle |
 | `../../CHANGELOG.md` | Historique des changements |
 
 ## À propos des versions
 
 La version est publiée dans `../../version.json` et l'historique des changements est conservé dans `../../CHANGELOG.md`.
-
-## À propos des avis d'erreur
-
-Lorsqu'une opération a échoué, seuls le nom et la version du produit, l'opération et le code de raison, l'étape, le moment où cela s'est produit, la langue de l'écran et le genre d'appareil sont avertis automatiquement au point de réception commun du côté de l'exploitation (lab.moonstone.jp). Les corps de texte, le nom de l'autre personne, les images, les valeurs secrètes, les adresses et les lieux, et les informations qui pourraient identifier la personne utilisatrice ne sont pas envoyés. On peut arrêter les avis sur l'écran des réglages (par défaut, on les envoie).
-
-En cas de difficulté, veuillez d'abord utiliser la copie des informations de diagnostic sur l'écran des réglages. L'endroit où s'adresser est le lieu de distribution, https://github.com/moonstone-jp/garage-notebook.

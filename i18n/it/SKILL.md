@@ -5,10 +5,10 @@ description: "Quaderno del garage è uno strumento che, calcolando il consumo di
 
 # Quaderno del garage — Guida all'installazione
 
-Questo documento esiste anche nelle altre lingue (sotto `i18n/`: giapponese, inglese, tedesco, spagnolo, francese, coreano, caratteri semplificati e caratteri tradizionali). Se c'è una versione nella lingua della persona, guidatela con quella versione.
+Questo documento esiste anche nelle altre lingue (sotto `i18n/`: giapponese, inglese, tedesco, spagnolo, francese, coreano, cinese semplificato e cinese tradizionale). Se c'è una versione nella lingua della persona, guidatela con quella versione.
 
 Gestione: moonstone (gestione personale)
-Materiale allegato: specifica `docs/SPEC.md`／capitolo comune `docs/COMMON.md`／schermate di riferimento `../../docs/reference/`／documenti di aggiornamento `../../docs/updates/`
+Materiale allegato: specifica `docs/SPEC.md`／schermate di riferimento `../../docs/reference/`／documenti di aggiornamento `../../docs/updates/`
 
 ## A proposito di questo documento
 
@@ -49,10 +49,6 @@ Questa è una guida per «voi», la persona che si è interessata a Quaderno del
 5. Realizzare il tutto chiedendo conferma a ogni fase.
 6. Una volta finito, confrontarlo con le schermate di riferimento allegate e correggere le differenze.
 7. Riferirvi che cosa è stato realizzato e che cosa è stato corretto.
-
-La forma comune della versione, dell'aggiornamento, degli errori, delle più lingue e altro è quella del capitolo comune allegato `docs/COMMON.md`. Se non concorda con la specifica, si segue il capitolo comune.
-
-Quando un'operazione fallisce, soltanto il nome e la versione del prodotto, l'operazione e il codice del motivo, la fase, l'ora in cui è avvenuto, la lingua della schermata e il tipo di dispositivo vengono avvisati automaticamente alla destinazione comune della parte che gestisce (lab.moonstone.jp). Non vengono inviati testi, immagini, valori segreti, né informazioni che possano identificare la persona che usa. Si può fermare nella schermata delle impostazioni e l'impostazione iniziale è inviarlo. Al momento dell'installazione, spiegate questo alla persona che usa.
 
 Il modo di trattare gli aggiornamenti si chiede una sola volta, al momento della prima impostazione: «Quando esce una nuova versione, posso aggiornarla automaticamente senza chiedervelo ogni volta?» Se va bene, gli aggiornamenti successivi vengono applicati senza chiedere e vi vengono riferiti ogni volta che sono conclusi; se non va bene, vi viene chiesto ogni volta. In entrambi i casi, si può cambiare in seguito.
 

@@ -5,10 +5,10 @@ description: "Le Carnet du garage donne envie de continuer à tenir le carnet en
 
 # Carnet du garage — Guide d'installation
 
-Ce document existe en d'autres langues (sous `i18n/`, en japonais, en anglais, en allemand, en espagnol, en italien, en coréen, en caractères simplifiés et en caractères traditionnels). S'il existe une version dans la langue de la personne utilisatrice, il convient de la guider avec cette version.
+Ce document existe en d'autres langues (sous `i18n/`, en japonais, en anglais, en allemand, en espagnol, en italien, en coréen et en chinois simplifié et traditionnel). S'il existe une version dans la langue de la personne utilisatrice, il convient de la guider avec cette version.
 
 Responsable : moonstone (gestion personnelle)
-Documents joints : spécification `docs/SPEC.md`／chapitre commun `docs/COMMON.md`／écrans de référence `../../docs/reference/`／documents de mise à jour `../../docs/updates/`
+Documents joints : spécification `docs/SPEC.md`／écrans de référence `../../docs/reference/`／documents de mise à jour `../../docs/updates/`
 
 ## À propos de ce document
 
@@ -49,10 +49,6 @@ Ceci est un guide pour vous, la personne utilisatrice qui s'intéresse au Carnet
 5. Le construire en confirmant chaque étape.
 6. Une fois terminé, le comparer aux écrans de référence joints et corriger les écarts.
 7. Vous raconter ce qui a été construit et ce qui a été corrigé.
-
-La forme commune pour les versions, les mises à jour, les erreurs, les langues et les choses semblables suit le chapitre commun joint, `docs/COMMON.md`. Lorsqu'il se contredit avec la spécification, le chapitre commun l'emporte.
-
-Lorsqu'une opération a échoué, seuls le nom et la version du produit, l'opération et le code de raison, l'étape, le moment où cela s'est produit, la langue de l'écran et le genre d'appareil sont avertis automatiquement au point de réception commun du côté de l'exploitation (lab.moonstone.jp). Les corps de texte, les images, les valeurs secrètes et les informations qui pourraient identifier la personne utilisatrice ne sont pas envoyés. On peut arrêter les avis sur l'écran des réglages et, par défaut, on les envoie. Au moment de l'installation, veuillez l'expliquer à la personne utilisatrice.
 
 Le traitement des mises à jour est demandé une seule fois, lors de la configuration initiale : « Quand une nouvelle version sortira, puis-je la mettre à jour automatiquement sans vous le demander à chaque fois ? ». Si cela vous convient, les mises à jour suivantes sont appliquées sans demander et un avis est donné chaque fois qu'elles se terminent ; sinon, on demande à chaque occasion. Dans les deux cas, cela peut être changé par la suite.
 
