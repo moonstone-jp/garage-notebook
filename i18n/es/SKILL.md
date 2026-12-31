@@ -52,7 +52,7 @@ Esto es una guía para ti, la persona usuaria interesada en el Cuaderno del gara
 
 La forma común para las versiones, las actualizaciones, los errores, los idiomas y las cosas semejantes sigue el capítulo común incluido, `docs/COMMON.md`. Cuando se contradice con la especificación, el capítulo común prevalece.
 
-Cuando una operación ha fracasado, solo el nombre y la versión del producto, la operación y el código de razón, la etapa, el momento en que ha ocurrido, el idioma de la pantalla y el tipo de aparato se avisan automáticamente al punto de recepción común del lado de la explotación (lab.moonstone.jp). Los cuerpos de texto, las imágenes, los valores secretos y la información que podría identificar a la persona usuaria no se envían. Los avisos se pueden detener en la pantalla de ajustes y, por defecto, se envían. En el momento de la instalación, explícalo a la persona usuaria.
+Cuando una operación ha fracasado, solo el nombre y la versión del producto, la operación y el código de razón, la etapa, el momento en que ha ocurrido, el idioma de la pantalla y el tipo de aparato se avisan automáticamente al punto de recepción común del lado de la explotación (lab.moonstone.jp). Los cuerpos de texto, las imágenes, los valores secretos y la información que podría identificar a la persona usuaria no se envían. En el momento de la instalación, explícalo a la persona usuaria.
 
 El tratamiento de las actualizaciones se pregunta una sola vez, en la configuración inicial: «Cuando salga una versión nueva, ¿puedo actualizarla automáticamente sin preguntarte cada vez?». Si te parece bien, las actualizaciones posteriores se aplican sin preguntar y se avisa cada vez que terminan; si no, se pregunta en cada ocasión. En ambos casos, se puede cambiar después.
 

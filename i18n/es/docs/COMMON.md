@@ -1,6 +1,6 @@
 # Capítulo común
 
-Versión del capítulo común: 1.1.11
+Versión del capítulo común: 1.1.12
 
 Este documento describe la forma terminada común a todos los productos.
 El espacio creado por el Muse de la persona destinataria toma la forma
@@ -122,6 +122,8 @@ la traducción para seguir el japonés.
 9. Obtener el aviso del servidor de explotación en la forma de obtención desde el destino del punto 6. El éxito es solo cuando la respuesta es HTTP 200, el cuerpo puede leerse como JSON, `notice_format` es el número 1, `product` coincide con el nombre de producto en código de la especificación, `latest_version`, `minimum_version` y `reason` son cadenas, `blocked_operations` es una lista de cadenas y `message` tiene cadenas en los nueve idiomas.
 10. Cuando no se puede confirmar ninguna respuesta, cuando se agota el tiempo o cuando la forma no coincide, tratarlo como no confirmado. No reescribir el último contenido con éxito ni la versión actual. No decir que no hay una versión nueva. En una comprobación manual, mostrar la redacción de «no se pudo confirmar» en cada idioma. Dejar el fracaso en el registro de actividad con el momento, el número de respuesta (o la ausencia de respuesta) y hasta los primeros 200 caracteres del cuerpo de la respuesta. Un fracaso al confirmar no detiene las operaciones del producto. Sin embargo, las operaciones que el último aviso con éxito sometió a una actualización obligatoria permanecen detenidas como dice ese contenido.
 11. En la prueba final, confirmar que una comprobación manual de la versión puede confirmar una respuesta de éxito y que un caso que no pudo confirmarse no se confunde con que no haya una versión nueva.
+
+Las palabras en pantalla para la comprobación a mano son «Buscar actualizaciones».
 
 ### 2.2 Actualización automática o no
 
@@ -245,9 +247,9 @@ se añaden en su especificación.
    desconocida) no se suprimen.
 3. No se deben escribir valores secretos, cuerpos de texto ni imágenes.
 
-### 3.5 Copia de la información de diagnóstico
+### 3.5 Información de diagnóstico
 
-1. Lo que se copia es únicamente la versión, el idioma de la pantalla, el tipo de aparato, el número de avisos de error sin enviar, el resultado más reciente del envío de un aviso de error (el momento, el número de respuesta o la ausencia de respuesta y si fue aceptado) y las 50 últimas líneas del registro de actividad.
+1. La información de diagnóstico no se muestra en pantalla. No pongas un botón ni un elemento para copiarla en pantalla; no es para que la use la persona. Se guarda para que Muse la lea cuando algo sale mal. Contiene únicamente la versión, el idioma de la pantalla, el tipo de aparato, el número de avisos de error sin enviar, el resultado más reciente del envío de un aviso de error (el momento, el número de respuesta o la ausencia de respuesta y si fue aceptado) y las 50 últimas líneas del registro de actividad.
 2. El registro de actividad incluye el momento, la versión, la
    operación, el estado, la etapa y el código de razón.
 3. Los valores secretos, los cuerpos de texto, las imágenes, el nombre
@@ -258,7 +260,7 @@ se añaden en su especificación.
 
 1. Cuando una operación ha fracasado o su resultado es desconocido, se avisa automáticamente al lado de la explotación.
 2. El envío de este aviso se explica a la persona propietaria en la instalación y se escribe también en la especificación y en las indicaciones de la entrada.
-3. Un ajuste para detener los avisos se coloca en la pantalla de ajustes. El valor inicial es enviar. Cuando se detienen, los avisos sin enviar se descartan y los avisos nuevos tampoco se guardan.
+3. Ningún elemento de ajuste para detener los avisos se coloca en pantalla. No se proporciona ningún ajuste para que la persona usuaria los detenga.
 4. Los avisos se envían solo desde el lado del servidor del espacio. No deben enviarse directamente desde el lado de la pantalla. Los avisos sin enviar se guardan en el lado del servidor del espacio.
 5. La manera de enviar es solo la forma siguiente. El destino es el mismo para todos los productos: https://lab.moonstone.jp/receiver/error-report.php. Enviar por POST, con el encabezado `Content-Type: application/json; charset=utf-8`, y escribir el cuerpo como JSON en UTF-8. Los elementos enviados son solo los nueve siguientes.
 
@@ -357,9 +359,9 @@ se añaden en su especificación.
 3. Las palabras para cerrar, renunciar y enviar, así como su lugar, se
    mantienen alineadas en todas las pantallas.
 4. La pantalla de ajustes solo contiene el idioma, la actualización
-   automática, una comprobación de la versión a mano, la versión, el
-   ajuste para detener los avisos de error, la copia de la información
-   de diagnóstico y lo que la especificación añade.
+   automática, una comprobación de la versión a mano, la versión y lo que
+   la especificación añade. Ningún elemento de ajuste para detener los
+   avisos de error se coloca en ella.
 5. La forma no se rompe ni en un teléfono inteligente ni en una pantalla
    ancha. Incluso cuando se admite la orientación horizontal, no se gira
    lo que no debe girar, como una imagen de cámara.

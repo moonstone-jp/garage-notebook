@@ -62,6 +62,6 @@ Die Fassung wird in `version.json` veröffentlicht, und die Aufzeichnung der Ver
 
 ## Zu den Fehlermitteilungen
 
-Wenn ein Vorgang misslungen ist, werden nur der Name und die Fassung des Erzeugnisses, der Vorgang und der Grund als Code, die Stufe, der Zeitpunkt, zu dem es geschehen ist, die Sprache des Bildschirms und die Art des Geräts selbsttätig an den gemeinsamen Empfangsort auf der Betriebsseite (lab.moonstone.jp) gemeldet. Textkörper, der Name der anderen Person, Bilder, geheime Werte, Adressen und Orte und Angaben, die die Nutzerin oder den Nutzer bestimmen könnten, werden nicht geschickt. Die Mitteilungen können auf dem Einstellungsbildschirm angehalten werden (die Voreinstellung ist, sie zu schicken).
+Wenn ein Vorgang misslungen ist, werden nur der Name und die Fassung des Erzeugnisses, der Vorgang und der Grund als Code, die Stufe, der Zeitpunkt, zu dem es geschehen ist, die Sprache des Bildschirms und die Art des Geräts selbsttätig an den gemeinsamen Empfangsort auf der Betriebsseite (lab.moonstone.jp) gemeldet. Textkörper, der Name der anderen Person, Bilder, geheime Werte, Adressen und Orte und Angaben, die die Nutzerin oder den Nutzer bestimmen könnten, werden nicht geschickt.
 
-Wenn du in Schwierigkeiten gerätst, benutze bitte zuerst das Kopieren von Angaben zur Fehlersuche auf dem Einstellungsbildschirm. Der Ort für Anfragen ist der Verteilungsort, https://github.com/moonstone-jp/garage-notebook.
+Wenn du in Schwierigkeiten gerätst, ist der Ort für Anfragen der Verteilungsort, https://github.com/moonstone-jp/garage-notebook.

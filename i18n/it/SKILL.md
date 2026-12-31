@@ -52,7 +52,7 @@ Questa è una guida per «voi», la persona che si è interessata a Quaderno del
 
 La forma comune della versione, dell'aggiornamento, degli errori, delle più lingue e altro è quella del capitolo comune allegato `docs/COMMON.md`. Se non concorda con la specifica, si segue il capitolo comune.
 
-Quando un'operazione fallisce, soltanto il nome e la versione del prodotto, l'operazione e il codice del motivo, la fase, l'ora in cui è avvenuto, la lingua della schermata e il tipo di dispositivo vengono avvisati automaticamente alla destinazione comune della parte che gestisce (lab.moonstone.jp). Non vengono inviati testi, immagini, valori segreti, né informazioni che possano identificare la persona che usa. Si può fermare nella schermata delle impostazioni e l'impostazione iniziale è inviarlo. Al momento dell'installazione, spiegate questo alla persona che usa.
+Quando un'operazione fallisce, soltanto il nome e la versione del prodotto, l'operazione e il codice del motivo, la fase, l'ora in cui è avvenuto, la lingua della schermata e il tipo di dispositivo vengono avvisati automaticamente alla destinazione comune della parte che gestisce (lab.moonstone.jp). Non vengono inviati testi, immagini, valori segreti, né informazioni che possano identificare la persona che usa. Al momento dell'installazione, spiegate questo alla persona che usa.
 
 Il modo di trattare gli aggiornamenti si chiede una sola volta, al momento della prima impostazione: «Quando esce una nuova versione, posso aggiornarla automaticamente senza chiedervelo ogni volta?» Se va bene, gli aggiornamenti successivi vengono applicati senza chiedere e vi vengono riferiti ogni volta che sono conclusi; se non va bene, vi viene chiesto ogni volta. In entrambi i casi, si può cambiare in seguito.
 

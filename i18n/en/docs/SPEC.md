@@ -165,8 +165,8 @@ The agreement about enlarging and shrinking: the arrangement of one vehicle on e
 
 ## 12. The Common Chapter and the values specific to this product
 
-This product follows the Common Chapter (`COMMON.md`, version 1.1.11).
-The version of the framework it follows is 1.1.11.
+This product follows the Common Chapter (`COMMON.md`, version 1.1.12).
+The version of the framework it follows is 1.1.12.
 Where the Common Chapter and this specification disagree, the Common
 Chapter prevails. The common form for versions, checking the version and
 updating, errors and the operation log, automatic error notices,
@@ -181,7 +181,9 @@ here.
 | Where the version is checked | `version.json` at the place of distribution (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). The minimum supported version and important notices are received in the notice from the operating server (the product name is `garage_notebook`) |
 | The core of the product | Letting the owner know when maintenance is due. Working out fuel consumption is the motivation for keeping the record, and is not the core |
 | What is asked first | Language and country, the model of the vehicle, whether it was bought new or used, and the current odometer reading. Whether updating is automatic is asked once, as in the Common Chapter |
-| What is added to the settings screen | Language, units for distance and volume, and currency. The basics from the Common Chapter (automatic updating, a manual check of the version, the setting to stop the error notices, copying diagnostic information, and showing the version) are placed as they are |
+| What is added to the settings screen | Language, units for distance and volume, and currency. The basics from the Common Chapter (automatic updating, a manual check of the version, and showing the version) are placed as they are |
+
+The words on screen for the manual check are "Check for updates".
 | Shape of the data, upper limit on storage, how it is taken out, how use is ended | Chapter 13 |
 | Patrols that go and look outside | None. The version and the notice are checked only when the Space is opened and when checking by hand |
 | Whether the operation log is shown on screen | It is not shown. No screen is built for it |
@@ -192,8 +194,7 @@ something has failed is only "An error has occurred" (in each language),
 and the reason and the internal arrangements are not shown on screen.
 Error notices are sent automatically to the common receiving point, as
 in the Common Chapter, and sending them is also written in the guidance
-at the entrance. A setting to stop them is placed on the settings
-screen, and the default is to send them.
+at the entrance. No setting item to stop them is placed on screen.
 
 ## 13. Storing the data, taking it out, and ending use
 
@@ -243,6 +244,6 @@ the response has been confirmed.
 | 9 | The settings screen is open | Check the version by hand | One of "There is no new version", "Version such-and-such is available" and "It could not be checked" appears |
 | 10 | The settings screen is open | Look at the bottom of the screen | The current version is shown |
 | 11 | Conditions under which an operation fails | Carry out that operation | Only "An error has occurred" appears on screen, the code and stage remain in the operation log, and a notice is sent to the common receiving point |
-| 12 | The setting to stop the error notices is on | An operation fails | No notice is sent, and no notice waiting to be sent remains |
+| 12 | The settings screen is open | Look at the screen | There is no setting item to stop the error notices |
 | 13 | Any of the nine languages | Open the screen | It is shown in that language, and the chosen language is remembered |
 | 14 | An update has finished | Open the screen | The data, settings and language remain, and the version shown is the new version |

@@ -165,8 +165,8 @@ Règle d'agrandissement et de réduction : la disposition d'un véhicule par éc
 
 ## 12. Le chapitre commun et les valeurs propres à ce produit
 
-Ce produit suit le chapitre commun (`COMMON.md`, version 1.1.11).
-La version du cadre qu'il suit est 1.1.11.
+Ce produit suit le chapitre commun (`COMMON.md`, version 1.1.12).
+La version du cadre qu'il suit est 1.1.12.
 Lorsque le chapitre commun et cette spécification se contredisent, le
 chapitre commun l'emporte. La forme commune pour les versions, la
 vérification de la version et la mise à jour, les erreurs et le journal
@@ -181,7 +181,9 @@ commun. On n'écrit ici que les valeurs propres à ce produit.
 | Endroit où la version est vérifiée | Le fichier `version.json` du lieu de distribution (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). La version minimale prise en charge et les avis importants se reçoivent dans l'avis du serveur d'exploitation (le nom du produit est `garage_notebook`) |
 | Le cœur du produit | Faire savoir quand l'entretien arrive à échéance. Le calcul de la consommation de carburant est la motivation pour tenir le carnet, et ce n'est pas le cœur |
 | Ce que l'on demande d'abord | La langue et le pays, le modèle du véhicule, s'il est neuf ou d'occasion et le kilométrage actuel. On demande une seule fois si la mise à jour est automatique, comme dans le chapitre commun |
-| Ce qui est ajouté à l'écran des réglages | La langue, les unités de distance et de quantité, et la monnaie. Les éléments de base du chapitre commun (mise à jour automatique, vérification de la version à la main, réglage pour arrêter les avis d'erreur, copie des informations de diagnostic et affichage de la version) se placent tels quels |
+| Ce qui est ajouté à l'écran des réglages | La langue, les unités de distance et de quantité, et la monnaie. Les éléments de base du chapitre commun (mise à jour automatique, vérification de la version à la main et affichage de la version) se placent tels quels |
+
+Les mots à l’écran pour la vérification à la main sont « Rechercher des mises à jour ».
 | Forme des données, limite supérieure de conservation, manière de les retirer, manière de cesser l'utilisation | Chapitre 13 |
 | Rondes qui vont regarder à l'extérieur | Aucune. La version et l'avis ne se vérifient qu'à l'ouverture de l'espace et lors d'une vérification à la main |
 | Le journal d'activité est-il montré à l'écran | Il ne se montre pas. On ne crée pas d'écran pour lui |
@@ -192,9 +194,8 @@ l'écran en cas d'échec est uniquement « Une erreur s'est produite »
 (dans chaque langue), et la raison et les dispositions internes ne
 s'affichent pas à l'écran. Les avis d'erreur s'envoient automatiquement
 au point de réception commun, comme dans le chapitre commun, et leur
-envoi s'écrit aussi dans les indications de l'entrée. Un réglage pour
-les arrêter se place sur l'écran des réglages et, par défaut, on les
-envoie.
+envoi s'écrit aussi dans les indications de l'entrée. Aucun élément de
+réglage pour les arrêter ne se place à l'écran.
 
 ## 13. Conservation des données, retrait et fin de l'utilisation
 
@@ -247,6 +248,6 @@ confirmé la réponse.
 | 9 | L'écran des réglages est ouvert | Vérifier la version à la main | L'un de ces textes apparaît : « Il n'y a pas de nouvelle version », « La version telle et telle est disponible » et « La vérification n'a pas pu se faire » |
 | 10 | L'écran des réglages est ouvert | Regarder le bas de l'écran | La version actuelle s'affiche |
 | 11 | Des conditions dans lesquelles une opération échoue | Effectuer cette opération | Seul « Une erreur s'est produite » apparaît à l'écran, le code et l'étape restent dans le journal d'activité et un avis s'envoie au point de réception commun |
-| 12 | Le réglage pour arrêter les avis d'erreur est activé | Une opération échoue | Aucun avis ne s'envoie et aucun avis en attente d'envoi ne reste |
+| 12 | L'écran des réglages est ouvert | Regarder l'écran | Il n'y a aucun élément de réglage pour arrêter les avis d'erreur |
 | 13 | L'une quelconque des neuf langues | Ouvrir l'écran | Il s'affiche dans cette langue et la langue choisie est retenue |
 | 14 | Une mise à jour est terminée | Ouvrir l'écran | Les données, les réglages et la langue restent et la version affichée est la nouvelle version |

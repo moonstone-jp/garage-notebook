@@ -165,8 +165,8 @@ Regola per l'ingrandimento e la riduzione: la disposizione di una schermata per 
 
 ## 12. Il capitolo comune e i valori propri del prodotto
 
-Questo prodotto segue il capitolo comune (`docs/COMMON.md`, versione 1.1.11).
-La versione del quadro di riferimento che segue è la 1.1.11.
+Questo prodotto segue il capitolo comune (`docs/COMMON.md`, versione 1.1.12).
+La versione del quadro di riferimento che segue è la 1.1.12.
 Se il capitolo comune e questa specifica non concordano, si segue il capitolo comune.
 La forma comune della versione, della conferma della versione e
 dell'aggiornamento, degli errori e del registro di attività, dell'avviso
@@ -181,7 +181,9 @@ Qui si scrivono soltanto i valori propri del prodotto.
 | Dove si conferma la versione | Il `version.json` del luogo di distribuzione (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). La versione minima supportata e gli avvisi importanti si ricevono con l'avviso del server di gestione (il nome del prodotto è `garage_notebook`) |
 | Il nucleo del prodotto | Far sapere il momento della manutenzione. Il calcolo del consumo di carburante è la ragione per continuare a tenere il registro e non è il nucleo |
 | Che cosa chiedere per prima cosa | La lingua e il paese, il modello del veicolo, se è nuovo o usato, il chilometraggio attuale. Se fare l'aggiornamento automatico lo si chiede una sola volta, come nel capitolo comune |
-| Che cosa aggiungere alla schermata delle impostazioni | La lingua, le unità di distanza e di quantità, la valuta. La base del capitolo comune (aggiornamento automatico, conferma della versione a mano, impostazione per fermare l'avviso degli errori, copia delle informazioni di diagnosi, indicazione della versione) si mette così com'è |
+| Che cosa aggiungere alla schermata delle impostazioni | La lingua, le unità di distanza e di quantità, la valuta. La base del capitolo comune (aggiornamento automatico, conferma della versione a mano, indicazione della versione) si mette così com'è |
+
+Le parole sullo schermo per la conferma a mano sono «Cerca aggiornamenti».
 | Forma dei dati, limite di conservazione, come estrarli, come smettere | Capitolo 13 |
 | Controlli periodici verso l'esterno | Nessuno. La conferma della versione e dell'avviso si fa soltanto all'apertura e nella conferma a mano |
 | Se mostrare il registro di attività sulla schermata | Non si mostra. La schermata non si crea |
@@ -193,8 +195,7 @@ Il testo della schermata quando qualcosa fallisce è soltanto
 meccanismo interno non si mostrano sulla schermata.
 L'avviso degli errori si invia automaticamente alla destinazione comune,
 come nel capitolo comune, e l'invio lo si scrive anche nella guida iniziale.
-L'impostazione per fermarlo si mette nella schermata delle impostazioni e
-l'impostazione iniziale è inviarlo.
+Nessuna voce di impostazione per fermarlo si mette sullo schermo.
 
 ## 13. Conservazione dei dati, estrazione, come smettere
 
@@ -244,6 +245,6 @@ La riuscita la si dice dopo aver confermato la risposta.
 | 9 | La schermata delle impostazioni è aperta | Confermare la versione a mano | Esce uno tra «Non c'è una nuova versione», «C'è la versione ○○» e «Non si è potuto confermare» |
 | 10 | La schermata delle impostazioni è aperta | Guardare la parte bassa della schermata | La versione attuale è mostrata |
 | 11 | Condizione in cui l'operazione fallisce | Fare quell'operazione | Sulla schermata esce soltanto «Si è verificato un errore», nel registro di attività restano codice e fase e l'avviso viene inviato alla destinazione comune |
-| 12 | Impostazione che ferma l'avviso degli errori | L'operazione fallisce | L'avviso non viene inviato e non restano nemmeno avvisi non inviati |
+| 12 | La schermata delle impostazioni è aperta | Guardare la schermata | Non c'è nessuna voce di impostazione per fermare l'avviso degli errori |
 | 13 | Una delle nove lingue | Aprire la schermata | Si mostra in quella lingua e la lingua scelta è ricordata |
 | 14 | L'aggiornamento è finito | Aprire la schermata | Dati, impostazioni e lingua restano e l'indicazione della versione è la nuova versione |

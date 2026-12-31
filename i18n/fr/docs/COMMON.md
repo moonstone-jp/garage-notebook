@@ -1,6 +1,6 @@
 # Chapitre commun
 
-Version du chapitre commun : 1.1.11
+Version du chapitre commun : 1.1.12
 
 Ce document décrit la forme terminée commune à tous les produits.
 L'espace créé par le Muse de la personne destinataire prend la forme
@@ -124,6 +124,8 @@ pour suivre le japonais.
 9. Obtenir l'avis du serveur d'exploitation sous la forme d'obtention depuis la destination du point 6. Le succès est uniquement lorsque la réponse est HTTP 200, que le corps peut être lu comme JSON, que `notice_format` est le nombre 1, que `product` correspond au nom de produit en code de la spécification, que `latest_version`, `minimum_version` et `reason` sont des chaînes, que `blocked_operations` est une liste de chaînes et que `message` a des chaînes dans les neuf langues.
 10. Lorsqu'aucune réponse ne peut être confirmée, lorsque le délai expire ou lorsque la forme ne correspond pas, le traiter comme non confirmé. Ne pas réécrire le dernier contenu réussi ni la version actuelle. Ne pas dire qu'il n'y a pas de nouvelle version. Dans une vérification manuelle, montrer la formulation de « n'a pas pu être confirmé » dans chaque langue. Laisser l'échec dans le journal d'activité avec le moment, le numéro de réponse (ou l'absence de réponse) et jusqu'aux 200 premiers caractères du corps de la réponse. Un échec de confirmation n'arrête pas les opérations du produit. Toutefois, les opérations que le dernier avis réussi a soumises à une mise à jour obligatoire restent arrêtées comme le dit ce contenu.
 11. Dans l'essai final, confirmer qu'une vérification manuelle de la version peut confirmer une réponse de succès et qu'un cas qui n'a pas pu être confirmé n'est pas confondu avec l'absence de nouvelle version.
+
+Les mots à l’écran pour la vérification à la main sont « Rechercher des mises à jour ».
 
 ### 2.2 Mise à jour automatique ou non
 
@@ -250,9 +252,9 @@ s'emploient sous la même forme dans tous les produits. Les codes propres
 3. On ne doit pas écrire de valeurs secrètes, de corps de texte ni
    d'images.
 
-### 3.5 Copie des informations de diagnostic
+### 3.5 Informations de diagnostic
 
-1. Ce que l'on copie, ce sont uniquement la version, la langue de l'écran, le genre d'appareil, le nombre d'avis d'erreur non envoyés, le résultat le plus récent de l'envoi d'un avis d'erreur (le moment, le numéro de réponse ou l'absence de réponse et s'il a été accepté) et les 50 dernières lignes du journal d'activité.
+1. Les informations de diagnostic ne s'affichent pas à l'écran. Ne mets ni bouton ni élément pour les copier à l'écran ; ce n'est pas à la personne de s'en servir. Elles restent pour que Muse les lise quand quelque chose va mal. Elles contiennent uniquement la version, la langue de l'écran, le genre d'appareil, le nombre d'avis d'erreur non envoyés, le résultat le plus récent de l'envoi d'un avis d'erreur (le moment, le numéro de réponse ou l'absence de réponse et s'il a été accepté) et les 50 dernières lignes du journal d'activité.
 2. Le journal d'activité comprend le moment, la version, l'opération,
    l'état, l'étape et le code de raison.
 3. Les valeurs secrètes, les corps de texte, les images, le nom de
@@ -263,7 +265,7 @@ s'emploient sous la même forme dans tous les produits. Les codes propres
 
 1. Lorsqu'une opération a échoué ou que son résultat est inconnu, le côté de l'exploitation est averti automatiquement.
 2. L'envoi de cet avis s'explique à la personne propriétaire lors de l'installation et s'écrit aussi dans la spécification et dans les indications de l'entrée.
-3. Un réglage pour arrêter les avis se place sur l'écran des réglages. Le réglage initial est d'envoyer. Lorsqu'ils sont arrêtés, les avis non envoyés sont jetés et les nouveaux avis ne sont pas non plus enregistrés.
+3. Aucun élément de réglage pour arrêter les avis ne se place à l'écran. Aucun réglage permettant à la personne utilisatrice de les arrêter n'est fourni.
 4. Les avis sont envoyés uniquement depuis le côté serveur de l'espace. Ils ne doivent pas être envoyés directement depuis le côté de l'écran. Les avis non envoyés sont gardés du côté serveur de l'espace.
 5. La manière d'envoyer est uniquement la forme suivante. La destination est la même pour tous les produits : https://lab.moonstone.jp/receiver/error-report.php. Envoyer par POST, avec l'en-tête `Content-Type: application/json; charset=utf-8`, et écrire le corps en JSON en UTF-8. Les éléments envoyés sont uniquement les neuf suivants.
 
@@ -364,9 +366,9 @@ s'emploient sous la même forme dans tous les produits. Les codes propres
 3. Les mots pour fermer, renoncer et envoyer, ainsi que leur place,
    restent alignés sur tous les écrans.
 4. L'écran des réglages ne contient que la langue, la mise à jour
-   automatique, une vérification de la version à la main, la version, le
-   réglage pour arrêter les avis d'erreur, la copie des informations de
-   diagnostic et ce que la spécification ajoute.
+   automatique, une vérification de la version à la main, la version et ce
+   que la spécification ajoute. Aucun élément de réglage pour arrêter les
+   avis d'erreur ne s'y place.
 5. La forme ne se casse ni sur un téléphone intelligent ni sur un écran
    large. Même lorsque l'orientation horizontale est prise en charge, on
    ne tourne pas ce qui ne doit pas tourner, comme une image de caméra.

@@ -52,7 +52,7 @@ This is a guide for you, the person who has taken an interest in Garage Notebook
 
 The common form for versions, updates, errors, languages and the like follows the included Common Chapter, `docs/COMMON.md`. Where it disagrees with the specification, the Common Chapter prevails.
 
-When an operation has failed, only the product name and version, the operation and reason code, the stage, the time it occurred, the language of the screen and the kind of device are notified automatically to the common receiving point on the operating side (lab.moonstone.jp). Bodies of text, images, secret values, and information that could identify the user are not sent. The notices can be stopped on the settings screen, and the default is to send them. At the time of installation, please explain this to the person who will use it.
+When an operation has failed, only the product name and version, the operation and reason code, the stage, the time it occurred, the language of the screen and the kind of device are notified automatically to the common receiving point on the operating side (lab.moonstone.jp). Bodies of text, images, secret values, and information that could identify the user are not sent. At the time of installation, please explain this to the person who will use it.
 
 How updates are handled is asked once, at the time of the first setting up: "When a new version comes out, may it be updated automatically without asking you each time?" If the answer is yes, later updates are applied without asking, with a note each time one finishes; if the answer is no, you are asked each time. Either way, the choice can be changed afterwards.
 

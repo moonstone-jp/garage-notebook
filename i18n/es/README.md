@@ -62,6 +62,6 @@ La versión se publica en `../../version.json` y el registro de cambios se guard
 
 ## Sobre los avisos de error
 
-Cuando una operación ha fracasado, solo el nombre y la versión del producto, la operación y el código de razón, la etapa, el momento en que ha ocurrido, el idioma de la pantalla y el tipo de aparato se avisan automáticamente al punto de recepción común del lado de la explotación (lab.moonstone.jp). Los cuerpos de texto, el nombre de la otra persona, las imágenes, los valores secretos, las direcciones y los lugares, y la información que podría identificar a la persona usuaria no se envían. Los avisos se pueden detener en la pantalla de ajustes (por defecto se envían).
+Cuando una operación ha fracasado, solo el nombre y la versión del producto, la operación y el código de razón, la etapa, el momento en que ha ocurrido, el idioma de la pantalla y el tipo de aparato se avisan automáticamente al punto de recepción común del lado de la explotación (lab.moonstone.jp). Los cuerpos de texto, el nombre de la otra persona, las imágenes, los valores secretos, las direcciones y los lugares, y la información que podría identificar a la persona usuaria no se envían.
 
-Si tienes dificultades, usa primero la copia de la información de diagnóstico en la pantalla de ajustes. El lugar al que dirigirse es el lugar de distribución, https://github.com/moonstone-jp/garage-notebook.
+Si tienes dificultades, el lugar al que dirigirse es el lugar de distribución, https://github.com/moonstone-jp/garage-notebook.

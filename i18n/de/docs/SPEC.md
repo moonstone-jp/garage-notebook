@@ -166,7 +166,7 @@ Die Vereinbarung über Vergrößern und Verkleinern: Die Anordnung eines Fahrzeu
 ## 12. Das gemeinsame Kapitel und die Werte, die diesem Erzeugnis eigen sind
 
 Dieses Erzeugnis folgt dem gemeinsamen Kapitel (`COMMON.md`, Fassung
-1.1.11). Die Fassung des Rahmenwerks, dem es folgt, ist 1.1.11.
+1.1.12). Die Fassung des Rahmenwerks, dem es folgt, ist 1.1.12.
 Wo das gemeinsame Kapitel und diese Beschreibung der fertigen Form
 einander widersprechen, geht das gemeinsame Kapitel vor. Die gemeinsame
 Gestalt für Fassungen, die Prüfung der Fassung und die Aktualisierung,
@@ -182,7 +182,9 @@ diesem Erzeugnis eigen sind.
 | Ort, an dem die Fassung geprüft wird | `version.json` am Verteilungsort (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). Die kleinste unterstützte Fassung und wichtige Mitteilungen werden in der Mitteilung vom Betriebsserver entgegengenommen (der Name des Erzeugnisses ist `garage_notebook`) |
 | Der Kern des Erzeugnisses | Wissen zu lassen, wann die Wartung fällig ist. Die Berechnung des Kraftstoffverbrauchs ist die Motivation, die Aufzeichnung zu führen, und ist nicht der Kern |
 | Was zuerst gefragt wird | Sprache und Land, das Modell des Fahrzeugs, ob es neu oder gebraucht gekauft wurde, und der gegenwärtige Kilometerstand. Ob die Aktualisierung selbsttätig ist, wird einmal gefragt, wie im gemeinsamen Kapitel |
-| Was zum Einstellungsbildschirm hinzukommt | Sprache, Einheiten für Strecke und Menge und Währung. Die Grundlagen aus dem gemeinsamen Kapitel (selbsttätige Aktualisierung, eine Prüfung der Fassung von Hand, die Einstellung, die Fehlermitteilungen anzuhalten, das Kopieren von Angaben zur Fehlersuche und das Zeigen der Fassung) werden so gesetzt, wie sie sind |
+| Was zum Einstellungsbildschirm hinzukommt | Sprache, Einheiten für Strecke und Menge und Währung. Die Grundlagen aus dem gemeinsamen Kapitel (selbsttätige Aktualisierung, eine Prüfung der Fassung von Hand und das Zeigen der Fassung) werden so gesetzt, wie sie sind |
+
+Die Worte auf dem Bildschirm für die Prüfung von Hand sind „Nach Updates suchen".
 | Gestalt der Daten, Obergrenze der Aufbewahrung, Art der Entnahme, Art der Beendigung der Nutzung | Kapitel 13 |
 | Streifen, die nach außen sehen gehen | Keine. Die Fassung und die Mitteilung werden nur geprüft, wenn der Space geöffnet wird und wenn von Hand geprüft wird |
 | Ob das Tätigkeitsprotokoll auf dem Bildschirm gezeigt wird | Es wird nicht gezeigt. Kein Bildschirm wird dafür gebaut |
@@ -194,9 +196,8 @@ ist, ist nur „Ein Fehler ist aufgetreten“ (in jeder Sprache), und der
 Grund und die inneren Anordnungen werden nicht auf dem Bildschirm
 gezeigt. Fehlermitteilungen werden selbsttätig an den gemeinsamen
 Empfangsort geschickt, wie im gemeinsamen Kapitel, und ihr Schicken wird
-auch in der Anleitung am Eingang geschrieben. Eine Einstellung, sie
-anzuhalten, wird auf den Einstellungsbildschirm gesetzt, und die
-Voreinstellung ist, sie zu schicken.
+auch in der Anleitung am Eingang geschrieben. Kein
+Einstellungseintrag, sie anzuhalten, wird auf den Bildschirm gesetzt.
 
 ## 13. Aufbewahrung der Daten, Entnahme und Beendigung der Nutzung
 
@@ -249,6 +250,6 @@ Erfolg wird erst gesprochen, nachdem die Antwort bestätigt worden ist.
 | 9 | Der Einstellungsbildschirm ist offen | Die Fassung von Hand prüfen | Eines von „Es gibt keine neue Fassung“, „Fassung Soundso ist vorhanden“ und „Es konnte nicht geprüft werden“ erscheint |
 | 10 | Der Einstellungsbildschirm ist offen | Den unteren Rand des Bildschirms ansehen | Die gegenwärtige Fassung wird gezeigt |
 | 11 | Bedingungen, unter denen ein Vorgang misslingt | Diesen Vorgang ausführen | Nur „Ein Fehler ist aufgetreten“ erscheint auf dem Bildschirm, der Code und die Stufe bleiben im Tätigkeitsprotokoll, und eine Mitteilung wird an den gemeinsamen Empfangsort geschickt |
-| 12 | Die Einstellung, die Fehlermitteilungen anzuhalten, ist eingeschaltet | Ein Vorgang misslingt | Keine Mitteilung wird geschickt, und keine Mitteilung, die auf das Schicken wartet, bleibt |
+| 12 | Der Einstellungsbildschirm ist geöffnet | Den Bildschirm ansehen | Es gibt keinen Einstellungseintrag, die Fehlermitteilungen anzuhalten |
 | 13 | Irgendeine der neun Sprachen | Den Bildschirm öffnen | Er wird in dieser Sprache gezeigt, und die gewählte Sprache wird sich gemerkt |
 | 14 | Eine Aktualisierung ist beendet | Den Bildschirm öffnen | Die Daten, die Einstellungen und die Sprache bleiben, und die gezeigte Fassung ist die neue Fassung |

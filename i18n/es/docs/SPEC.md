@@ -165,8 +165,8 @@ Norma de ampliación y reducción: la disposición de un vehículo por pantalla 
 
 ## 12. El capítulo común y los valores propios de este producto
 
-Este producto sigue el capítulo común (`COMMON.md`, versión 1.1.11).
-La versión del marco que sigue es 1.1.11.
+Este producto sigue el capítulo común (`COMMON.md`, versión 1.1.12).
+La versión del marco que sigue es 1.1.12.
 Cuando el capítulo común y esta especificación se contradicen, el
 capítulo común prevalece. La forma común para las versiones, la
 comprobación de la versión y la actualización, los errores y el
@@ -181,7 +181,9 @@ común. Aquí solo se escriben los valores propios de este producto.
 | Lugar donde se comprueba la versión | El archivo `version.json` del lugar de distribución (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). La versión mínima admitida y los avisos importantes se reciben en el aviso del servidor de explotación (el nombre del producto es `garage_notebook`) |
 | El núcleo del producto | Hacer saber cuándo llega el momento del mantenimiento. El cálculo del consumo de combustible es la motivación para llevar el registro, y no es el núcleo |
 | Lo que se pregunta primero | El idioma y el país, el modelo del vehículo, si es nuevo o de segunda mano y el kilometraje actual. Se pregunta una sola vez si la actualización es automática, como en el capítulo común |
-| Lo que se añade a la pantalla de ajustes | El idioma, las unidades de distancia y de cantidad, y la moneda. Los elementos básicos del capítulo común (actualización automática, comprobación de la versión a mano, ajuste para detener los avisos de error, copia de la información de diagnóstico y muestra de la versión) se colocan tal cual |
+| Lo que se añade a la pantalla de ajustes | El idioma, las unidades de distancia y de cantidad, y la moneda. Los elementos básicos del capítulo común (actualización automática, comprobación de la versión a mano y muestra de la versión) se colocan tal cual |
+
+Las palabras en pantalla para la comprobación a mano son «Buscar actualizaciones».
 | Forma de los datos, límite superior de conservación, manera de retirarlos, manera de cesar el uso | Capítulo 13 |
 | Rondas que van a mirar fuera | Ninguna. La versión y el aviso solo se comprueban al abrir el espacio y en una comprobación a mano |
 | Si el registro de actividad se muestra en pantalla | No se muestra. No se crea una pantalla para él |
@@ -192,9 +194,8 @@ texto en pantalla en caso de fracaso es únicamente «Se ha producido un
 error» (en cada idioma), y la razón y las disposiciones internas no se
 muestran en pantalla. Los avisos de error se envían automáticamente al
 punto de recepción común, como en el capítulo común, y su envío se
-escribe también en las indicaciones de la entrada. Un ajuste para
-detenerlos se coloca en la pantalla de ajustes y, por defecto, se
-envían.
+escribe también en las indicaciones de la entrada. Ningún elemento de
+ajuste para detenerlos se coloca en pantalla.
 
 ## 13. Conservación de los datos, retirada y fin del uso
 
@@ -246,6 +247,6 @@ después de confirmar la respuesta.
 | 9 | La pantalla de ajustes está abierta | Comprobar la versión a mano | Aparece uno de estos textos: «No hay una versión nueva», «La versión tal y cual está disponible» y «No se ha podido comprobar» |
 | 10 | La pantalla de ajustes está abierta | Mirar la parte inferior de la pantalla | La versión actual se muestra |
 | 11 | Condiciones en las que una operación fracasa | Efectuar esa operación | Solo aparece en pantalla «Se ha producido un error», el código y la etapa quedan en el registro de actividad y un aviso se envía al punto de recepción común |
-| 12 | El ajuste para detener los avisos de error está activado | Una operación fracasa | No se envía ningún aviso y no queda ningún aviso en espera de envío |
+| 12 | La pantalla de ajustes está abierta | Mirar la pantalla | No hay ningún elemento de ajuste para detener los avisos de error |
 | 13 | Cualquiera de los nueve idiomas | Abrir la pantalla | Se muestra en ese idioma y el idioma elegido se recuerda |
 | 14 | Una actualización está terminada | Abrir la pantalla | Los datos, los ajustes y el idioma quedan y la versión mostrada es la nueva versión |

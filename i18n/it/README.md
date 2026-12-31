@@ -62,6 +62,6 @@ La versione viene pubblicata in `version.json` e il registro delle modifiche si 
 
 ## A proposito dell'avviso degli errori
 
-Quando un'operazione fallisce, soltanto il nome e la versione del prodotto, l'operazione e il codice del motivo, la fase, l'ora in cui è avvenuto, la lingua della schermata e il tipo di dispositivo vengono avvisati automaticamente alla destinazione comune della parte che gestisce (lab.moonstone.jp). Non vengono inviati testi, nomi delle altre persone, immagini, valori segreti, indirizzi o posizioni, né informazioni che possano identificare la persona che usa. Si può fermare nella schermata delle impostazioni (l'impostazione iniziale è inviarlo).
+Quando un'operazione fallisce, soltanto il nome e la versione del prodotto, l'operazione e il codice del motivo, la fase, l'ora in cui è avvenuto, la lingua della schermata e il tipo di dispositivo vengono avvisati automaticamente alla destinazione comune della parte che gestisce (lab.moonstone.jp). Non vengono inviati testi, nomi delle altre persone, immagini, valori segreti, indirizzi o posizioni, né informazioni che possano identificare la persona che usa.
 
-Quando avete difficoltà, usate prima di tutto la copia delle informazioni di diagnosi nella schermata delle impostazioni. Il contatto per le domande è il luogo di distribuzione https://github.com/moonstone-jp/garage-notebook.
+Quando avete difficoltà, il contatto per le domande è il luogo di distribuzione https://github.com/moonstone-jp/garage-notebook.

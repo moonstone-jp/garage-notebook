@@ -1,6 +1,6 @@
 # Capitolo comune
 
-Versione del capitolo comune: 1.1.11
+Versione del capitolo comune: 1.1.12
 
 Questo documento descrive la forma compiuta comune a tutti i prodotti.
 Lo Spazio che il Muse di chi lo riceve realizza avrà la forma scritta qui.
@@ -116,6 +116,8 @@ traduzione seguendo il giapponese.
 10. Quando nessuna risposta può essere confermata, quando il tempo scade o quando la forma non corrisponde, trattarlo come non confermato. Non riscrivere l'ultimo contenuto riuscito né la versione attuale. Non dire che non c'è una nuova versione. In una verifica manuale, mostrare la formulazione di «non è stato possibile confermare» in ciascuna lingua. Lasciare il fallimento nel registro di attività con l'ora, il numero di risposta (o nessuna risposta) e fino ai primi 200 caratteri del corpo della risposta. Un fallimento di conferma non ferma le operazioni del prodotto. Tuttavia, le operazioni che l'ultimo avviso riuscito ha sottoposto a un aggiornamento obbligatorio restano ferme come dice quel contenuto.
 11. Nella prova finale, confermare che una verifica manuale della versione può confermare una risposta di successo e che un caso che non ha potuto essere confermato non viene confuso con l'assenza di una nuova versione.
 
+Le parole sullo schermo per la conferma a mano sono «Cerca aggiornamenti».
+
 ### 2.2 Se fare l'aggiornamento automatico
 
 1. Lo si chiede una sola volta, nella prima impostazione.
@@ -227,9 +229,9 @@ prodotti. I codici propri di ciascun prodotto si aggiungono nella specifica.
    non si cancellano.
 3. Non si devono scrivere valori segreti, testi o immagini.
 
-### 3.5 Copia delle informazioni di diagnosi
+### 3.5 Informazioni di diagnosi
 
-1. Si copiano soltanto la versione, la lingua della schermata, il tipo di dispositivo, il numero di avvisi di errore non inviati, il risultato più recente dell'invio di un avviso di errore (l'ora, il numero di risposta o nessuna risposta e se è stato accettato) e le ultime 50 voci del registro di attività.
+1. Le informazioni di diagnosi non si mostrano sullo schermo. Non mettere un pulsante o una voce per copiarle sullo schermo; non sono per la persona che usa. Restano perché Muse le legga quando qualcosa va male. Contengono soltanto la versione, la lingua della schermata, il tipo di dispositivo, il numero di avvisi di errore non inviati, il risultato più recente dell'invio di un avviso di errore (l'ora, il numero di risposta o nessuna risposta e se è stato accettato) e le ultime 50 voci del registro di attività.
 2. Il registro di attività comprende l'ora, la versione, l'operazione, lo
    stato, la fase e il codice del motivo.
 3. Non si comprendono valori segreti, testi, immagini, nomi delle altre
@@ -240,7 +242,7 @@ prodotti. I codici propri di ciascun prodotto si aggiungono nella specifica.
 
 1. Quando un'operazione fallisce o diventa sconosciuta, si avvisa automaticamente la parte che gestisce.
 2. L'invio di questo avviso lo si spiega alla persona proprietaria al momento dell'installazione, e lo si scrive anche nella specifica e nella guida iniziale.
-3. L'impostazione per fermare l'avviso si mette nella schermata delle impostazioni. L'impostazione iniziale è inviare. Quando è fermato, gli avvisi non inviati si buttano e anche i nuovi avvisi non si salvano.
+3. Nessuna voce di impostazione per fermare gli avvisi si mette sullo schermo. Non si fornisce alcuna impostazione con cui la persona che usa possa fermarli.
 4. Gli avvisi si inviano soltanto dal lato del server dello Spazio. Non devono essere inviati direttamente dal lato della schermata. Gli avvisi non inviati si conservano dal lato del server dello Spazio.
 5. Il modo di inviare è soltanto la forma seguente. La destinazione è la stessa per tutti i prodotti: https://lab.moonstone.jp/receiver/error-report.php. Inviare con POST, con l'intestazione `Content-Type: application/json; charset=utf-8`, e scrivere il corpo come JSON in UTF-8. Gli elementi inviati sono soltanto i nove seguenti.
 
@@ -333,9 +335,9 @@ prodotti. I codici propri di ciascun prodotto si aggiungono nella specifica.
 3. Le parole e i posti di chiudere, smettere e inviare si allineano in
    tutte le schermate.
 4. La schermata delle impostazioni è soltanto: la lingua, l'aggiornamento
-   automatico, la conferma della versione a mano, la versione,
-   l'impostazione per fermare l'avviso degli errori, la copia delle
-   informazioni di diagnosi e ciò che la specifica aggiunge.
+   automatico, la conferma della versione a mano, la versione e ciò che la
+   specifica aggiunge. Nessuna voce di impostazione per fermare l'avviso
+   degli errori vi si mette.
 5. La forma non si rompe né sul telefono intelligente né sulla schermata
    larga. Anche quando si supporta la posizione orizzontale, ciò che non
    si deve ruotare, come l'immagine della fotocamera, non si ruota.

@@ -1,6 +1,6 @@
 # Common Chapter
 
-Version of the Common Chapter: 1.1.11
+Version of the Common Chapter: 1.1.12
 
 This document describes the finished form that is common to every product.
 The Space built by the recipient's Muse takes the form written here.
@@ -117,6 +117,8 @@ to follow the Japanese.
 10. When no response can be confirmed, when it times out, or when the form does not match, treat it as not confirmed. Do not rewrite the last successful contents or the current version. Do not say that there is no new version. In a manual check, show the wording for “could not confirm” in each language. Leave the failure in the operation log with the time, the response number (or no response), and up to the first 200 characters of the response body. A failure to confirm does not stop the product's operations. However, operations that the last successful notice made subject to a required update remain stopped as that contents says.
 11. In the finishing test, confirm that a manual version check can confirm a success response and that a case that could not be confirmed is not confused with there being no new version.
 
+The words on screen for the manual check are "Check for updates".
+
 ### 2.2 Whether updating is automatic
 
 1. This is asked once, at the first setting up. "When a new version comes
@@ -230,9 +232,9 @@ specification.
    removed.
 3. Secret values, bodies of text and images must not be written.
 
-### 3.5 Copying diagnostic information
+### 3.5 Diagnostic information
 
-1. What is copied is only the version, the language of the screen, the kind of device, the number of unsent error notices, the most recent result of sending an error notice (the time, the response number or no response, and whether it was accepted), and the most recent 50 entries of the operation log.
+1. Diagnostic information is not shown on screen. Do not put a copy button or item for it on screen; it is not for the user to use. Keep it for Muse to read when something goes wrong. It contains only the version, the language of the screen, the kind of device, the number of unsent error notices, the most recent result of sending an error notice (the time, the response number or no response, and whether it was accepted), and the most recent 50 entries of the operation log.
 2. The operation log includes the time, the version, the operation, the
    state, the stage and the reason code.
 3. Secret values, bodies of text, images, the other person's name, and
@@ -243,7 +245,7 @@ specification.
 
 1. When an operation has failed or its result is unknown, the operating side is notified automatically.
 2. Sending this notice is explained to the owner at installation, and is also written in the specification and in the guidance at the entrance.
-3. A setting to stop the notices is placed on the settings screen. The default is to send. When stopped, unsent notices are discarded and new notices are not saved either.
+3. No setting item to stop the notices is placed on screen. No setting for the user to stop them is provided.
 4. Notices are sent only from the server side of the Space. They must not be sent directly from the screen side. Unsent notices are kept on the server side of the Space.
 5. The way of sending is only the following form. The destination is the same for all products: https://lab.moonstone.jp/receiver/error-report.php. Send by POST, with the header `Content-Type: application/json; charset=utf-8`, and write the body as JSON in UTF-8. The items sent are only the following nine.
 
@@ -337,9 +339,8 @@ specification.
 3. The words for closing, cancelling and sending, and where they are
    placed, are kept in line across every screen.
 4. The settings screen contains only the language, automatic updating, a
-   manual check of the version, the version, the setting to stop the
-   error notices, copying diagnostic information, and what the
-   specification adds.
+   manual check of the version, the version, and what the specification
+   adds. No setting item to stop the error notices is placed on it.
 5. The form does not fall apart on a smartphone or on a wide screen.
    Even where landscape orientation is supported, things that must not
    be turned, such as a camera image, are not turned.

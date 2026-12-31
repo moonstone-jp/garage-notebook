@@ -62,6 +62,6 @@ La version est publiée dans `../../version.json` et l'historique des changement
 
 ## À propos des avis d'erreur
 
-Lorsqu'une opération a échoué, seuls le nom et la version du produit, l'opération et le code de raison, l'étape, le moment où cela s'est produit, la langue de l'écran et le genre d'appareil sont avertis automatiquement au point de réception commun du côté de l'exploitation (lab.moonstone.jp). Les corps de texte, le nom de l'autre personne, les images, les valeurs secrètes, les adresses et les lieux, et les informations qui pourraient identifier la personne utilisatrice ne sont pas envoyés. On peut arrêter les avis sur l'écran des réglages (par défaut, on les envoie).
+Lorsqu'une opération a échoué, seuls le nom et la version du produit, l'opération et le code de raison, l'étape, le moment où cela s'est produit, la langue de l'écran et le genre d'appareil sont avertis automatiquement au point de réception commun du côté de l'exploitation (lab.moonstone.jp). Les corps de texte, le nom de l'autre personne, les images, les valeurs secrètes, les adresses et les lieux, et les informations qui pourraient identifier la personne utilisatrice ne sont pas envoyés.
 
-En cas de difficulté, veuillez d'abord utiliser la copie des informations de diagnostic sur l'écran des réglages. L'endroit où s'adresser est le lieu de distribution, https://github.com/moonstone-jp/garage-notebook.
+En cas de difficulté, l'endroit où s'adresser est le lieu de distribution, https://github.com/moonstone-jp/garage-notebook.

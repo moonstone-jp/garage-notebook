@@ -62,6 +62,6 @@ The version is published in `version.json`, and the record of changes is kept in
 
 ## About the error notices
 
-When an operation has failed, only the product name and version, the operation and reason code, the stage, the time it occurred, the language of the screen and the kind of device are notified automatically to the common receiving point on the operating side (lab.moonstone.jp). Bodies of text, the other person's name, images, secret values, addresses and locations, and information that could identify the user are not sent. The notices can be stopped on the settings screen (the default is to send them).
+When an operation has failed, only the product name and version, the operation and reason code, the stage, the time it occurred, the language of the screen and the kind of device are notified automatically to the common receiving point on the operating side (lab.moonstone.jp). Bodies of text, the other person's name, images, secret values, addresses and locations, and information that could identify the user are not sent.
 
-If you run into trouble, please first use copying diagnostic information on the settings screen. The place to enquire is the place of distribution, https://github.com/moonstone-jp/garage-notebook.
+If you run into trouble, the place to enquire is the place of distribution, https://github.com/moonstone-jp/garage-notebook.

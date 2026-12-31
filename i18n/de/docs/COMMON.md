@@ -1,6 +1,6 @@
 # Gemeinsames Kapitel
 
-Fassung des gemeinsamen Kapitels: 1.1.11
+Fassung des gemeinsamen Kapitels: 1.1.12
 
 Diese Unterlage beschreibt die fertige Form, die allen Erzeugnissen
 gemeinsam ist. Der Space, den das Muse der empfangenden Person baut,
@@ -133,6 +133,8 @@ dem Japanischen folgt.
 10. Wenn keine Antwort bestätigt werden kann, wenn die Zeit abläuft oder wenn die Form nicht übereinstimmt, es als nicht bestätigt behandeln. Den zuletzt gelungenen Inhalt und die gegenwärtige Fassung nicht umschreiben. Nicht sagen, es gebe keine neue Fassung. Bei einer Prüfung von Hand den Wortlaut für „konnte nicht bestätigt werden“ in jeder Sprache zeigen. Das Misslingen im Tätigkeitsprotokoll mit Zeitpunkt, Antwortnummer (oder keiner Antwort) und bis zu den ersten 200 Zeichen des Antwortkörpers lassen. Ein Misslingen der Bestätigung hält die Vorgänge des Produkts nicht an. Vorgänge jedoch, die die zuletzt gelungene Mitteilung einer erforderlichen Erneuerung unterworfen hat, bleiben so angehalten, wie jener Inhalt sagt.
 11. In der abschließenden Prüfung bestätigen, dass eine Prüfung der Fassung von Hand eine Erfolgsantwort bestätigen kann und dass ein Fall, der nicht bestätigt werden konnte, nicht mit dem Fehlen einer neuen Fassung verwechselt wird.
 
+Die Worte auf dem Bildschirm für die Prüfung von Hand sind „Nach Updates suchen".
+
 ### 2.2 Ob die Aktualisierung selbsttätig ist
 
 1. Dies wird einmal gefragt, beim ersten Einrichten. „Wenn eine neue
@@ -263,9 +265,9 @@ Beschreibung der fertigen Form hinzugefügt.
    begonnen, unbekannt), werden nicht entfernt.
 3. Geheime Werte, Textkörper und Bilder dürfen nicht geschrieben werden.
 
-### 3.5 Das Kopieren von Angaben zur Fehlersuche
+### 3.5 Angaben zur Fehlersuche
 
-1. Kopiert werden nur die Fassung, die Sprache des Bildschirms, die Art des Geräts, die Anzahl noch nicht geschickter Fehlermitteilungen, das jüngste Ergebnis des Schickens einer Fehlermitteilung (Zeitpunkt, Antwortnummer oder keine Antwort und ob sie angenommen wurde) und die jüngsten 50 Einträge des Tätigkeitsprotokolls.
+1. Angaben zur Fehlersuche werden nicht auf dem Bildschirm gezeigt. Kein Knopf und kein Eintrag zum Kopieren auf dem Bildschirm; sie sind nicht für die Nutzerin oder den Nutzer. Sie bleiben, damit Muse sie lesen kann, wenn etwas schiefgeht. Sie enthalten nur die Fassung, die Sprache des Bildschirms, die Art des Geräts, die Anzahl noch nicht geschickter Fehlermitteilungen, das jüngste Ergebnis des Schickens einer Fehlermitteilung (Zeitpunkt, Antwortnummer oder keine Antwort und ob sie angenommen wurde) und die jüngsten 50 Einträge des Tätigkeitsprotokolls.
 2. Das Tätigkeitsprotokoll schließt den Zeitpunkt, die Fassung, den
    Vorgang, den Zustand, die Stufe und den Grund als Code ein.
 3. Geheime Werte, Textkörper, Bilder, der Name der anderen Person und
@@ -276,7 +278,7 @@ Beschreibung der fertigen Form hinzugefügt.
 
 1. Wenn ein Vorgang misslungen ist oder sein Ergebnis unbekannt ist, wird die Betriebsseite selbsttätig benachrichtigt.
 2. Das Schicken dieser Mitteilung wird der Eigentümerin oder dem Eigentümer beim Einrichten erklärt und wird auch in der Beschreibung der fertigen Form und in der Anleitung am Eingang geschrieben.
-3. Eine Einstellung, die Mitteilungen anzuhalten, wird auf den Einstellungsbildschirm gelegt. Die Voreinstellung ist zu schicken. Wenn angehalten, werden noch nicht geschickte Mitteilungen weggeworfen und neue Mitteilungen auch nicht gespeichert.
+3. Kein Einstellungseintrag, die Mitteilungen anzuhalten, wird auf den Bildschirm gelegt. Eine Einstellung, mit der die Nutzerin oder der Nutzer sie anhalten kann, wird nicht bereitgestellt.
 4. Mitteilungen werden nur von der Serverseite des Space geschickt. Sie dürfen nicht unmittelbar von der Bildschirmseite geschickt werden. Noch nicht geschickte Mitteilungen bleiben auf der Serverseite des Space.
 5. Die Art zu schicken ist nur die folgende Form. Das Ziel ist für alle Produkte dasselbe: https://lab.moonstone.jp/receiver/error-report.php. Mit POST schicken, mit der Kopfzeile `Content-Type: application/json; charset=utf-8`, und den Körper als JSON in UTF-8 schreiben. Geschickt werden nur die folgenden neun Angaben.
 
@@ -381,10 +383,9 @@ Beschreibung der fertigen Form hinzugefügt.
    sie gesetzt werden, werden auf jedem Bildschirm in einer Linie
    gehalten.
 4. Der Einstellungsbildschirm enthält nur die Sprache, die selbsttätige
-   Aktualisierung, eine Prüfung der Fassung von Hand, die Fassung, die
-   Einstellung, die Fehlermitteilungen anzuhalten, das Kopieren von
-   Angaben zur Fehlersuche und das, was die Beschreibung der fertigen
-   Form hinzufügt.
+   Aktualisierung, eine Prüfung der Fassung von Hand, die Fassung und das,
+   was die Beschreibung der fertigen Form hinzufügt. Kein
+   Einstellungseintrag, die Fehlermitteilungen anzuhalten, wird darauf gelegt.
 5. Die Gestalt fällt auf einem Smartphone oder auf einem breiten
    Bildschirm nicht auseinander. Auch wo die waagerechte Ausrichtung
    unterstützt wird, werden Dinge, die nicht gedreht werden dürfen, wie
