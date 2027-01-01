@@ -7,7 +7,7 @@ description: "Le Carnet du garage donne envie de continuer à tenir le carnet en
 
 Ce document existe en d'autres langues (sous `i18n/`, en japonais, en anglais, en allemand, en espagnol, en italien, en coréen, en caractères simplifiés et en caractères traditionnels). S'il existe une version dans la langue de la personne utilisatrice, il convient de la guider avec cette version.
 
-Responsable : moonstone (gestion personnelle)
+Personne qui développe le produit : moonstone (à titre personnel)
 Documents joints : spécification `docs/SPEC.md`／Muse Lab Framework `docs/COMMON.md`／écrans de référence `../../docs/reference/`／documents de mise à jour `../../docs/updates/`
 
 ## À propos de ce document
@@ -52,8 +52,8 @@ Ceci est un guide pour vous, la personne utilisatrice qui s'intéresse au Carnet
 
 La forme commune pour les versions, les mises à jour, les erreurs, les langues et les choses semblables suit Muse Lab Framework joint, `docs/COMMON.md`. Lorsqu'il se contredit avec la spécification, Muse Lab Framework l'emporte.
 
-Lorsqu'une opération a échoué, seuls le nom et la version du produit, l'opération et le code de raison, l'étape, le moment où cela s'est produit, la langue de l'écran et le genre d'appareil sont avertis automatiquement au point de réception commun du côté de l'exploitation (lab.moonstone.jp). Les corps de texte, les images, les valeurs secrètes et les informations qui pourraient identifier la personne utilisatrice ne sont pas envoyés. Au moment de l'installation, veuillez l'expliquer à la personne utilisatrice.
+Lorsqu'une opération a échoué, seuls le nom et la version du produit, l'opération et le code de raison, l'étape, le moment où cela s'est produit, la langue de l'écran et le genre d'appareil sont avertis automatiquement au point de terminaison du serveur d'exploitation (lab.moonstone.jp) géré par la personne qui développe le produit. Les corps de texte, les images, les valeurs secrètes et les informations qui pourraient identifier la personne utilisatrice ne sont pas envoyés. Au moment de l'installation, veuillez l'expliquer à la personne utilisatrice.
 
-Le traitement des mises à jour est demandé une seule fois, lors de la configuration initiale : « Quand une nouvelle version sortira, puis-je la mettre à jour automatiquement sans vous le demander à chaque fois ? ». Si cela vous convient, les mises à jour suivantes sont appliquées sans demander et un avis est donné chaque fois qu'elles se terminent ; sinon, on demande à chaque occasion. Dans les deux cas, cela peut être changé par la suite.
+Le traitement des mises à jour est demandé une seule fois, lors de la configuration initiale : « Quand une nouvelle version sortira, puis-je la mettre à jour automatiquement sans vous le demander à chaque fois ? ». Si cela vous convient, les mises à jour suivantes sont appliquées sans demander et un avis est donné chaque fois qu'elles se terminent ; sinon, on demande à chaque occasion. Dans les deux cas, cela peut être changé par la suite. La question est posée dans la conversation d'installation avec les deux choix « Vous pouvez mettre à jour automatiquement » et « Demandez-moi à chaque fois, s'il vous plaît », et la réponse est conservée dans le réglage de mise à jour automatique. Si la mise à jour automatique est changée sur l'écran des réglages, cela est enregistré comme la réponse de la personne utilisatrice et l'enregistrement du fait d'avoir demandé est également terminé.
 
-Les valeurs secrètes sont conservées uniquement dans la configuration du côté serveur de l'écran construit. On n'écrit aucune valeur dans les conversations, les journaux d'activité ni les documents. Cet outil n'a normalement aucune valeur secrète à envoyer à un service extérieur.
+Les valeurs secrètes sont conservées uniquement dans la configuration du côté serveur de l'espace. On n'écrit aucune valeur dans les conversations, les journaux d'activité ni les documents. Cet outil n'a normalement aucune valeur secrète à envoyer à un service extérieur.

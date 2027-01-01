@@ -7,7 +7,7 @@ description: "El Cuaderno del garaje crea la motivación para llevar el registro
 
 Este documento tiene versiones en otros idiomas (bajo `i18n/`, en japonés, inglés, alemán, francés, italiano, coreano, caracteres simplificados y caracteres tradicionales). Si hay una versión en el idioma de la persona usuaria, conviene guiarla con esa versión.
 
-Responsable: moonstone (gestión personal)
+Persona desarrolladora: moonstone (a título personal)
 Material incluido: especificación `docs/SPEC.md`／Muse Lab Framework `docs/COMMON.md`／pantallas de referencia `../../docs/reference/`／documentos de actualización `../../docs/updates/`
 
 ## Sobre este documento
@@ -52,8 +52,8 @@ Esto es una guía para ti, la persona usuaria interesada en el Cuaderno del gara
 
 La forma común para las versiones, las actualizaciones, los errores, los idiomas y las cosas semejantes sigue Muse Lab Framework incluido, `docs/COMMON.md`. Cuando se contradice con la especificación, Muse Lab Framework prevalece.
 
-Cuando una operación ha fracasado, solo el nombre y la versión del producto, la operación y el código de razón, la etapa, el momento en que ha ocurrido, el idioma de la pantalla y el tipo de aparato se avisan automáticamente al punto de recepción común del lado de la explotación (lab.moonstone.jp). Los cuerpos de texto, las imágenes, los valores secretos y la información que podría identificar a la persona usuaria no se envían. En el momento de la instalación, explícalo a la persona usuaria.
+Cuando una operación ha fracasado, solo el nombre y la versión del producto, la operación y el código de razón, la etapa, el momento en que ha ocurrido, el idioma de la pantalla y el tipo de aparato se avisan automáticamente al punto de terminación del servidor de explotación (lab.moonstone.jp) que gestiona la persona desarrolladora. Los cuerpos de texto, las imágenes, los valores secretos y la información que podría identificar a la persona usuaria no se envían. En el momento de la instalación, explícalo a la persona usuaria.
 
-El tratamiento de las actualizaciones se pregunta una sola vez, en la configuración inicial: «Cuando salga una versión nueva, ¿puedo actualizarla automáticamente sin preguntarte cada vez?». Si te parece bien, las actualizaciones posteriores se aplican sin preguntar y se avisa cada vez que terminan; si no, se pregunta en cada ocasión. En ambos casos, se puede cambiar después.
+El tratamiento de las actualizaciones se pregunta una sola vez, en la configuración inicial: «Cuando salga una versión nueva, ¿puedo actualizarla automáticamente sin preguntarte cada vez?». Si te parece bien, las actualizaciones posteriores se aplican sin preguntar y se avisa cada vez que terminan; si no, se pregunta en cada ocasión. En ambos casos, se puede cambiar después. La pregunta se hace en la conversación de instalación con las dos opciones «Puedes actualizar automáticamente» y «Pregúntame cada vez, por favor», y la respuesta queda en el ajuste de actualización automática. Si la actualización automática se cambia en la pantalla de ajustes, eso se registra como respuesta de la persona usuaria y también se completa el registro de haber preguntado.
 
-Los valores secretos se guardan solo en la configuración del lado del servidor de la pantalla construida. No se escriben valores en conversaciones, registros de actividad ni documentos. Esta herramienta normalmente no tiene ningún valor secreto que enviar a un servicio externo.
+Los valores secretos se guardan solo en la configuración del lado del servidor del espacio. No se escriben valores en conversaciones, registros de actividad ni documentos. Esta herramienta normalmente no tiene ningún valor secreto que enviar a un servicio externo.

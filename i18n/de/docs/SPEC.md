@@ -1,6 +1,6 @@
 # Garagen-Notizbuch — Beschreibung der fertigen Form
 
-Diese Beschreibung stellt die fertige Form des Garagen-Notizbuchs dar. Sie legt fest, wie der Bildschirm aussieht, wie Fotos entgegengenommen werden, wie das Fahrzeug erkannt wird, wie die Wartung gezählt wird und wie Mitteilungen gegeben werden. Jede Regel ist als Vereinbarung geschrieben — „so wird es gemacht“ — zusammen mit ihrem Grund und sowohl einem guten Beispiel als auch einem kargen Beispiel. Wer es baut, baut auf diese fertige Form hin und vergleicht das Ergebnis, sobald der Bau fertig ist, mit den Referenzbildern und bringt alles in Ordnung, was nicht übereinstimmt.
+Diese Beschreibung stellt die fertige Form des Garagen-Notizbuchs dar. Sie legt fest, wie der Bildschirm aussieht, wie Fotos entgegengenommen werden, wie das Fahrzeug erkannt wird, wie die Wartung gezählt wird und wie Mitteilungen gegeben werden. Jede Regel ist als Vereinbarung geschrieben — „so wird es gemacht“ — zusammen mit ihrem Grund und sowohl einem guten Beispiel als auch einem kargen Beispiel. Das Muse der Nutzerin oder des Nutzers baut auf diese fertige Form hin und vergleicht das Ergebnis, sobald der Bau fertig ist, mit den Referenzbildern und bringt alles in Ordnung, was nicht übereinstimmt.
 
 Der Name lautet in den neun Sprachen wie folgt. Auf Japanisch heißt es 愛車手帳, auf Englisch Garage Notebook, auf Deutsch Garagen-Notizbuch, auf Spanisch Cuaderno del garaje, auf Französisch Carnet du garage, auf Italienisch Quaderno del garage, auf Koreanisch 차고 수첩, in vereinfachten Schriftzeichen 车库手帐 und in traditionellen Schriftzeichen 車庫手帳.
 
@@ -29,7 +29,7 @@ Der Bildschirm für ein Fahrzeug zeigt Folgendes.
 - Ein Teil, dessen Zeit vorüber ist, wird in einem Band in einer Farbe gezeigt, die heraussticht. Gezeigt werden der Name des Teils, die Strecke oder die Anzahl der Tage, um die es überfällig ist, und der Richtwert.
 - Die Wartungsliste. Für jedes Teil die verbleibende Strecke oder die Anzahl der Monate, ob es vorläufig oder bestätigt ist, und, wenn seine Zeit vorüber ist, diese Tatsache.
 - Eine große Schaltfläche für Fotos darunter. Ihr Wortlaut hat die Form „Fotos des Belegs und des Tachos“, und sie sitzt auf dem Bildschirm jedes Fahrzeugs am selben Ort.
-- Die Auswahl der Sprache, sowohl oben auf dem Bildschirm als auch in den Einstellungen.
+- Die Auswahl der Sprache, sowohl oben auf dem Bildschirm als auch in den Einstellungen. Beide ändern denselben einen Sprachwert.
 
 Die Liste der Tankaufzeichnungen und die Liste der Wartungsaufzeichnungen lassen sich ebenfalls vom Bildschirm desselben Fahrzeugs aus ansehen. Aufzeichnungen lassen sich berichtigen und löschen. Ein Tankvorgang, bei dem nicht vollgetankt wurde, lässt sich als solcher kennzeichnen, und seine Menge wird beim Ausrechnen des Kraftstoffverbrauchs zum nächsten Volltanken hinübergenommen.
 
@@ -121,9 +121,10 @@ Karges Beispiel: Dieselbe Mitteilung wird jedes Mal geschickt, wenn der Bildschi
 ## 8. Sprachen, Einheiten und Währung
 
 - Die Namen der Teile erscheinen in den alltäglichen Worten des jeweiligen Landes. Auf Deutsch lauten sie Luftfilter, Ölfilter, Innenraumfilter, Zündkerze, Bremsflüssigkeit, Kühlflüssigkeit, Batterie, Kette und Antriebsriemen. Sie werden niemals durch erfundene Umschreibungen ersetzt. Es werden keine Abkürzungen verwendet.
-- Die Einheiten für Strecke und Menge (Kilometer und Meilen, Liter und Gallonen) und das Währungszeichen lassen sich an das Land anpassen. Gespeicherte Werte werden einheitlich in Kilometern und Litern gehalten, und die Veränderung geschieht in der Anzeige.
+- Die Einheit für die Strecke (Kilometer oder Meilen) und die Einheit für die Menge (Liter oder Gallonen) lassen sich getrennt voneinander ändern. Auch die Währung lässt sich ändern. Gespeicherte Strecken werden in Kilometern und gespeicherte Mengen in Litern gehalten, und die Veränderung geschieht in der Anzeige. Wenn die Anzeige in Meilen oder Gallonen ist, werden Werte, die aus Fotos gelesen wurden, von Hand eingegebene Werte und von Hand berichtigte Werte (der Kilometerstand, die Kraftstoffmenge und die Strecke für die Austauschzeit eines Teils) als Werte in der angezeigten Einheit entgegengenommen, in Kilometer und Liter umgerechnet und dann gespeichert. Eine Zahl in der angezeigten Einheit darf niemals so, wie sie ist, als Kilometer oder Liter gespeichert werden. Jedes Eingabefeld zeigt die Einheit, die gerade verwendet wird. Wenn die in einem Foto geschriebene Einheit oder die Einheit des Tachos von der Anzeige abweicht, wird von dieser Einheit aus umgerechnet. Wenn die Einheit nicht bekannt ist, wird der Wert als Wert in der angezeigten Einheit entgegengenommen.
+- Ein Geldbetrag wird bei jeder Aufzeichnung zusammen mit der Währung gespeichert, die gewählt war, als diese Aufzeichnung eingegeben wurde. Der Betrag und der Preis für eine Einheit einer neuen Aufzeichnung werden als Beträge in der Währung gespeichert, die zum Zeitpunkt der Eingabe gewählt ist. Das Ändern der Währungseinstellung rechnet die Beträge und die Preise für eine Einheit bereits vorhandener Aufzeichnungen nicht um; sie werden in der Währung gezeigt, in der sie aufgezeichnet wurden. Das Zeichen darf niemals geändert werden, während die Zahl dieselbe bleibt. Summen werden für jede Währung getrennt gezeigt, und Beträge in verschiedenen Währungen werden niemals zusammengezählt.
 - Die Art, den Kraftstoffverbrauch auszudrücken, folgt der Form des Landes: zum Beispiel Kilometer für jeden Liter, Liter für jeweils 100 Kilometer oder Meilen für jede Gallone.
-- Die Anmerkungen aus dem Lesen von Fotos und die für ein Modell recherchierte Liste von Teilen erscheinen ebenfalls in der gewählten Sprache.
+- Alles, was auf dem Bildschirm gezeigt wird (Überschriften, Schaltflächen, Einstellungen, Namen der Teile, die Liste der Teile und die Anmerkungen aus dem Lesen von Fotos), erscheint in der Sprache des Bildschirms, und wenn die Sprache geändert wird, ändert sich alles. Die Auswahl der Sprache oben auf dem Bildschirm und die Auswahl der Sprache in den Einstellungen ändern denselben Wert.
 
 ## 9. Aufzeichnungen und Berechnungen
 
@@ -135,7 +136,7 @@ Karges Beispiel: Dieselbe Mitteilung wird jedes Mal geschickt, wenn der Bildschi
 
 ## 10. Wie es gebaut wird, mit einer Abstimmung bei jedem Schritt
 
-Die Art, wie die bauende Seite vorgeht, hat die folgende Form.
+Die Art, wie das Muse der Nutzerin oder des Nutzers vorgeht, hat die folgende Form.
 
 1. Die Unterlagen lesen.
 2. Erklären, was das Werkzeug tut, in Worten, denen die Person folgen kann, die es nutzt.
@@ -154,7 +155,7 @@ Die Vereinbarung über Vergrößern und Verkleinern: Die Anordnung eines Fahrzeu
 ## 12. Muse Lab Framework und die Werte, die diesem Erzeugnis eigen sind
 
 Dieses Erzeugnis folgt Muse Lab Framework (`COMMON.md`, Fassung
-1.2.1). Die Fassung des Rahmenwerks, dem es folgt, ist 1.2.1.
+1.2.10). Die Fassung des Rahmenwerks, dem es folgt, ist 1.2.10.
 Wo Muse Lab Framework und diese Beschreibung der fertigen Form
 einander widersprechen, geht Muse Lab Framework vor. Die gemeinsame
 Gestalt für Fassungen, die Prüfung der Fassung und die Aktualisierung,
@@ -167,33 +168,27 @@ diesem Erzeugnis eigen sind.
 |---|---|
 | Name des Erzeugnisses (für Codes) | `garage_notebook` |
 | Adresse des Verteilungsortes | https://github.com/moonstone-jp/garage-notebook |
-| Ort, an dem die Fassung geprüft wird | `version.json` am Verteilungsort (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). Die kleinste unterstützte Fassung und wichtige Mitteilungen werden in der Mitteilung vom Betriebsserver entgegengenommen (der Name des Erzeugnisses ist `garage_notebook`) |
-| Der Kern des Erzeugnisses | Wissen zu lassen, wann die Wartung fällig ist. Die Berechnung des Kraftstoffverbrauchs ist die Motivation, die Aufzeichnung zu führen, und ist nicht der Kern |
-| Was zuerst gefragt wird | Sprache und Land, das Modell des Fahrzeugs, ob es neu oder gebraucht gekauft wurde, und der gegenwärtige Kilometerstand. Ob die Aktualisierung selbsttätig ist, wird einmal gefragt, wie im Muse Lab Framework |
-| Was zum Einstellungsbildschirm hinzukommt | Sprache, Einheiten für Strecke und Menge und Währung. Die Grundlagen aus Muse Lab Framework (selbsttätige Aktualisierung, eine Prüfung der Fassung von Hand und das Zeigen der Fassung) werden so gesetzt, wie sie sind |
+| Ort, an dem die Fassung geprüft wird | `version.json` am Verteilungsort (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json) |
+| Die Spezifikation des Erzeugnisses | Wissen zu lassen, wann die Wartung fällig ist. Die Berechnung des Kraftstoffverbrauchs ist die Motivation, die Aufzeichnung zu führen |
+| Fragen bei der Installation | Sprache und Land, das Modell des Fahrzeugs, ob es neu oder gebraucht gekauft wurde, und der gegenwärtige Kilometerstand. Ob die Aktualisierung selbsttätig ist, wird einmal gefragt, wie im Muse Lab Framework |
+| Punkte des Einstellungsbildschirms | Sprache, automatische Aktualisierung, „Nach Updates suchen“, Anzeige der Fassung, Einheit für die Strecke, Einheit für die Menge und Währung. Die Einstellung der Sprache ist nur eine |
 
 Die Worte auf dem Bildschirm für die Prüfung von Hand sind „Nach Updates suchen".
-| Gestalt der Daten, Obergrenze der Aufbewahrung, Art der Entnahme, Art der Beendigung der Nutzung | Kapitel 13 |
-| Streifen, die nach außen sehen gehen | Keine. Die Fassung und die Mitteilung werden nur geprüft, wenn der Space geöffnet wird und wenn von Hand geprüft wird |
+| Datenstruktur, Obergrenze der Aufbewahrung, Art der Entnahme | Kapitel 13 |
+| Streifen, die nach außen sehen gehen | Keine. Die Fassung wird nur geprüft, wenn der Space geöffnet wird und wenn von Hand geprüft wird |
 | Ob das Tätigkeitsprotokoll auf dem Bildschirm gezeigt wird | Es wird nicht gezeigt. Kein Bildschirm wird dafür gebaut |
 
-## 13. Aufbewahrung der Daten, Entnahme und Beendigung der Nutzung
+## 13. Datenstruktur, Obergrenze der Aufbewahrung, Art der Entnahme
 
 - Aufzeichnungen des Tankens, Aufzeichnungen der Wartung, Eintragungen
   von Fahrzeugen, Einstellungen und die Wahl der Sprache werden im
-  Space der Eigentümerin oder des Eigentümers aufbewahrt, und keine
+  Space der Nutzerin oder des Nutzers aufbewahrt, und keine
   Obergrenze wird für die Zahl der Einträge gesetzt.
 - Fotos werden gelesen, aufgezeichnet und dann verworfen, ohne
   aufbewahrt zu werden (Kapitel 3 und 9).
 - Art der Entnahme der Daten: keine. Die Liste der Aufzeichnungen kann
   auf dem Bildschirm gesehen werden, aber kein Eingang, sie als Datei
   zu entnehmen, wird gesetzt.
-- Wenn die Nutzung beendet wird: Das Entfernen des Space entfernt die
-  Fahrzeuge, die Aufzeichnungen, die Einstellungen und das
-  Tätigkeitsprotokoll. Fehlermitteilungen, die an den Betriebsserver
-  geschickt worden sind, bleiben nur für die Zeit der Aufbewahrung (90
-  Tage) und werden danach entfernt. Aufhebung einer Eintragung: keine
-  (es gibt keine Eintragung bei etwas Äußerem).
 
 ## 14. Liste der Vorgänge (Gründe als Code, Stufen, Bedingungen für den Erfolg, Obergrenzen der Wartezeit)
 
@@ -202,13 +197,13 @@ Namen des Erzeugnisses `garage_notebook` an den Anfang gesetzt. Die
 Vorgänge, die diesem Erzeugnis eigen sind, sind die folgenden. Von
 Erfolg wird erst gesprochen, nachdem die Antwort bestätigt worden ist.
 
-| Vorgang | Grund als Code (wenn er misslingt) | Stufe | Bedingung für den Erfolg | Obergrenze der Wartezeit | Kann er rückgängig gemacht werden |
-|---|---|---|---|---|---|
-| Ein Foto kleiner machen | `garage_notebook.photo_read.shrink_failed` | `shrink` | Ein Foto, dessen lange Seite höchstens 1280 Bildpunkte ist, ist erlangt worden | 30 Sekunden | Er kann rückgängig gemacht werden |
-| Ein Foto lesen | `garage_notebook.photo_read.unreadable` | `read` | Die gelesenen Werte sind in die Felder gegangen. Wo sie nicht gelesen werden können, wird die Nutzerin oder der Nutzer noch einmal gefragt | 120 Sekunden | Er kann rückgängig gemacht werden |
-| Eine Aufzeichnung aufbewahren | `garage_notebook.record_save.save_failed` | `save` | Die aufbewahrte Aufzeichnung wird zurückgelesen und dieselben Werte kommen zurück | 30 Sekunden | Er kann rückgängig gemacht werden (sie kann berichtigt und entfernt werden) |
-| Das Modell recherchieren | `garage_notebook.vehicle_register.research_failed` | `research` | Die Liste der Teile ist der Eigentümerin oder dem Eigentümer gezeigt worden. Ein Teil, das nicht recherchiert werden kann, wird vorläufig eingeordnet oder die Eigentümerin oder der Eigentümer wird dazu gefragt | 300 Sekunden | Er kann rückgängig gemacht werden |
-| Den Hauptchat benachrichtigen | `garage_notebook.maintenance_notify.send_failed` | `send` | Dass die Mitteilung angekommen ist, ist in der Antwort bestätigt worden | 60 Sekunden | Er kann nicht rückgängig gemacht werden. Er wird für dasselbe Fahrzeug, dasselbe Teil, dieselbe Stufe und denselben Richtwert nicht verdoppelt |
+| Vorgang | Grund als Code (wenn er misslingt) | Stufe | Bedingung für den Erfolg | Obergrenze der Wartezeit |
+| --- | --- | --- | --- | --- |
+| Ein Foto kleiner machen | `garage_notebook.photo_read.shrink_failed` | `shrink` | Ein Foto, dessen lange Seite höchstens 1280 Bildpunkte ist, ist erlangt worden | 30 Sekunden |
+| Ein Foto lesen | `garage_notebook.photo_read.unreadable` | `read` | Die gelesenen Werte sind in die Felder gegangen. Wo sie nicht gelesen werden können, wird die Nutzerin oder der Nutzer noch einmal gefragt | 120 Sekunden |
+| Eine Aufzeichnung aufbewahren | `garage_notebook.record_save.save_failed` | `save` | Die aufbewahrte Aufzeichnung wird zurückgelesen und dieselben Werte kommen zurück | 30 Sekunden |
+| Das Modell recherchieren | `garage_notebook.vehicle_register.research_failed` | `research` | Die Liste der Teile ist der Nutzerin oder dem Nutzer gezeigt worden. Ein Teil, das nicht recherchiert werden kann, wird vorläufig eingeordnet oder die Nutzerin oder der Nutzer wird dazu gefragt | 300 Sekunden |
+| Den Hauptchat benachrichtigen | `garage_notebook.maintenance_notify.send_failed` | `send` | Dass die Mitteilung angekommen ist, ist in der Antwort bestätigt worden. Er wird für dasselbe Fahrzeug, dasselbe Teil, dieselbe Stufe und denselben Richtwert nicht verdoppelt | 60 Sekunden |
 
 ## 15. Tabelle der Abnahmebedingungen
 

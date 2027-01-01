@@ -18,7 +18,7 @@ Si possono registrare più veicoli. Ogni schermata mostra un solo veicolo e si p
 
 La vostra schermata viene creata come uno Spazio di Muse. È come se nel vostro Muse di sempre si aggiungesse il vostro Quaderno del garage. Non occorre installare un'altra applicazione.
 
-Gestione: moonstone (gestione personale)
+Persona che sviluppa: moonstone (a titolo personale)
 Licenza: Apache License 2.0 (il file `LICENSE` allegato, in [../../LICENSE](../../LICENSE))
 
 > Muse è un servizio di Meta. Quaderno del garage è uno strumento non ufficiale, realizzato personalmente da moonstone, e non ha alcun rapporto con Meta.
@@ -62,6 +62,6 @@ La versione viene pubblicata in `version.json` e il registro delle modifiche si 
 
 ## A proposito dell'avviso degli errori
 
-Quando un'operazione fallisce, soltanto il nome e la versione del prodotto, l'operazione e il codice del motivo, la fase, l'ora in cui è avvenuto, la lingua della schermata e il tipo di dispositivo vengono avvisati automaticamente alla destinazione comune della parte che gestisce (lab.moonstone.jp). Non vengono inviati testi, nomi delle altre persone, immagini, valori segreti, indirizzi o posizioni, né informazioni che possano identificare la persona che usa.
+Quando un'operazione fallisce, soltanto il nome e la versione del prodotto, l'operazione e il codice del motivo, la fase, l'ora in cui è avvenuto, la lingua della schermata e il tipo di dispositivo vengono avvisati automaticamente all'endpoint del server di gestione (lab.moonstone.jp) amministrato dalla persona che sviluppa. Non vengono inviati testi, nomi delle altre persone, immagini, valori segreti, indirizzi o posizioni, né informazioni che possano identificare la persona che usa.
 
 Quando avete difficoltà, il contatto per le domande è il luogo di distribuzione https://github.com/moonstone-jp/garage-notebook.

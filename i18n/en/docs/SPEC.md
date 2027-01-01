@@ -1,6 +1,6 @@
 # Garage Notebook — specification
 
-This specification describes the finished form of Garage Notebook. It sets out what the screen looks like, how photographs are received, how the vehicle is worked out, how maintenance is counted, and how notices are given. Each rule is written as an agreement — "this is how it is done" — together with the reason for it and both a good example and a thin example. Whoever builds it builds towards this finished form, and when the building is done, compares the result with the reference screens and puts right anything that is out of line.
+This specification describes the finished form of Garage Notebook. It sets out what the screen looks like, how photographs are received, how the vehicle is worked out, how maintenance is counted, and how notices are given. Each rule is written as an agreement — "this is how it is done" — together with the reason for it and both a good example and a thin example. The user's Muse builds towards this finished form, and when the building is done, compares the result with the reference screens and puts right anything that is out of line.
 
 The name in the nine languages is as follows. In Japanese it is 愛車手帳, in English Garage Notebook, in German Garagen-Notizbuch, in Spanish Cuaderno del garaje, in French Carnet du garage, in Italian Quaderno del garage, in Korean 차고 수첩, in simplified characters 车库手帐, and in traditional characters 車庫手帳.
 
@@ -29,7 +29,7 @@ The screen for one vehicle shows the following.
 - A part that is past its time is shown in a band of a colour that stands out. The name of the part, the distance or number of days by which it is overdue, and the guide figure are shown.
 - The maintenance list. For each part, the remaining distance or number of months, whether it is provisional or confirmed, and, if its time has passed, that fact.
 - A large photograph button below. Its wording takes the form "Photographs of the receipt and the meter", and it sits in the same place on the screen of every vehicle.
-- The language choice, both at the top of the screen and inside the settings.
+- The language choice, both at the top of the screen and inside the settings. Both change the same single language value.
 
 The list of fuel records and the list of maintenance records can also be seen from the screen of the same vehicle. Records can be corrected and deleted. A fill-up that was not a full tank can be marked as such, and its volume is carried over to the next full-tank fill-up when fuel consumption is worked out.
 
@@ -121,9 +121,10 @@ Thin example: the same notice is sent every time the screen is opened, or it is 
 ## 8. Languages, units, and currency
 
 - Part names appear in the everyday words of each country. In English they are air filter, oil filter, cabin air filter, spark plug, brake fluid, coolant, battery, chain, and drive belt. They are never replaced with invented paraphrases. No abbreviations are used.
-- Units for distance and volume (kilometres and miles, litres and gallons) and the currency symbol can be changed to suit the country. Stored values are kept uniform in kilometres and litres, and the change is made in the display.
+- The unit for distance (kilometres or miles) and the unit for volume (litres or gallons) can be changed separately. The currency can also be changed. Stored distances are kept in kilometres and stored volumes in litres, and the change is made in the display. When the display is in miles or gallons, values read from photographs, values entered by hand, and values corrected by hand (the odometer reading, the amount of fuel, and the distance for a part's replacement time) are received as values in the unit being displayed, converted into kilometres and litres, and then stored. A number in the displayed unit must never be stored as it stands as kilometres or litres. Each entry field shows the unit now in use. When the unit written in a photograph or the unit of the meter differs from the display, conversion is made from that unit. When the unit is not known, the value is received as a value in the displayed unit.
+- An amount of money is stored with each record, together with the currency that was chosen when that record was entered. The amount and the unit price of a new record are stored as amounts in the currency chosen at the time of entry. Changing the currency setting does not convert the amounts and unit prices of records that already exist; they are shown in the currency in which they were recorded. The symbol must never be changed while the number stays the same. Totals are shown separately for each currency, and amounts in different currencies are never added together.
 - The way fuel consumption is expressed follows the form of the country: for example, kilometres for each litre, litres for each 100 kilometres, or miles for each gallon.
-- The notes from reading photographs, and the list of parts researched for a model, also appear in the chosen language.
+- Everything shown on the screen (headings, buttons, settings, part names, the list of parts, and the notes from reading photographs) appears in the language of the screen, and when the language is changed, all of it changes. The language choice at the top of the screen and the language choice inside the settings change the same value.
 
 ## 9. Records and calculations
 
@@ -135,7 +136,7 @@ Thin example: the same notice is sent every time the screen is opened, or it is 
 
 ## 10. How it is built, with a check at each stage
 
-The way the builder proceeds takes the following form.
+The way the user's Muse proceeds takes the following form.
 
 1. Read the documents.
 2. Explain what the tool does, in words the person using it can follow.
@@ -153,8 +154,8 @@ The agreement about enlarging and shrinking: the arrangement of one vehicle on e
 
 ## 12. Muse Lab Framework and the values specific to this product
 
-This product follows Muse Lab Framework (`COMMON.md`, version 1.2.1).
-The version of the framework it follows is 1.2.1.
+This product follows Muse Lab Framework (`COMMON.md`, version 1.2.10).
+The version of the framework it follows is 1.2.10.
 Where Muse Lab Framework and this specification disagree, Muse Lab Framework prevails. The common form for versions, checking the version and
 updating, errors and the operation log, automatic error notices,
 languages, installation, data, the screen and checking follows
@@ -165,30 +166,25 @@ here.
 |---|---|
 | Product name (for codes) | `garage_notebook` |
 | Address of the place of distribution | https://github.com/moonstone-jp/garage-notebook |
-| Where the version is checked | `version.json` at the place of distribution (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). The minimum supported version and important notices are received in the notice from the operating server (the product name is `garage_notebook`) |
-| The core of the product | Letting the owner know when maintenance is due. Working out fuel consumption is the motivation for keeping the record, and is not the core |
-| What is asked first | Language and country, the model of the vehicle, whether it was bought new or used, and the current odometer reading. Whether updating is automatic is asked once, as in Muse Lab Framework |
-| What is added to the settings screen | Language, units for distance and volume, and currency. The basics from Muse Lab Framework (automatic updating, a manual check of the version, and showing the version) are placed as they are |
+| Where the version is checked | `version.json` at the place of distribution (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json) |
+| The specification of the product | Letting the user know when maintenance is due. Working out fuel consumption is the motivation for keeping the record |
+| Questions asked at installation | Language and country, the model of the vehicle, whether it was bought new or used, and the current odometer reading. Whether updating is automatic is asked once, as in Muse Lab Framework |
+| Settings screen items | Language, automatic updating, "Check for updates", showing the version, the unit for distance, the unit for volume, and currency. There is only one language setting |
 
 The words on screen for the manual check are "Check for updates".
-| Shape of the data, upper limit on storage, how it is taken out, how use is ended | Chapter 13 |
-| Patrols that go and look outside | None. The version and the notice are checked only when the Space is opened and when checking by hand |
+| Data structure, upper limit on storage, how it is taken out | Chapter 13 |
+| Patrols that go and look outside | None. The version is checked only when the Space is opened and when checking by hand |
 | Whether the operation log is shown on screen | It is not shown. No screen is built for it |
 
-## 13. Storing the data, taking it out, and ending use
+## 13. Data structure, upper limit on storage, how it is taken out
 
 - Records of filling up, records of maintenance, registrations of
   vehicles, settings and the choice of language are stored inside the
-  owner's Space, and no upper limit is placed on the number of entries.
+  user's Space, and no upper limit is placed on the number of entries.
 - Photographs are read, recorded, and then discarded without being
   stored (chapters 3 and 9).
 - How the data is taken out: none. The list of records can be seen on
   screen, but no entrance for taking it out as a file is placed.
-- When use is ended: removing the Space removes the vehicles, the
-  records, the settings and the operation log. Error notices sent to
-  the operating server remain only for the storage period (90 days) and
-  are removed after that. Cancelling a registration: none (there is no
-  registration with anything outside).
 
 ## 14. List of operations (reason codes, stages, conditions for success, upper limits on waiting time)
 
@@ -197,13 +193,13 @@ product name `garage_notebook` placed at the front. The operations
 specific to this product are as follows. Success is spoken of only after
 the response has been confirmed.
 
-| Operation | Reason code (when it fails) | Stage | Condition for success | Upper limit on waiting time | Can it be undone |
-|---|---|---|---|---|---|
-| Making a photograph smaller | `garage_notebook.photo_read.shrink_failed` | `shrink` | A photograph whose long side is at most 1280 pixels has been obtained | 30 seconds | It can be undone |
-| Reading a photograph | `garage_notebook.photo_read.unreadable` | `read` | The values read have gone into the fields. Where they cannot be read, the user is asked again | 120 seconds | It can be undone |
-| Storing a record | `garage_notebook.record_save.save_failed` | `save` | The stored record is read back and the same values come back | 30 seconds | It can be undone (it can be corrected and removed) |
-| Researching the model | `garage_notebook.vehicle_register.research_failed` | `research` | The list of parts has been shown to the owner. A part that cannot be researched is placed provisionally or the owner is asked about it | 300 seconds | It can be undone |
-| Notifying the main chat | `garage_notebook.maintenance_notify.send_failed` | `send` | That the notice arrived has been confirmed in the response | 60 seconds | It cannot be undone. It is not duplicated for the same vehicle, part, stage and guide value |
+| Operation | Reason code (when it fails) | Stage | Condition for success | Upper limit on waiting time |
+| --- | --- | --- | --- | --- |
+| Making a photograph smaller | `garage_notebook.photo_read.shrink_failed` | `shrink` | A photograph whose long side is at most 1280 pixels has been obtained | 30 seconds |
+| Reading a photograph | `garage_notebook.photo_read.unreadable` | `read` | The values read have gone into the fields. Where they cannot be read, the user is asked again | 120 seconds |
+| Storing a record | `garage_notebook.record_save.save_failed` | `save` | The stored record is read back and the same values come back | 30 seconds |
+| Researching the model | `garage_notebook.vehicle_register.research_failed` | `research` | The list of parts has been shown to the user. A part that cannot be researched is placed provisionally or the user is asked about it | 300 seconds |
+| Notifying the main chat | `garage_notebook.maintenance_notify.send_failed` | `send` | That the notice arrived has been confirmed in the response. It is not duplicated for the same vehicle, part, stage and guide value | 60 seconds |
 
 ## 15. Table of acceptance conditions
 

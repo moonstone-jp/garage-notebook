@@ -1,6 +1,6 @@
 # Quaderno del garage — Specifica
 
-Questa specifica descrive la forma compiuta di Quaderno del garage. Dice com'è fatta la schermata, come si ricevono le fotografie, come si riconosce il veicolo, come si conta la manutenzione e come si danno gli avvisi. Le regole sono scritte come accordi del tipo «si fa così», accompagnati dalla ragione e da un buon esempio e da un esempio scarso. Chi lo realizza deve farlo in modo che corrisponda a questa forma compiuta e, una volta finito, confrontarlo con le schermate di riferimento e correggerlo.
+Questa specifica descrive la forma compiuta di Quaderno del garage. Dice com'è fatta la schermata, come si ricevono le fotografie, come si riconosce il veicolo, come si conta la manutenzione e come si danno gli avvisi. Le regole sono scritte come accordi del tipo «si fa così», accompagnati dalla ragione e da un buon esempio e da un esempio scarso. Il Muse della persona che usa deve farlo in modo che corrisponda a questa forma compiuta e, una volta finito, confrontarlo con le schermate di riferimento e correggerlo.
 
 I nomi nelle nove lingue sono i seguenti: in giapponese 愛車手帳, in inglese Garage Notebook, in tedesco Garagen-Notizbuch, in spagnolo Cuaderno del garaje, in francese Carnet du garage, in italiano Quaderno del garage, in coreano 차고 수첩, in caratteri semplificati 车库手帐, in caratteri tradizionali 車庫手帳.
 
@@ -29,7 +29,7 @@ Sulla schermata di un veicolo si mostrano le cose seguenti.
 - Le parti con scadenza superata si mostrano con una fascia di colore ben visibile, indicando il nome della parte, la distanza o i giorni di superamento e il valore di riferimento.
 - L'elenco della manutenzione. Per ciascuna parte si mostrano la distanza o i mesi rimanenti, se è provvisoria o confermata e, se la scadenza è superata, che è superata.
 - In basso si mette un grande pulsante per le fotografie. La scritta è della forma «Fotografie dello scontrino e del contachilometri» e il pulsante sta nello stesso posto sulla schermata di ogni veicolo.
-- La scelta della lingua si mette sia in alto sulla schermata sia dentro le impostazioni.
+- La scelta della lingua si mette sia in alto sulla schermata sia dentro le impostazioni. Entrambe cambiano lo stesso e unico valore di lingua.
 
 Anche l'elenco delle registrazioni di rifornimento e l'elenco delle registrazioni di manutenzione si possono vedere dalla schermata dello stesso veicolo. Le registrazioni si possono correggere e cancellare. Un rifornimento che non è a serbatoio pieno si può contrassegnare come tale e la sua quantità si riporta al rifornimento pieno successivo per calcolare il consumo.
 
@@ -121,9 +121,10 @@ Esempio scarso: si invia lo stesso avviso ogni volta che si apre la schermata, o
 ## 8. Lingua, unità, valuta
 
 - I nomi delle parti si danno con le parole di uso comune di quel paese. In italiano: filtro dell'aria, filtro dell'olio, filtro dell'abitacolo, candele di accensione, liquido dei freni, liquido di raffreddamento, batteria, catena, cinghia di trasmissione. Non li si sostituisce con espressioni inventate. Non si usano abbreviazioni.
-- Le unità di distanza e di quantità (chilometri o miglia, litri o galloni) e il simbolo della valuta si possono adattare al paese. I valori conservati si uniformano a chilometri e litri e si cambiano nella visualizzazione.
+- L'unità di distanza (chilometri o miglia) e l'unità di quantità (litri o galloni) si possono cambiare separatamente. Anche la valuta si può cambiare. Le distanze conservate sono in chilometri e le quantità conservate in litri, e si cambiano nella visualizzazione. Quando la visualizzazione è in miglia o in galloni, i valori letti dalle fotografie, i valori inseriti a mano e i valori corretti a mano (il chilometraggio, la quantità di carburante e la distanza del momento di sostituzione di una parte) si ricevono come valori nell'unità mostrata, si convertono in chilometri e litri e poi si conservano. Un numero nell'unità mostrata non si conserva mai così com'è come chilometri o litri. Ogni campo di inserimento mostra l'unità in uso. Quando l'unità scritta in una fotografia o l'unità del contachilometri differisce dalla visualizzazione, la conversione si fa da quell'unità. Quando l'unità non si conosce, il valore si riceve come valore nell'unità mostrata.
+- Un importo si conserva con ciascuna registrazione, insieme alla valuta che era scelta quando quella registrazione è stata inserita. L'importo e il prezzo per unità di una nuova registrazione si conservano come importi nella valuta scelta al momento dell'inserimento. Cambiare l'impostazione della valuta non converte gli importi né i prezzi per unità delle registrazioni che esistono già; si mostrano nella valuta in cui sono stati registrati. Non si cambia mai il simbolo mantenendo lo stesso numero. I totali si mostrano separatamente per ciascuna valuta, e non si sommano mai importi di valute diverse.
 - Il modo di esprimere il consumo si adatta alla forma del paese: per esempio chilometri per litro, litri per 100 chilometri, miglia per gallone.
-- Anche le annotazioni sulla lettura delle fotografie e l'elenco delle parti cercato per il modello si mostrano nella lingua scelta.
+- Tutto ciò che si mostra sulla schermata (titoli, pulsanti, impostazioni, nomi delle parti, elenco delle parti e annotazioni sulla lettura delle fotografie) si mostra nella lingua della schermata, e quando si cambia lingua, tutto cambia. La scelta della lingua in alto sulla schermata e la scelta della lingua dentro le impostazioni cambiano lo stesso valore.
 
 ## 9. Registrazioni e calcoli
 
@@ -135,7 +136,7 @@ Esempio scarso: si invia lo stesso avviso ogni volta che si apre la schermata, o
 
 ## 10. Come si realizza e le conferme per fase
 
-Il modo di procedere di chi lo realizza è il seguente.
+Il modo di procedere del Muse della persona che usa è il seguente.
 
 1. Leggere i documenti.
 2. Spiegare, con parole comprensibili per la persona, che cosa fa lo strumento.
@@ -153,8 +154,8 @@ Regola per l'ingrandimento e la riduzione: la disposizione di una schermata per 
 
 ## 12. Muse Lab Framework e i valori propri del prodotto
 
-Questo prodotto segue Muse Lab Framework (`docs/COMMON.md`, versione 1.2.1).
-La versione del quadro di riferimento che segue è la 1.2.1.
+Questo prodotto segue Muse Lab Framework (`docs/COMMON.md`, versione 1.2.10).
+La versione del quadro di riferimento che segue è la 1.2.10.
 Se Muse Lab Framework e questa specifica non concordano, si segue Muse Lab Framework.
 La forma comune della versione, della conferma della versione e
 dell'aggiornamento, degli errori e del registro di attività, dell'avviso
@@ -166,31 +167,26 @@ Qui si scrivono soltanto i valori propri del prodotto.
 |---|---|
 | Nome del prodotto (per i codici) | `garage_notebook` |
 | Indirizzo del luogo di distribuzione | https://github.com/moonstone-jp/garage-notebook |
-| Dove si conferma la versione | Il `version.json` del luogo di distribuzione (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json). La versione minima supportata e gli avvisi importanti si ricevono con l'avviso del server di gestione (il nome del prodotto è `garage_notebook`) |
-| Il nucleo del prodotto | Far sapere il momento della manutenzione. Il calcolo del consumo di carburante è la ragione per continuare a tenere il registro e non è il nucleo |
-| Che cosa chiedere per prima cosa | La lingua e il paese, il modello del veicolo, se è nuovo o usato, il chilometraggio attuale. Se fare l'aggiornamento automatico lo si chiede una sola volta, come nel Muse Lab Framework |
-| Che cosa aggiungere alla schermata delle impostazioni | La lingua, le unità di distanza e di quantità, la valuta. La base di Muse Lab Framework (aggiornamento automatico, conferma della versione a mano, indicazione della versione) si mette così com'è |
+| Dove si conferma la versione | Il `version.json` del luogo di distribuzione (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json) |
+| La specifica del prodotto | Far sapere il momento della manutenzione. Il calcolo del consumo di carburante è la ragione per continuare a tenere il registro |
+| Domande all'installazione | La lingua e il paese, il modello del veicolo, se è nuovo o usato, il chilometraggio attuale. Se fare l'aggiornamento automatico lo si chiede una sola volta, come nel Muse Lab Framework |
+| Elementi della schermata delle impostazioni | Lingua, aggiornamento automatico, «Cerca aggiornamenti», indicazione della versione, unità di distanza, unità di quantità e valuta. L'impostazione della lingua è una sola |
 
 Le parole sullo schermo per la conferma a mano sono «Cerca aggiornamenti».
-| Forma dei dati, limite di conservazione, come estrarli, come smettere | Capitolo 13 |
-| Controlli periodici verso l'esterno | Nessuno. La conferma della versione e dell'avviso si fa soltanto all'apertura e nella conferma a mano |
+| Struttura dei dati, limite di conservazione, come estrarli | Capitolo 13 |
+| Controlli periodici verso l'esterno | Nessuno. La conferma della versione si fa soltanto all'apertura e nella conferma a mano |
 | Se mostrare il registro di attività sulla schermata | Non si mostra. La schermata non si crea |
 
-## 13. Conservazione dei dati, estrazione, come smettere
+## 13. Struttura dei dati, limite di conservazione, come estrarli
 
 - Le registrazioni dei rifornimenti, le registrazioni della manutenzione,
   la registrazione dei veicoli, le impostazioni e la scelta della lingua si
-  conservano dentro lo Spazio della persona proprietaria e non si mette un
+  conservano dentro lo Spazio della persona che usa e non si mette un
   limite al numero di voci.
 - Le fotografie, una volta lette e registrate, si buttano via senza
   conservarle (capitolo 3, capitolo 9).
 - Come estrarre i dati: nessuno. L'elenco delle registrazioni si può vedere
   sulla schermata, ma un ingresso per estrarlo come documento non si mette.
-- Quando si smette: cancellando lo Spazio, i veicoli, le registrazioni, le
-  impostazioni e il registro di attività si cancellano. Gli avvisi di errore
-  inviati al server di gestione restano soltanto per il periodo di
-  conservazione (90 giorni) e dopo si cancellano.
-  Annullamento della registrazione: nessuno (non c'è una registrazione verso l'esterno).
 
 ## 14. Elenco delle operazioni (codice del motivo, fase, condizione di riuscita, tempo massimo di attesa)
 
@@ -199,13 +195,13 @@ del prodotto `garage_notebook` davanti.
 Le operazioni proprie del prodotto sono le seguenti.
 La riuscita la si dice dopo aver confermato la risposta.
 
-| Operazione | Codice del motivo (in caso di fallimento) | Fase | Condizione di riuscita | Tempo massimo di attesa | Si può annullare |
-|---|---|---|---|---|---|
-| Ridurre la fotografia | `garage_notebook.photo_read.shrink_failed` | `shrink` | Si è ottenuta una fotografia con il lato lungo di al massimo 1280 pixel | 30 secondi | Si può annullare |
-| Leggere la fotografia | `garage_notebook.photo_read.unreadable` | `read` | I valori letti sono entrati nei campi. Se non si legge, si chiede di nuovo | 120 secondi | Si può annullare |
-| Conservare la registrazione | `garage_notebook.record_save.save_failed` | `save` | Rileggendo la registrazione conservata, tornano gli stessi valori | 30 secondi | Si può annullare (si può correggere e cancellare) |
-| Cercare informazioni sul modello | `garage_notebook.vehicle_register.research_failed` | `research` | L'elenco delle parti è stato mostrato alla persona proprietaria. Le parti che non si riescono a cercare si lasciano provvisorie o si chiede | 300 secondi | Si può annullare |
-| Avvisare nella conversazione principale | `garage_notebook.maintenance_notify.send_failed` | `send` | Si è potuto confermare dalla risposta che l'avviso è arrivato | 60 secondi | Non si può annullare. Per lo stesso veicolo, la stessa parte, la stessa fase e lo stesso riferimento, non si raddoppia |
+| Operazione | Codice del motivo (in caso di fallimento) | Fase | Condizione di riuscita | Tempo massimo di attesa |
+| --- | --- | --- | --- | --- |
+| Ridurre la fotografia | `garage_notebook.photo_read.shrink_failed` | `shrink` | Si è ottenuta una fotografia con il lato lungo di al massimo 1280 pixel | 30 secondi |
+| Leggere la fotografia | `garage_notebook.photo_read.unreadable` | `read` | I valori letti sono entrati nei campi. Se non si legge, si chiede di nuovo | 120 secondi |
+| Conservare la registrazione | `garage_notebook.record_save.save_failed` | `save` | Rileggendo la registrazione conservata, tornano gli stessi valori | 30 secondi |
+| Cercare informazioni sul modello | `garage_notebook.vehicle_register.research_failed` | `research` | L'elenco delle parti è stato mostrato alla persona che usa. Le parti che non si riescono a cercare si lasciano provvisorie o si chiede | 300 secondi |
+| Avvisare nella conversazione principale | `garage_notebook.maintenance_notify.send_failed` | `send` | Si è potuto confermare dalla risposta che l'avviso è arrivato. Per lo stesso veicolo, la stessa parte, la stessa fase e lo stesso riferimento, non si raddoppia | 60 secondi |
 
 ## 15. Tabella delle condizioni di accettazione
 

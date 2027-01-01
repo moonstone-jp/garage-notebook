@@ -18,7 +18,7 @@ Se pueden registrar varios vehículos. Cada pantalla muestra un solo vehículo y
 
 Tu pantalla se crea como un espacio de Muse. Es como si tu Cuaderno del garaje se añadiera dentro de tu Muse de siempre. No hace falta instalar otra aplicación.
 
-Responsable: moonstone (gestión personal)
+Persona desarrolladora: moonstone (a título personal)
 Licencia: Apache License 2.0 (el archivo `../../LICENSE` incluido)
 
 > Muse es un servicio de Meta. El Cuaderno del garaje es una herramienta no oficial creada a título personal por moonstone y no tiene relación con Meta.
@@ -62,6 +62,6 @@ La versión se publica en `../../version.json` y el registro de cambios se guard
 
 ## Sobre los avisos de error
 
-Cuando una operación ha fracasado, solo el nombre y la versión del producto, la operación y el código de razón, la etapa, el momento en que ha ocurrido, el idioma de la pantalla y el tipo de aparato se avisan automáticamente al punto de recepción común del lado de la explotación (lab.moonstone.jp). Los cuerpos de texto, el nombre de la otra persona, las imágenes, los valores secretos, las direcciones y los lugares, y la información que podría identificar a la persona usuaria no se envían.
+Cuando una operación ha fracasado, solo el nombre y la versión del producto, la operación y el código de razón, la etapa, el momento en que ha ocurrido, el idioma de la pantalla y el tipo de aparato se avisan automáticamente al punto de terminación del servidor de explotación (lab.moonstone.jp) que gestiona la persona desarrolladora. Los cuerpos de texto, el nombre de la otra persona, las imágenes, los valores secretos, las direcciones y los lugares, y la información que podría identificar a la persona usuaria no se envían.
 
 Si tienes dificultades, el lugar al que dirigirse es el lugar de distribución, https://github.com/moonstone-jp/garage-notebook.

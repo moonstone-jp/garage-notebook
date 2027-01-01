@@ -7,7 +7,7 @@ description: "Garage Notebook gives you a reason to keep records by working out 
 
 This document exists in other languages as well (in the neighbouring language folders under `../`: Japanese, German, Spanish, French, Italian, Korean, and simplified characters and traditional characters). If there is an edition in the language of the person using it, please guide them with that edition.
 
-Published by moonstone (an individual publisher)
+Developer: moonstone (an individual)
 Included material: the specification in `docs/SPEC.md`, Muse Lab Framework in `docs/COMMON.md`, reference screens in `../../docs/reference/`, and update documents in `../../docs/updates/`
 
 ## About this document
@@ -52,8 +52,8 @@ This is a guide for you, the person who has taken an interest in Garage Notebook
 
 The common form for versions, updates, errors, languages and the like follows the included Muse Lab Framework, `docs/COMMON.md`. Where it disagrees with the specification, Muse Lab Framework prevails.
 
-When an operation has failed, only the product name and version, the operation and reason code, the stage, the time it occurred, the language of the screen and the kind of device are notified automatically to the common receiving point on the operating side (lab.moonstone.jp). Bodies of text, images, secret values, and information that could identify the user are not sent. At the time of installation, please explain this to the person who will use it.
+When an operation has failed, only the product name and version, the operation and reason code, the stage, the time it occurred, the language of the screen and the kind of device are notified automatically to the endpoint of the operating server (lab.moonstone.jp) managed by the developer. Bodies of text, images, secret values, and information that could identify the user are not sent. At the time of installation, please explain this to the person who will use it. The question is asked in the installation conversation with the two choices "You may update automatically" and "Please ask me each time", and the answer is kept in the automatic updating setting. If automatic updating is changed on the settings screen, that is recorded as the user's answer and the record of having asked is completed as well.
 
 How updates are handled is asked once, at the time of the first setting up: "When a new version comes out, may it be updated automatically without asking you each time?" If the answer is yes, later updates are applied without asking, with a note each time one finishes; if the answer is no, you are asked each time. Either way, the choice can be changed afterwards.
 
-Secret values are kept only in the server-side settings of the screen that was built. Values are never written into conversation, logs, or documents. This tool ordinarily has no secret values to send to any outside service.
+Secret values are kept only in the server-side settings of the Space. Values are never written into conversation, logs, or documents. This tool ordinarily has no secret values to send to any outside service.

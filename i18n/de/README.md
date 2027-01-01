@@ -18,7 +18,7 @@ Du kannst mehrere Fahrzeuge eintragen. Jeder Bildschirm zeigt ein Fahrzeug, und 
 
 Dein Bildschirm wird als Space in Muse gebaut. Dein Garagen-Notizbuch kommt einfach zu dem Muse hinzu, das du schon nutzt, sodass keine gesonderte Anwendung eingerichtet werden muss.
 
-Herausgegeben von moonstone (ein einzelner Herausgeber)
+Die entwickelnde Person: moonstone (eine einzelne Person)
 Lizenz: Apache License 2.0 (die im Paket enthaltene Datei `LICENSE`)
 
 > Muse ist ein Dienst von Meta. Das Garagen-Notizbuch ist ein inoffizielles Werkzeug, das moonstone als Einzelperson herstellt, und es steht in keiner Verbindung zu Meta.
@@ -62,6 +62,6 @@ Die Fassung wird in `version.json` veröffentlicht, und die Aufzeichnung der Ver
 
 ## Zu den Fehlermitteilungen
 
-Wenn ein Vorgang misslungen ist, werden nur der Name und die Fassung des Erzeugnisses, der Vorgang und der Grund als Code, die Stufe, der Zeitpunkt, zu dem es geschehen ist, die Sprache des Bildschirms und die Art des Geräts selbsttätig an den gemeinsamen Empfangsort auf der Betriebsseite (lab.moonstone.jp) gemeldet. Textkörper, der Name der anderen Person, Bilder, geheime Werte, Adressen und Orte und Angaben, die die Nutzerin oder den Nutzer bestimmen könnten, werden nicht geschickt.
+Wenn ein Vorgang misslungen ist, werden nur der Name und die Fassung des Erzeugnisses, der Vorgang und der Grund als Code, die Stufe, der Zeitpunkt, zu dem es geschehen ist, die Sprache des Bildschirms und die Art des Geräts selbsttätig an den Endpunkt des Betriebsservers (lab.moonstone.jp), den die entwickelnde Person verwaltet gemeldet. Textkörper, der Name der anderen Person, Bilder, geheime Werte, Adressen und Orte und Angaben, die die Nutzerin oder den Nutzer bestimmen könnten, werden nicht geschickt.
 
 Wenn du in Schwierigkeiten gerätst, ist der Ort für Anfragen der Verteilungsort, https://github.com/moonstone-jp/garage-notebook.

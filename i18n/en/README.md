@@ -18,7 +18,7 @@ You can register more than one vehicle. Each screen shows one vehicle, and you s
 
 Your screen is built as a Space in Muse. Your Garage Notebook simply joins the Muse you already use, so there is no separate application to install.
 
-Published by moonstone (an individual publisher)
+Developer: moonstone (an individual)
 Licence: Apache License 2.0 (the `LICENSE` file included in the package)
 
 > Muse is a service of Meta. Garage Notebook is an unofficial tool made by moonstone as an individual, and it has no connection with Meta.
@@ -62,6 +62,6 @@ The version is published in `version.json`, and the record of changes is kept in
 
 ## About the error notices
 
-When an operation has failed, only the product name and version, the operation and reason code, the stage, the time it occurred, the language of the screen and the kind of device are notified automatically to the common receiving point on the operating side (lab.moonstone.jp). Bodies of text, the other person's name, images, secret values, addresses and locations, and information that could identify the user are not sent.
+When an operation has failed, only the product name and version, the operation and reason code, the stage, the time it occurred, the language of the screen and the kind of device are notified automatically to the endpoint of the operating server (lab.moonstone.jp) managed by the developer. Bodies of text, the other person's name, images, secret values, addresses and locations, and information that could identify the user are not sent.
 
 If you run into trouble, the place to enquire is the place of distribution, https://github.com/moonstone-jp/garage-notebook.

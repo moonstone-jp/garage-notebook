@@ -18,7 +18,7 @@ Plusieurs véhicules peuvent être enregistrés. Chaque écran montre un seul v�
 
 Votre écran est créé comme un espace Muse. C'est comme si votre Carnet du garage venait s'ajouter dans votre Muse habituel. Il n'y a pas d'autre application à installer.
 
-Responsable : moonstone (gestion personnelle)
+Personne qui développe le produit : moonstone (à titre personnel)
 Licence : Apache License 2.0 (le fichier `../../LICENSE` joint)
 
 > Muse est un service de Meta. Le Carnet du garage est un outil non officiel créé à titre personnel par moonstone et n'a aucun lien avec Meta.
@@ -62,6 +62,6 @@ La version est publiée dans `../../version.json` et l'historique des changement
 
 ## À propos des avis d'erreur
 
-Lorsqu'une opération a échoué, seuls le nom et la version du produit, l'opération et le code de raison, l'étape, le moment où cela s'est produit, la langue de l'écran et le genre d'appareil sont avertis automatiquement au point de réception commun du côté de l'exploitation (lab.moonstone.jp). Les corps de texte, le nom de l'autre personne, les images, les valeurs secrètes, les adresses et les lieux, et les informations qui pourraient identifier la personne utilisatrice ne sont pas envoyés.
+Lorsqu'une opération a échoué, seuls le nom et la version du produit, l'opération et le code de raison, l'étape, le moment où cela s'est produit, la langue de l'écran et le genre d'appareil sont avertis automatiquement au point de terminaison du serveur d'exploitation (lab.moonstone.jp) géré par la personne qui développe le produit. Les corps de texte, le nom de l'autre personne, les images, les valeurs secrètes, les adresses et les lieux, et les informations qui pourraient identifier la personne utilisatrice ne sont pas envoyés.
 
 En cas de difficulté, l'endroit où s'adresser est le lieu de distribution, https://github.com/moonstone-jp/garage-notebook.

@@ -7,7 +7,7 @@ description: "Quaderno del garage è uno strumento che, calcolando il consumo di
 
 Questo documento esiste anche nelle altre lingue (sotto `i18n/`: giapponese, inglese, tedesco, spagnolo, francese, coreano, caratteri semplificati e caratteri tradizionali). Se c'è una versione nella lingua della persona, guidatela con quella versione.
 
-Gestione: moonstone (gestione personale)
+Persona che sviluppa: moonstone (a titolo personale)
 Materiale allegato: specifica `docs/SPEC.md`／Muse Lab Framework `docs/COMMON.md`／schermate di riferimento `../../docs/reference/`／documenti di aggiornamento `../../docs/updates/`
 
 ## A proposito di questo documento
@@ -52,8 +52,8 @@ Questa è una guida per «voi», la persona che si è interessata a Quaderno del
 
 La forma comune della versione, dell'aggiornamento, degli errori, delle più lingue e altro è quella di Muse Lab Framework allegato `docs/COMMON.md`. Se non concorda con la specifica, si segue Muse Lab Framework.
 
-Quando un'operazione fallisce, soltanto il nome e la versione del prodotto, l'operazione e il codice del motivo, la fase, l'ora in cui è avvenuto, la lingua della schermata e il tipo di dispositivo vengono avvisati automaticamente alla destinazione comune della parte che gestisce (lab.moonstone.jp). Non vengono inviati testi, immagini, valori segreti, né informazioni che possano identificare la persona che usa. Al momento dell'installazione, spiegate questo alla persona che usa.
+Quando un'operazione fallisce, soltanto il nome e la versione del prodotto, l'operazione e il codice del motivo, la fase, l'ora in cui è avvenuto, la lingua della schermata e il tipo di dispositivo vengono avvisati automaticamente all'endpoint del server di gestione (lab.moonstone.jp) amministrato dalla persona che sviluppa. Non vengono inviati testi, immagini, valori segreti, né informazioni che possano identificare la persona che usa. Al momento dell'installazione, spiegate questo alla persona che usa.
 
-Il modo di trattare gli aggiornamenti si chiede una sola volta, al momento della prima impostazione: «Quando esce una nuova versione, posso aggiornarla automaticamente senza chiedervelo ogni volta?» Se va bene, gli aggiornamenti successivi vengono applicati senza chiedere e vi vengono riferiti ogni volta che sono conclusi; se non va bene, vi viene chiesto ogni volta. In entrambi i casi, si può cambiare in seguito.
+Il modo di trattare gli aggiornamenti si chiede una sola volta, al momento della prima impostazione: «Quando esce una nuova versione, posso aggiornarla automaticamente senza chiedervelo ogni volta?» Se va bene, gli aggiornamenti successivi vengono applicati senza chiedere e vi vengono riferiti ogni volta che sono conclusi; se non va bene, vi viene chiesto ogni volta. In entrambi i casi, si può cambiare in seguito. La domanda viene posta nella conversazione di installazione con le due scelte «Puoi aggiornarla automaticamente» e «Chiedimelo ogni volta, per favore», e la risposta resta nell'impostazione di aggiornamento automatico. Se l'aggiornamento automatico viene cambiato sulla schermata delle impostazioni, questo viene registrato come risposta della persona che usa e anche la registrazione di aver chiesto viene completata.
 
-I valori segreti si mettono soltanto nelle impostazioni dal lato del server della schermata realizzata. Non si scrivono valori nelle conversazioni, nei registri di attività o nei documenti. In questo strumento, di norma, non ci sono valori segreti da inviare a servizi esterni.
+I valori segreti si mettono soltanto nelle impostazioni dal lato del server dello Spazio. Non si scrivono valori nelle conversazioni, nei registri di attività o nei documenti. In questo strumento, di norma, non ci sono valori segreti da inviare a servizi esterni.
