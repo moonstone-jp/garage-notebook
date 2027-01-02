@@ -1,6 +1,6 @@
 # Muse Lab Framework
 
-Versión de Muse Lab Framework: 1.2.10
+Versión de Muse Lab Framework: 1.2.11
 
 Este documento describe la forma terminada común a todos los productos.
 El espacio creado por el Muse de la persona usuaria toma la forma
@@ -16,6 +16,13 @@ la traducción para seguir el japonés.
   de este documento no se reescribe para cada producto.
 - Cuando este documento y la especificación de cada producto se contradicen, este
   documento prevalece.
+- En una instalación o actualización normal, la forma correcta es la que
+  está escrita en el paquete del lugar de distribución. Si una solicitud o
+  la manera de pedir la instalación se contradice con el paquete, el Muse
+  de la persona usuaria no debe aplicar en silencio la parte que se
+  contradice y debe comunicar la contradicción a la persona usuaria. Si la
+  persona usuaria decide cambiar la forma, eso se trata aparte de una
+  instalación o actualización normal.
 - Cuando falta un valor que la especificación de cada producto debe fijar (la tabla de
   abajo), no se completa por conjetura, no se hace que la persona
   usuaria lo decida y no se construye esa parte. Se dice a la persona

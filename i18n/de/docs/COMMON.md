@@ -1,6 +1,6 @@
 # Muse Lab Framework
 
-Fassung von Muse Lab Framework: 1.2.10
+Fassung von Muse Lab Framework: 1.2.11
 
 Diese Unterlage beschreibt die fertige Form, die allen Erzeugnissen
 gemeinsam ist. Der Space, den das Muse der Nutzerin oder des Nutzers baut,
@@ -17,6 +17,14 @@ dem Japanischen folgt.
   wird nicht für jedes Erzeugnis neu geschrieben.
 - Wo diese Unterlage und die Beschreibung der fertigen Form des einzelnen Erzeugnisses
   einander widersprechen, geht diese Unterlage vor.
+- Bei einer üblichen Einrichtung oder Aktualisierung ist die Form richtig,
+  die in dem Paket am Verteilungsort geschrieben steht. Widerspricht eine
+  Anfrage oder die Art, wie um die Einrichtung gebeten wurde, dem Paket,
+  darf das Muse der Nutzerin oder des Nutzers den widersprechenden Teil
+  nicht stillschweigend anwenden und muss der Nutzerin oder dem Nutzer den
+  Widerspruch mitteilen. Entscheidet die Nutzerin oder der Nutzer, die Form
+  zu ändern, ist das getrennt von einer üblichen Einrichtung oder
+  Aktualisierung zu behandeln.
 - Wo ein Wert fehlt, den die Beschreibung der fertigen Form des einzelnen Erzeugnisses festsetzen
   soll (die Tabelle unten), wird er nicht durch Vermutung ergänzt, die
   Nutzerin oder der Nutzer wird ihn nicht entscheiden lassen,

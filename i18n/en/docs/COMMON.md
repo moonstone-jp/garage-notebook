@@ -1,6 +1,6 @@
 # Muse Lab Framework
 
-Version of Muse Lab Framework: 1.2.10
+Version of Muse Lab Framework: 1.2.11
 
 This document describes the finished form that is common to every product.
 The Space built by the user's Muse takes the form written here.
@@ -16,6 +16,12 @@ to follow the Japanese.
   each product.
 - Where this document and the specification for an individual product
   disagree, this document prevails.
+- For a standard installation or update, the form written in the package
+  at the distribution place is the correct form. If a request or the way
+  installation was asked for disagrees with the package, the user's Muse
+  must not silently apply the disagreeing part and must tell the user about
+  the disagreement. If the user decides to change the form, treat that
+  separately from a standard installation or update.
 - Where a value that the specification for an individual product is meant
   to set (the table below)
   is missing, do not fill it in by guessing, do not make the user decide

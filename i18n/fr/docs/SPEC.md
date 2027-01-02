@@ -1,6 +1,6 @@
 # Carnet du garage — Spécification
 
-Cette spécification décrit la forme terminée du Carnet du garage. Elle explique comment est l'écran, comment les photos sont reçues, comment le véhicule est déterminé, comment l'entretien est compté et comment les avis sont donnés. Les règles sont écrites comme des accords du genre « on fait ainsi ». Elles sont accompagnées de leur raison et d'exemples réussis et d'exemples décevants. Le Muse de la personne utilisatrice doit le faire de manière à correspondre à cette forme terminée et, une fois le travail fini, le comparer aux écrans de référence et le corriger.
+Cette spécification décrit la forme terminée du Carnet du garage. Elle explique comment est l'écran, comment les photos sont reçues, comment le véhicule est déterminé, comment l'entretien est compté et comment les avis sont donnés. Les règles sont écrites comme des accords du genre « on fait ainsi ». Elles sont accompagnées de leur raison et de bons exemples et de mauvais exemples. Le Muse de la personne utilisatrice doit le faire de manière à correspondre à cette forme terminée et, une fois le travail fini, le comparer aux écrans de référence et le corriger.
 
 Le nom dans les neuf langues est le suivant : en japonais, 愛車手帳 ; en anglais, Garage Notebook ; en allemand, Garagen-Notizbuch ; en espagnol, Cuaderno del garaje ; en français, Carnet du garage ; en italien, Quaderno del garage ; en coréen, 차고 수첩 ; en caractères simplifiés, 车库手帐 ; et en caractères traditionnels, 車庫手帳.
 
@@ -14,8 +14,8 @@ La phrase de présentation « En calculant la consommation de carburant à chaqu
 - L'écran doit faire passer le sens par les titres, les chiffres et les photos. On n'aligne pas de textes explicatifs sur l'écran.
 - Les chiffres et les barres ne sont fabriqués qu'à partir d'enregistrements réels. On ne met ni instruments qui bougent seulement en apparence, ni indications qui ne correspondent pas aux enregistrements.
 
-Exemple réussi : un seul véhicule apparaît en grand sur chaque écran, avec le kilométrage, la consommation la plus récente, la consommation moyenne et le prochain entretien alignés, et en dessous, toujours au même endroit, le bouton des photos.
-Exemple décevant : tous les véhicules apparaissent en petit sur un même écran, il y a beaucoup de texte explicatif et le bouton des photos change de place selon le véhicule.
+Bon exemple : un seul véhicule apparaît en grand sur chaque écran, avec le kilométrage, la consommation la plus récente, la consommation moyenne et le prochain entretien alignés, et en dessous, toujours au même endroit, le bouton des photos.
+Mauvais exemple : tous les véhicules apparaissent en petit sur un même écran, il y a beaucoup de texte explicatif et le bouton des photos change de place selon le véhicule.
 
 ## 2. Composition de l'écran
 
@@ -29,7 +29,7 @@ Sur l'écran de chaque véhicule, on montre ce qui suit :
 - Les pièces dont le délai est dépassé sont montrées avec une bande d'une couleur bien visible. On montre le nom de la pièce, la distance ou les jours de dépassement et la valeur indicative.
 - La liste d'entretien. Pour chaque pièce, on montre la distance ou les mois qui restent, si elle est provisoire ou confirmée et, si le moment est déjà passé, que c'est le cas.
 - En dessous, on place un grand bouton pour les photos. Son texte est de la forme « Photo du reçu et du compteur kilométrique » et il est placé au même endroit sur l'écran de n'importe quel véhicule.
-- Le choix de la langue est placé à la fois en haut de l'écran et dans la configuration. Les deux changent la même et unique valeur de langue.
+- En haut à droite de l’écran se trouve un bouton « Réglages ». Le choix de la langue se trouve seulement dans l’écran des réglages, pas en haut de l’écran. Le réglage de la langue est unique.
 
 La liste des enregistrements de pleins et la liste des enregistrements d'entretien peuvent aussi être vues depuis l'écran du même véhicule. Les enregistrements peuvent être corrigés et supprimés. Un plein qui ne remplit pas le réservoir peut être marqué comme tel, et sa quantité est reportée sur le plein suivant avec le réservoir rempli pour calculer la consommation.
 
@@ -52,8 +52,8 @@ Avant d'envoyer une photo, la réduire pour que son grand côté mesure au plus 
 
 Quand une photo arrive par la discussion, on suit le même déroulement : on vérifie si elle montre le compteur kilométrique ou le reçu, on demande celle qui manque et, quand les deux sont là, on confirme et l'on enregistre.
 
-Exemple réussi : en remettant seulement deux photos, le véhicule est déterminé, la consommation apparaît et l'avis d'entretien sort sur l'écran de ce véhicule.
-Exemple décevant : dès le début, il y a des champs de sélection « photo du reçu » et « photo du compteur kilométrique », tous les champs de saisie vides sont à la vue et la personne utilisatrice se charge du classement et de la saisie.
+Bon exemple : en remettant seulement deux photos, le véhicule est déterminé, la consommation apparaît et l'avis d'entretien sort sur l'écran de ce véhicule.
+Mauvais exemple : dès le début, il y a des champs de sélection « photo du reçu » et « photo du compteur kilométrique », tous les champs de saisie vides sont à la vue et la personne utilisatrice se charge du classement et de la saisie.
 
 ## 4. Détermination du véhicule
 
@@ -81,8 +81,8 @@ Lors de l'enregistrement, une fois le modèle demandé, on recherche d'abord ce 
 
 Une photo du certificat d'immatriculation peut servir de point de départ à l'enregistrement. Seuls le modèle, l'année et la variante sont lus ; le nom, l'adresse, le numéro de série, le numéro d'immatriculation et les autres données de ce genre ne sont pas conservés. La photo elle-même n'est pas non plus conservée.
 
-Exemple réussi : on demande le modèle, on fait la recherche et l'on montre la liste en disant « Ce modèle n'a pas de filtre à huile. Il a deux filtres à air », on demande ce qui est en trop et ce que l'on veut ajouter, puis on confirme.
-Exemple décevant : on applique la même liste de pièces à tous les modèles et l'on compte le moment du changement même pour des pièces qui n'existent pas.
+Bon exemple : on demande le modèle, on fait la recherche et l'on montre la liste en disant « Ce modèle n'a pas de filtre à huile. Il a deux filtres à air », on demande ce qui est en trop et ce que l'on veut ajouter, puis on confirme.
+Mauvais exemple : on applique la même liste de pièces à tous les modèles et l'on compte le moment du changement même pour des pièces qui n'existent pas.
 
 ## 6. Manière de compter l'entretien (confirmé et provisoire)
 
@@ -115,22 +115,22 @@ Quand le moment arrive, l'avis est donné non seulement sur l'écran, mais aussi
 - Le texte de l'avis comprend le nom du véhicule, le nom de la pièce, combien de kilomètres ou combien de jours il reste (ou, si le moment est déjà passé, de combien de kilomètres ou de combien de jours il est dépassé) et si c'est provisoire ou confirmé. On n'utilise pas d'abréviations. Les noms des pièces sont montrés avec des mots habituels.
 - Pour les pièces dont le moment se décide par une date, en plus d'avertir au moment de l'opération qu'il approche, le travail réveillé prépare aussi un avis pour le jour indicatif, de manière à pouvoir avertir ce jour-là. On n'en fait pas une ronde de vérification.
 
-Exemple réussi : on avertit une fois « L'huile moteur de ton scooter a dépassé de 120 kilomètres le moment du changement. La valeur indicative était de 12 000 kilomètres » et l'on ne répète pas avant que l'étape change.
-Exemple décevant : envoyer le même avis chaque fois que l'écran est ouvert, ou le recueillir par une ronde de vérification selon l'heure.
+Bon exemple : on avertit une fois « L'huile moteur de ton scooter a dépassé de 120 kilomètres le moment du changement. La valeur indicative était de 12 000 kilomètres » et l'on ne répète pas avant que l'étape change.
+Mauvais exemple : envoyer le même avis chaque fois que l'écran est ouvert, ou le recueillir par une ronde de vérification selon l'heure.
 
 ## 8. Langues, unités et monnaie
 
 - Les noms des pièces sont montrés avec les mots habituels de chaque pays. En français, ce sont filtre à air, filtre à huile, filtre d'habitacle, bougie d'allumage, liquide de frein, liquide de refroidissement, batterie, chaîne et courroie de transmission. On ne les remplace pas par des expressions inventées. On n'utilise pas d'abréviations.
 - L'unité de distance (kilomètres ou miles) et l'unité de quantité (litres ou gallons) peuvent être changées séparément. La monnaie peut aussi être changée. Les distances conservées sont en kilomètres et les quantités conservées en litres, et elles sont changées au moment de l'affichage. Quand l'affichage est en miles ou en gallons, les valeurs lues sur les photos, les valeurs saisies à la main et les valeurs corrigées à la main (le kilométrage, la quantité de carburant et la distance du moment de remplacement d'une pièce) sont reçues comme des valeurs dans l'unité affichée, converties en kilomètres et en litres, puis conservées. Un nombre dans l'unité affichée ne doit jamais être conservé tel quel comme des kilomètres ou des litres. Chaque champ de saisie montre l'unité en cours d'utilisation. Quand l'unité écrite sur une photo ou l'unité du compteur diffère de l'affichage, la conversion se fait depuis cette unité. Quand l'unité n'est pas connue, la valeur est reçue comme une valeur dans l'unité affichée.
 - Un montant est conservé avec chaque enregistrement, avec la monnaie qui était choisie quand cet enregistrement a été saisi. Le montant et le prix par unité d'un nouvel enregistrement sont conservés comme des montants dans la monnaie choisie au moment de la saisie. Changer le réglage de monnaie ne convertit pas les montants ni les prix par unité des enregistrements qui existent déjà ; ils sont montrés dans la monnaie dans laquelle ils ont été enregistrés. On ne change jamais le symbole en gardant le même nombre. Les totaux sont montrés séparément pour chaque monnaie, et on n'additionne jamais des montants de monnaies différentes.
-- La manière d'exprimer la consommation s'ajuste à la forme de chaque pays, par exemple en kilomètres par litre, en litres aux 100 kilomètres ou en miles par gallon.
-- Tout ce qui est montré à l'écran (titres, boutons, configuration, noms des pièces, liste des pièces et notes de lecture des photos) est montré dans la langue de l'écran, et quand on change de langue, tout change. Le choix de la langue en haut de l'écran et le choix de la langue dans la configuration changent la même valeur.
+- La manière d’exprimer la consommation est un élément de l’écran des réglages et se choisit entre kilomètres par litre, litres aux 100 kilomètres et miles par gallon. Si un choix subsiste d’avant la mise à jour, ce choix est conservé et n’est pas supprimé. S’il n’y a aucun choix, la première valeur est miles par gallon lorsque l’unité de distance est le mile et l’unité de quantité le gallon ; litres aux 100 kilomètres lorsque les unités sont le kilomètre et le litre et que le pays est un pays européen, la Chine, le Canada, l’Australie ou la Nouvelle-Zélande ; et kilomètres par litre dans les autres cas. Changer les unités de distance et de quantité ne change pas par lui-même la manière choisie d’exprimer la consommation.
+- Tout ce qui est montré à l'écran (titres, boutons, configuration, noms des pièces, liste des pièces et notes de lecture des photos) est montré dans la langue choisie, et quand on change de langue, tout change. Le choix de la langue se trouve seulement dans l’écran des réglages, pas en haut de l’écran. Le réglage de la langue est unique. L’ordre des éléments de l’écran des réglages est langue, unité de distance, unité de quantité, manière d’exprimer la consommation, monnaie, mise à jour automatique, « Rechercher des mises à jour » et affichage de la version. Aucun élément pour copier les informations de diagnostic et aucun élément de réglage pour arrêter les avis automatiques d’erreur ne sont montrés à l’écran.
 
 ## 9. Enregistrements et calculs
 
 - Un enregistrement de plein conserve la date, le kilométrage, la quantité, le montant, le prix par unité, si le réservoir a été rempli ou non, et les remarques. Il ne comprend pas les photos du reçu et du compteur kilométrique : une fois lue et enregistrée, la photo est jetée et n'est pas conservée, et il ne reste que ces données.
 - La consommation est calculée sur les tronçons entre pleins avec le réservoir rempli. La quantité d'un plein qui ne remplit pas le réservoir est reportée sur le plein suivant avec le réservoir rempli.
-- Un enregistrement d'entretien conserve la date, le kilométrage, le contenu et le montant. Il ne comprend pas de photo du compteur ni rien de ce genre : une fois lue et enregistrée, la photo est jetée et n'est pas conservée. Un enregistrement qui désigne une pièce rend confirmé l'avis de cette pièce et recommence le compte à partir de cet enregistrement.
+- Un enregistrement d'entretien conserve la date, le kilométrage, le contenu et le montant. Il ne comprend pas de photo du compteur ni rien de ce genre : une fois lue et enregistrée, la photo est jetée et n'est pas conservée. Un enregistrement qui désigne une pièce rend confirmé l'avis de cette pièce et recommence le compte à partir de cet enregistrement. Ce n’est que lorsqu’un enregistrement d’entretien existe déjà avec le même véhicule, la même date, le même kilométrage, le même contenu, le même montant et la même monnaie que l’enregistrement existant est montré et qu’il est demandé s’il faut en ajouter un autre. Le contenu n’est considéré comme le même que lorsque le texte est exactement le même après avoir retiré les espaces au début et à la fin ; les différences de notation ou de formulation ne sont pas considérées comme le même contenu. Il n’est ajouté que si la personne utilisatrice choisit de l’ajouter. Si elle s’arrête, il n’est pas ajouté et le compte du moment de l’entretien ne recommence pas. Un moyen d’introduire deux fois le même entretien volontairement est conservé.
 - Aucune photo n'est montrée dans l'historique, et il n'existe pas d'entrée pour joindre une photo à un enregistrement après coup. Quand une mise à jour amène une installation existante à cette forme, les photos déjà conservées à l'intérieur sont supprimées. Les enregistrements eux-mêmes ne sont pas supprimés.
 - Les enregistrements peuvent être corrigés et supprimés. Quand on supprime un véhicule, avant de l'effacer, on montre clairement que les enregistrements de ce véhicule disparaissent aussi.
 
@@ -140,7 +140,7 @@ La manière d'avancer du Muse de la personne utilisatrice est la suivante :
 
 1. Lire les documents.
 2. Expliquer à la personne utilisatrice ce que fait l'outil, avec des mots qu'elle comprend.
-3. Lui demander d'abord ce qu'il faut savoir (la langue et le pays, le modèle du véhicule, s'il est neuf ou d'occasion et le kilométrage actuel) et recevoir ses réponses.
+3. Poser les questions lors de l’installation (la langue et le pays, le modèle du véhicule, s'il est neuf ou d'occasion et le kilométrage actuel) et recevoir ses réponses.
 4. Rechercher le modèle, lui montrer la liste, lui demander ce qui est en trop et ce qu'elle veut ajouter, puis la confirmer.
 5. Le construire en confirmant chaque étape.
 6. Une fois terminé, le comparer aux écrans de référence joints et corriger les écarts.
@@ -148,14 +148,14 @@ La manière d'avancer du Muse de la personne utilisatrice est la suivante :
 
 ## 11. À propos des écrans de référence
 
-Les écrans de référence se trouvent dans `../../../docs/reference/`. Ce sont des exemples dans lesquels on ne distingue pas les enregistrements personnels. Ils servent à comparer la disposition de l'écran, les couleurs, l'endroit du bouton des photos et la forme de l'entrée des photos. Les chiffres et les noms de véhicules sont des exemples, pas des enregistrements réels.
+Les écrans de référence se trouvent dans `../../../docs/reference/`. Ce sont des exemples dans lesquels on ne distingue pas les enregistrements personnels. Ils servent à comparer la disposition de l'écran, les couleurs, l'endroit du bouton des photos et la forme de l'entrée des photos. Les chiffres et les noms de véhicules sont des exemples, pas des enregistrements réels. Les écrans de référence comprennent le premier écran, l’entrée des photos et l’écran des réglages. Les écrans de référence pour l’écran des réglages sont `settings-ja.jpg` et `settings-en.jpg`.
 
 Règle d'agrandissement et de réduction : la disposition d'un véhicule par écran ne se casse ni sur un téléphone intelligent ni sur un écran large. On garde le rapport de position entre les onglets, le kilométrage, la consommation, le prochain entretien et le bouton des photos. Le bouton des photos est placé en bas, au même endroit.
 
 ## 12. Muse Lab Framework et les valeurs propres à ce produit
 
-Ce produit suit Muse Lab Framework (`COMMON.md`, version 1.2.10).
-La version du cadre qu'il suit est 1.2.10.
+Ce produit suit Muse Lab Framework (`COMMON.md`, version 1.2.11).
+La version du cadre qu'il suit est 1.2.11.
 Lorsque Muse Lab Framework et cette spécification se contredisent,
 Muse Lab Framework l'emporte. La forme commune pour les versions, la
 vérification de la version et la mise à jour, les erreurs et le journal
@@ -169,7 +169,7 @@ l'installation, les données, l'écran et la comparaison suit Muse Lab Framework
 | Endroit où la version est vérifiée | Le fichier `version.json` du lieu de distribution (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json) |
 | La spécification du produit | Faire savoir quand l'entretien arrive à échéance. Le calcul de la consommation de carburant est la motivation pour tenir le carnet |
 | Questions lors de l'installation | La langue et le pays, le modèle du véhicule, s'il est neuf ou d'occasion et le kilométrage actuel. On demande une seule fois si la mise à jour est automatique, comme dans Muse Lab Framework |
-| Éléments de l'écran des réglages | Langue, mise à jour automatique, « Rechercher des mises à jour », affichage de la version, unité de distance, unité de quantité et monnaie. Le réglage de la langue est unique |
+| Éléments de l’écran des réglages | Langue, unité de distance, unité de quantité, manière d’exprimer la consommation, monnaie, mise à jour automatique, « Rechercher des mises à jour » et affichage de la version. Le réglage de la langue est unique. L’entrée est le bouton « Réglages » en haut à droite de l’écran |
 
 Les mots à l’écran pour la vérification à la main sont « Rechercher des mises à jour ».
 | Structure des données, limite supérieure de conservation, manière de les retirer | Chapitre 13 |
@@ -213,3 +213,4 @@ confirmé la réponse.
 | 4 | Un nouveau véhicule | Donner le modèle et l'inscrire | La liste des pièces est montrée et l'on demande ce qui est en trop et ce que l'on veut ajouter avant de la confirmer |
 | 5 | Un véhicule d'occasion | L'inscrire | Les pièces commencent à se compter en provisoire et ne sont pas traitées comme confirmées |
 | 6 | Il y a un enregistrement dont le moment d'entretien approche | Ajouter un enregistrement de plein | La discussion principale est avertie une seule fois et cela ne se répète pas |
+| 7 | Un enregistrement d’entretien avec exactement le même véhicule, la même date, le même kilométrage, le même contenu, le même montant et la même monnaie existe déjà | Le même enregistrement d’entretien va être ajouté | L’enregistrement existant est montré et l’on demande s’il faut l’ajouter. Si l’on s’arrête, il n’est pas ajouté et le moment de l’entretien n’est pas recompté |

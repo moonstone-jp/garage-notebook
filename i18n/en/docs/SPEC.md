@@ -1,6 +1,6 @@
 # Garage Notebook — specification
 
-This specification describes the finished form of Garage Notebook. It sets out what the screen looks like, how photographs are received, how the vehicle is worked out, how maintenance is counted, and how notices are given. Each rule is written as an agreement — "this is how it is done" — together with the reason for it and both a good example and a thin example. The user's Muse builds towards this finished form, and when the building is done, compares the result with the reference screens and puts right anything that is out of line.
+This specification describes the finished form of Garage Notebook. It sets out what the screen looks like, how photographs are received, how the vehicle is worked out, how maintenance is counted, and how notices are given. Each rule is written as an agreement — "this is how it is done" — together with the reason for it and both a good example and a bad example. The user's Muse builds towards this finished form, and when the building is done, compares the result with the reference screens and puts right anything that is out of line.
 
 The name in the nine languages is as follows. In Japanese it is 愛車手帳, in English Garage Notebook, in German Garagen-Notizbuch, in Spanish Cuaderno del garaje, in French Carnet du garage, in Italian Quaderno del garage, in Korean 차고 수첩, in simplified characters 车库手帐, and in traditional characters 車庫手帳.
 
@@ -15,7 +15,7 @@ The line "Working out your fuel consumption every time you fill up gives you a r
 - Numbers and bars are made from the actual records and from nothing else. No instrument that merely looks as though it moves, and no display that does not agree with the records, is put on the screen.
 
 Good example: one vehicle appears large on each screen, with the odometer reading, the most recent fuel consumption, the average fuel consumption, and the next maintenance task side by side, and the photograph button below, always in the same place.
-Thin example: every vehicle is lined up small on one screen, there is a great deal of explanatory text, and the photograph button changes its place from vehicle to vehicle.
+Bad example: every vehicle is lined up small on one screen, there is a great deal of explanatory text, and the photograph button changes its place from vehicle to vehicle.
 
 ## 2. What the screen contains
 
@@ -29,7 +29,7 @@ The screen for one vehicle shows the following.
 - A part that is past its time is shown in a band of a colour that stands out. The name of the part, the distance or number of days by which it is overdue, and the guide figure are shown.
 - The maintenance list. For each part, the remaining distance or number of months, whether it is provisional or confirmed, and, if its time has passed, that fact.
 - A large photograph button below. Its wording takes the form "Photographs of the receipt and the meter", and it sits in the same place on the screen of every vehicle.
-- The language choice, both at the top of the screen and inside the settings. Both change the same single language value.
+- Put a "Settings" button at the top right of the screen. Put the language choice only inside the settings screen, not at the top of the screen. There is only one language setting.
 
 The list of fuel records and the list of maintenance records can also be seen from the screen of the same vehicle. Records can be corrected and deleted. A fill-up that was not a full tank can be marked as such, and its volume is carried over to the next full-tank fill-up when fuel consumption is worked out.
 
@@ -53,7 +53,7 @@ Before a photograph is sent, reduce it so that its long side is at most 1280 pix
 The same flow applies when photographs arrive in chat. Whether one shows the meter or the receipt is judged, the missing one is asked for, and once both are there, the result is confirmed and recorded.
 
 Good example: handing over two photographs is enough for the vehicle to be worked out, the fuel consumption to appear, and the maintenance notices to show on that vehicle's screen.
-Thin example: choosing fields for "receipt photograph" and "meter photograph" are lined up from the start, every empty input field is on display, and sorting and typing fall to the person using it.
+Bad example: choosing fields for "receipt photograph" and "meter photograph" are lined up from the start, every empty input field is on display, and sorting and typing fall to the person using it.
 
 ## 4. Working out which vehicle it is
 
@@ -82,7 +82,7 @@ At registration, once the model has been asked, the first thing done is to resea
 A photograph of the vehicle registration document may serve as the entrance to registration. Only the model, the year, and the type designation are read; the name, the address, the vehicle identification number, the registration number, and anything of that kind are not stored. The photograph itself is not stored either.
 
 Good example: the model is asked and researched, and the list is shown with words such as "This model has no oil filter. It has two air filters", and what is not needed and what is wanted are asked about before the list is confirmed.
-Thin example: the same list of parts is applied to every model, and replacement times are counted even for parts that are not there.
+Bad example: the same list of parts is applied to every model, and replacement times are counted even for parts that are not there.
 
 ## 6. Counting maintenance (confirmed and provisional)
 
@@ -116,21 +116,21 @@ When the time comes, the person is told not only on the screen but also in the m
 - For a part whose timing is set by date, the approaching time is announced at the moment of the operation, and the work that is set in motion also prepares a notice for the guide date itself, so that it can be announced on that day too. This is never turned into a patrol.
 
 Good example: "The engine oil on your scooter is 120 kilometres past its replacement point. The guide figure was 12,000 kilometres" is announced once, and not repeated until the stage changes.
-Thin example: the same notice is sent every time the screen is opened, or it is picked up by a patrol that goes and looks at intervals of time.
+Bad example: the same notice is sent every time the screen is opened, or it is picked up by a patrol that goes and looks at intervals of time.
 
 ## 8. Languages, units, and currency
 
 - Part names appear in the everyday words of each country. In English they are air filter, oil filter, cabin air filter, spark plug, brake fluid, coolant, battery, chain, and drive belt. They are never replaced with invented paraphrases. No abbreviations are used.
 - The unit for distance (kilometres or miles) and the unit for volume (litres or gallons) can be changed separately. The currency can also be changed. Stored distances are kept in kilometres and stored volumes in litres, and the change is made in the display. When the display is in miles or gallons, values read from photographs, values entered by hand, and values corrected by hand (the odometer reading, the amount of fuel, and the distance for a part's replacement time) are received as values in the unit being displayed, converted into kilometres and litres, and then stored. A number in the displayed unit must never be stored as it stands as kilometres or litres. Each entry field shows the unit now in use. When the unit written in a photograph or the unit of the meter differs from the display, conversion is made from that unit. When the unit is not known, the value is received as a value in the displayed unit.
 - An amount of money is stored with each record, together with the currency that was chosen when that record was entered. The amount and the unit price of a new record are stored as amounts in the currency chosen at the time of entry. Changing the currency setting does not convert the amounts and unit prices of records that already exist; they are shown in the currency in which they were recorded. The symbol must never be changed while the number stays the same. Totals are shown separately for each currency, and amounts in different currencies are never added together.
-- The way fuel consumption is expressed follows the form of the country: for example, kilometres for each litre, litres for each 100 kilometres, or miles for each gallon.
-- Everything shown on the screen (headings, buttons, settings, part names, the list of parts, and the notes from reading photographs) appears in the language of the screen, and when the language is changed, all of it changes. The language choice at the top of the screen and the language choice inside the settings change the same value.
+- The way fuel consumption is expressed is a settings screen item, chosen from kilometres for each litre, litres for each 100 kilometres, and miles for each gallon. If a choice remains from before the update, that choice is kept and is not deleted. If there is no choice, the first value is miles for each gallon when the unit for distance is miles and the unit for volume is gallons; litres for each 100 kilometres when the units are kilometres and litres and the country is a European country, China, Canada, Australia, or New Zealand; and kilometres for each litre otherwise. Changing the units for distance and volume does not by itself change the chosen way of expressing fuel consumption.
+- Everything shown on the screen (headings, buttons, settings, part names, the list of parts, and the notes from reading photographs) appears in the chosen language, and when the language is changed, all of it changes. Put the language choice only inside the settings screen, not at the top of the screen. There is only one language setting. The order of the settings screen items is language, the unit for distance, the unit for volume, the way fuel consumption is expressed, currency, automatic updating, "Check for updates", and showing the version. Do not show an item for copying diagnostic information or a settings item for stopping automatic error notices on the screen.
 
 ## 9. Records and calculations
 
 - A fuel record holds the date, the odometer reading, the volume, the amount of money, the price for each litre, whether the tank was filled completely, and a note. It does not include the photographs of the receipt and the meter: once a photograph has been read and recorded, it is discarded and not stored, and only this data remains.
 - Fuel consumption is worked out over the stretch between full-tank fill-ups. The volume of a fill-up that was not a full tank is carried over to the next full-tank fill-up.
-- A maintenance record holds the date, the odometer reading, what was done, and the amount of money. It does not include a photograph of the meter or anything of that kind: once a photograph has been read and recorded, it is discarded and not stored. A record that names a part makes the notice for that part confirmed, and counting for that part starts again from that record.
+- A maintenance record holds the date, the odometer reading, what was done, and the amount of money. It does not include a photograph of the meter or anything of that kind: once a photograph has been read and recorded, it is discarded and not stored. A record that names a part makes the notice for that part confirmed, and counting for that part starts again from that record. Only when a maintenance record already exists with the same vehicle, date, odometer reading, content, amount, and currency is the existing record shown and the user asked whether to add another. The content counts as the same only when the text is exactly the same after removing spaces at the beginning and end; differences in notation or wording do not count as the same. Add it only if the user chooses to add it. If the user stops, do not add it and do not start counting the maintenance timing again. Keep a way to enter the same maintenance twice on purpose.
 - Photographs are not shown in the history, and there is no entrance for attaching a photograph to a record afterwards. When an update brings an existing installation to this form, photographs already stored inside are deleted. The records themselves are not deleted.
 - Records can be corrected and deleted. Deleting a vehicle is arranged so that, before anything is deleted, it is clear that the records of that vehicle disappear along with it.
 
@@ -140,7 +140,7 @@ The way the user's Muse proceeds takes the following form.
 
 1. Read the documents.
 2. Explain what the tool does, in words the person using it can follow.
-3. Ask the first questions (language and country, the model of the vehicle, whether it was bought new or used, and the current odometer reading) and receive the answers.
+3. Ask the questions at installation (language and country, the model of the vehicle, whether it was bought new or used, and the current odometer reading) and receive the answers.
 4. Research the model, show the list, ask what is not needed and what is wanted, and confirm the list.
 5. Build it, checking at each stage.
 6. Once it is built, compare it with the included reference screens and put right anything that is out of line.
@@ -148,14 +148,14 @@ The way the user's Muse proceeds takes the following form.
 
 ## 11. About the reference screens
 
-The reference screens are in `../../../docs/reference/`. They are samples arranged so that no personal record can be recognised. They exist so that the arrangement of the screen, the colours, the place of the photograph button, and the form of the photograph entrance can be compared. The numbers and vehicle names are those of a sample, not real records.
+The reference screens are in `../../../docs/reference/`. They are samples arranged so that no personal record can be recognised. They exist so that the arrangement of the screen, the colours, the place of the photograph button, and the form of the photograph entrance can be compared. The numbers and vehicle names are those of a sample, not real records. The reference screens include the first screen, the photograph entrance, and the settings screen. The reference screens for the settings screen are `settings-ja.jpg` and `settings-en.jpg`.
 
 The agreement about enlarging and shrinking: the arrangement of one vehicle on each screen does not fall apart on a smartphone or on a wide screen. The relationship between the tabs, the odometer reading, the fuel consumption, the next maintenance task, and the photograph button is kept. The photograph button stays in the same place, below.
 
 ## 12. Muse Lab Framework and the values specific to this product
 
-This product follows Muse Lab Framework (`COMMON.md`, version 1.2.10).
-The version of the framework it follows is 1.2.10.
+This product follows Muse Lab Framework (`COMMON.md`, version 1.2.11).
+The version of the framework it follows is 1.2.11.
 Where Muse Lab Framework and this specification disagree, Muse Lab Framework prevails. The common form for versions, checking the version and
 updating, errors and the operation log, automatic error notices,
 languages, installation, data, the screen and checking follows
@@ -169,7 +169,7 @@ here.
 | Where the version is checked | `version.json` at the place of distribution (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json) |
 | The specification of the product | Letting the user know when maintenance is due. Working out fuel consumption is the motivation for keeping the record |
 | Questions asked at installation | Language and country, the model of the vehicle, whether it was bought new or used, and the current odometer reading. Whether updating is automatic is asked once, as in Muse Lab Framework |
-| Settings screen items | Language, automatic updating, "Check for updates", showing the version, the unit for distance, the unit for volume, and currency. There is only one language setting |
+| Settings screen items | Language, the unit for distance, the unit for volume, the way fuel consumption is expressed, currency, automatic updating, "Check for updates", and showing the version. There is only one language setting. The entrance is the "Settings" button at the top right of the screen |
 
 The words on screen for the manual check are "Check for updates".
 | Data structure, upper limit on storage, how it is taken out | Chapter 13 |
@@ -211,3 +211,4 @@ the response has been confirmed.
 | 4 | A new vehicle | Give the model and register it | The list of parts is shown, and the user is asked what is not needed and what is wanted before it is confirmed |
 | 5 | A used vehicle | Register it | The parts begin to be counted provisionally and are not treated as confirmed |
 | 6 | There is a record whose maintenance time is approaching | Add a record of filling up | The main chat is notified once only, and it is not repeated |
+| 7 | A maintenance record with exactly the same vehicle, date, odometer reading, content, amount of money, and currency already exists | The same maintenance record is about to be added | The existing record is shown and the user is asked whether to add it. If the user stops, it is not added and the maintenance timing is not counted again |

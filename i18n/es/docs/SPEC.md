@@ -1,6 +1,6 @@
 # Cuaderno del garaje — Especificación
 
-Esta especificación describe la forma terminada del Cuaderno del garaje. Explica cómo es la pantalla, cómo se reciben las fotos, cómo se determina el vehículo, cómo se cuenta el mantenimiento y cómo se dan los avisos. Las normas se escriben como acuerdos del tipo «se hace así». Se acompañan de su razón y de ejemplos buenos y ejemplos pobres. El Muse de la persona usuaria debe hacerlo de modo que coincida con esta forma terminada y, al terminar, compararlo con las pantallas de referencia y corregirlo.
+Esta especificación describe la forma terminada del Cuaderno del garaje. Explica cómo es la pantalla, cómo se reciben las fotos, cómo se determina el vehículo, cómo se cuenta el mantenimiento y cómo se dan los avisos. Las normas se escriben como acuerdos del tipo «se hace así». Se acompañan de su razón y de ejemplos buenos y ejemplos malos. El Muse de la persona usuaria debe hacerlo de modo que coincida con esta forma terminada y, al terminar, compararlo con las pantallas de referencia y corregirlo.
 
 El nombre en los nueve idiomas es el siguiente: en japonés, 愛車手帳; en inglés, Garage Notebook; en alemán, Garagen-Notizbuch; en español, Cuaderno del garaje; en francés, Carnet du garage; en italiano, Quaderno del garage; en coreano, 차고 수첩; en caracteres simplificados, 车库手帐; y en caracteres tradicionales, 車庫手帳.
 
@@ -15,7 +15,7 @@ La frase de presentación «Al calcular el consumo de combustible en cada repost
 - Las cifras y las barras se hacen solo a partir de registros reales. No se ponen instrumentos que solo se mueven en apariencia ni indicaciones que no coincidan con los registros.
 
 Ejemplo bueno: un solo vehículo aparece en grande en cada pantalla, con el kilometraje, el consumo más reciente, el consumo medio y el próximo mantenimiento en fila, y debajo, siempre en el mismo sitio, el botón de las fotos.
-Ejemplo pobre: todos los vehículos aparecen pequeños en una misma pantalla, hay mucho texto explicativo y el botón de las fotos cambia de sitio según el vehículo.
+Ejemplo malo: todos los vehículos aparecen pequeños en una misma pantalla, hay mucho texto explicativo y el botón de las fotos cambia de sitio según el vehículo.
 
 ## 2. Composición de la pantalla
 
@@ -29,7 +29,7 @@ En la pantalla de cada vehículo se muestra lo siguiente:
 - Las piezas cuyo plazo ha vencido se muestran con una banda de un color llamativo. Se muestran el nombre de la pieza, la distancia o los días que lleva pasado y el valor orientativo.
 - La lista de mantenimiento. En cada pieza se muestran la distancia o los meses que quedan, si es provisional o confirmado y, si ya ha pasado, que así es.
 - Debajo se coloca un botón grande para las fotos. Su texto es de la forma «Foto del recibo y del cuentakilómetros» y se coloca en el mismo sitio en la pantalla de cualquier vehículo.
-- La selección de idioma se coloca tanto en la parte superior de la pantalla como dentro de la configuración. Ambas cambian el mismo y único valor de idioma.
+- En la parte superior derecha de la pantalla se coloca un botón «Ajustes». La selección de idioma se coloca solo dentro de la pantalla de ajustes, no en la parte superior de la pantalla. El ajuste de idioma es uno solo.
 
 La lista de registros de repostaje y la lista de registros de mantenimiento también se pueden ver desde la pantalla del mismo vehículo. Los registros se pueden corregir y eliminar. Un repostaje que no llena el depósito se puede marcar como tal, y su cantidad se traslada al siguiente repostaje con el depósito lleno para calcular el consumo.
 
@@ -53,7 +53,7 @@ Antes de enviar una foto, reducirla hasta que su lado largo mida como máximo 12
 Cuando una foto llega por el chat, se sigue el mismo flujo: se comprueba si es del cuentakilómetros o del recibo, se pide la que falta y, cuando están las dos, se confirma y se registra.
 
 Ejemplo bueno: con solo entregar dos fotos, se determina el vehículo, aparece el consumo y el aviso de mantenimiento sale en la pantalla de ese vehículo.
-Ejemplo pobre: desde el principio hay campos de selección de «foto del recibo» y «foto del cuentakilómetros», todos los campos de entrada están vacíos a la vista y la persona usuaria se encarga de clasificar y de introducir los datos.
+Ejemplo malo: desde el principio hay campos de selección de «foto del recibo» y «foto del cuentakilómetros», todos los campos de entrada están vacíos a la vista y la persona usuaria se encarga de clasificar y de introducir los datos.
 
 ## 4. Determinación del vehículo
 
@@ -82,7 +82,7 @@ Al registrarlo, una vez preguntado el modelo, primero se investiga qué tiene es
 Una foto del permiso de circulación puede servir como punto de partida para el registro. Solo se leen el modelo, el año y la variante; el nombre, la dirección, el número de bastidor, el número de matrícula y otros datos parecidos no se guardan. La foto en sí tampoco se guarda.
 
 Ejemplo bueno: se pregunta el modelo, se investiga y se muestra la lista diciendo «Este modelo no tiene filtro de aceite. Tiene dos filtros de aire», se pregunta qué sobra y qué se quiere añadir, y se confirma.
-Ejemplo pobre: se aplica la misma lista de piezas a todos los modelos y se cuenta el momento de cambio incluso de piezas que no existen.
+Ejemplo malo: se aplica la misma lista de piezas a todos los modelos y se cuenta el momento de cambio incluso de piezas que no existen.
 
 ## 6. Manera de contar el mantenimiento (confirmado y provisional)
 
@@ -116,21 +116,21 @@ Cuando llega el momento, se avisa no solo en la pantalla, sino también en el ch
 - Para las piezas cuyo momento se decide por fecha, además de avisar en el momento de la operación de que se acerca, el trabajo despertado prepara también un aviso para el día orientativo, de modo que se pueda avisar ese día. No se convierte en una ronda de comprobación.
 
 Ejemplo bueno: se avisa una vez «El aceite del motor de tu escúter lleva 120 kilómetros pasado el momento del cambio. El valor orientativo era de 12.000 kilómetros» y no se repite hasta que cambie la etapa.
-Ejemplo pobre: enviar el mismo aviso cada vez que se abre la pantalla, o recogerlo con una ronda de comprobación según la hora.
+Ejemplo malo: enviar el mismo aviso cada vez que se abre la pantalla, o recogerlo con una ronda de comprobación según la hora.
 
 ## 8. Idiomas, unidades y moneda
 
 - Los nombres de las piezas se muestran con las palabras habituales de cada país. En español son filtro de aire, filtro de aceite, filtro del habitáculo, bujía de encendido, líquido de frenos, líquido refrigerante, batería, cadena y correa de transmisión. No se sustituyen por expresiones inventadas. No se usan abreviaturas.
 - La unidad de distancia (kilómetros o millas) y la unidad de cantidad (litros o galones) se pueden cambiar por separado. La moneda también se puede cambiar. Las distancias guardadas se mantienen en kilómetros y las cantidades guardadas en litros, y se cambian al mostrarlas. Cuando la pantalla muestra millas o galones, los valores leídos de las fotos, los valores introducidos a mano y los valores corregidos a mano (el kilometraje, la cantidad de combustible y la distancia del momento de cambio de una pieza) se reciben como valores en la unidad que se está mostrando, se convierten a kilómetros y litros y entonces se guardan. Un número en la unidad mostrada nunca se guarda tal cual como kilómetros o litros. Cada campo de entrada muestra la unidad que se está usando. Cuando la unidad escrita en una foto o la unidad del cuentakilómetros difiere de la mostrada, la conversión se hace desde esa unidad. Cuando no se conoce la unidad, el valor se recibe como valor en la unidad mostrada.
 - Un importe se guarda con cada registro, junto con la moneda que estaba elegida cuando se introdujo ese registro. El importe y el precio por unidad de un registro nuevo se guardan como importes en la moneda elegida en el momento de introducirlos. Cambiar el ajuste de moneda no convierte los importes ni los precios por unidad de los registros que ya existen; se muestran en la moneda en la que se registraron. Nunca se cambia el símbolo manteniendo el mismo número. Los totales se muestran por separado para cada moneda, y nunca se suman importes de monedas distintas.
-- La manera de expresar el consumo se ajusta a la forma de cada país, por ejemplo kilómetros por litro, litros cada 100 kilómetros o millas por galón.
-- Todo lo que se muestra en la pantalla (títulos, botones, configuración, nombres de las piezas, la lista de piezas y las notas de la lectura de las fotos) se muestra en el idioma de la pantalla, y cuando se cambia el idioma, todo cambia. La selección de idioma de la parte superior de la pantalla y la selección de idioma de la configuración cambian el mismo valor.
+- La manera de expresar el consumo es un elemento de la pantalla de ajustes y se elige entre kilómetros por litro, litros cada 100 kilómetros y millas por galón. Si queda una selección de antes de la actualización, esa selección se conserva y no se borra. Si no hay ninguna selección, el primer valor es millas por galón cuando la unidad de distancia es millas y la unidad de cantidad es galones; litros cada 100 kilómetros cuando las unidades son kilómetros y litros y el país es un país europeo, China, Canadá, Australia o Nueva Zelanda; y kilómetros por litro en los demás casos. Cambiar las unidades de distancia y de cantidad no cambia por sí solo la manera elegida de expresar el consumo.
+- Todo lo que se muestra en la pantalla (títulos, botones, configuración, nombres de las piezas, la lista de piezas y las notas de la lectura de las fotos) se muestra en el idioma elegido, y cuando se cambia el idioma, todo cambia. La selección de idioma se coloca solo dentro de la pantalla de ajustes, no en la parte superior de la pantalla. El ajuste de idioma es uno solo. El orden de los elementos de la pantalla de ajustes es idioma, unidad de distancia, unidad de cantidad, manera de expresar el consumo, moneda, actualización automática, «Buscar actualizaciones» y mostrar la versión. No se muestra en la pantalla ningún elemento para copiar información de diagnóstico ni ningún elemento de ajuste para detener los avisos automáticos de error.
 
 ## 9. Registros y cálculos
 
 - Un registro de repostaje guarda la fecha, el kilometraje, la cantidad, el importe, el precio por unidad, si se llenó el depósito o no y las notas. No incluye las fotos del recibo y del cuentakilómetros: una vez leída y registrada, la foto se desecha y no se guarda, y solo quedan estos datos.
 - El consumo se calcula en los tramos entre repostajes con el depósito lleno. La cantidad de un repostaje que no llena el depósito se traslada al siguiente repostaje con el depósito lleno.
-- Un registro de mantenimiento guarda la fecha, el kilometraje, el contenido y el importe. No incluye una foto del cuentakilómetros ni nada parecido: una vez leída y registrada, la foto se desecha y no se guarda. Un registro que indica una pieza hace confirmado el aviso de esa pieza y vuelve a contar desde ese registro.
+- Un registro de mantenimiento guarda la fecha, el kilometraje, el contenido y el importe. No incluye una foto del cuentakilómetros ni nada parecido: una vez leída y registrada, la foto se desecha y no se guarda. Un registro que indica una pieza hace confirmado el aviso de esa pieza y vuelve a contar desde ese registro. Solo cuando ya existe un registro de mantenimiento con el mismo vehículo, fecha, kilometraje, contenido, importe y moneda se muestra el registro existente y se pregunta si se añade otro. El contenido solo se considera el mismo cuando el texto es exactamente el mismo después de quitar los espacios del principio y del final; las diferencias de notación o de redacción no se consideran el mismo contenido. Solo se añade si la persona usuaria elige añadirlo. Si se detiene, no se añade y tampoco se vuelve a contar el momento del mantenimiento. Se conserva una manera de introducir dos veces el mismo mantenimiento a propósito.
 - En el historial no se muestran fotos, y tampoco hay ninguna entrada para añadir una foto a un registro después. Cuando una actualización lleva una instalación existente a esta forma, se borran las fotos que ya estuvieran guardadas dentro. Los registros en sí no se borran.
 - Los registros se pueden corregir y eliminar. Al eliminar un vehículo, antes de borrarlo se muestra de forma clara que también desaparecen los registros de ese vehículo.
 
@@ -140,7 +140,7 @@ La manera de avanzar del Muse de la persona usuaria es la siguiente:
 
 1. Leer los documentos.
 2. Explicar a la persona usuaria qué hace la herramienta, con palabras que entienda.
-3. Preguntarle lo primero que hay que saber (idioma y país, modelo del vehículo, si es nuevo o de segunda mano y el kilometraje actual) y recibir sus respuestas.
+3. Hacer las preguntas de la instalación (idioma y país, modelo del vehículo, si es nuevo o de segunda mano y el kilometraje actual) y recibir sus respuestas.
 4. Investigar el modelo, mostrarle la lista, preguntarle qué sobra y qué quiere añadir, y confirmarla.
 5. Construirlo confirmando cada etapa.
 6. Al terminar, compararlo con las pantallas de referencia incluidas y corregir las diferencias.
@@ -148,14 +148,14 @@ La manera de avanzar del Muse de la persona usuaria es la siguiente:
 
 ## 11. Sobre las pantallas de referencia
 
-Las pantallas de referencia están en `../../../docs/reference/`. Son muestras en las que no se distinguen los registros personales. Sirven para comparar la disposición de la pantalla, los colores, el lugar del botón de las fotos y la forma de la entrada de fotos. Las cifras y los nombres de los vehículos son de muestra, no registros reales.
+Las pantallas de referencia están en `../../../docs/reference/`. Son muestras en las que no se distinguen los registros personales. Sirven para comparar la disposición de la pantalla, los colores, el lugar del botón de las fotos y la forma de la entrada de fotos. Las cifras y los nombres de los vehículos son de muestra, no registros reales. Las pantallas de referencia incluyen la primera pantalla, la entrada de fotos y la pantalla de ajustes. Las pantallas de referencia para la pantalla de ajustes son `settings-ja.jpg` y `settings-en.jpg`.
 
 Norma de ampliación y reducción: la disposición de un vehículo por pantalla no se rompe ni en un teléfono inteligente ni en una pantalla ancha. Se mantiene la relación de posición entre las pestañas, el kilometraje, el consumo, el próximo mantenimiento y el botón de las fotos. El botón de las fotos se coloca abajo, en el mismo sitio.
 
 ## 12. Muse Lab Framework y los valores propios de este producto
 
-Este producto sigue Muse Lab Framework (`COMMON.md`, versión 1.2.10).
-La versión del marco que sigue es 1.2.10.
+Este producto sigue Muse Lab Framework (`COMMON.md`, versión 1.2.11).
+La versión del marco que sigue es 1.2.11.
 Cuando Muse Lab Framework y esta especificación se contradicen,
 Muse Lab Framework prevalece. La forma común para las versiones, la
 comprobación de la versión y la actualización, los errores y el
@@ -169,7 +169,7 @@ instalación, los datos, la pantalla y la comparación sigue Muse Lab Framework.
 | Lugar donde se comprueba la versión | El archivo `version.json` del lugar de distribución (https://raw.githubusercontent.com/moonstone-jp/garage-notebook/main/version.json) |
 | La especificación del producto | Hacer saber cuándo llega el momento del mantenimiento. El cálculo del consumo de combustible es la motivación para llevar el registro |
 | Preguntas en la instalación | El idioma y el país, el modelo del vehículo, si es nuevo o de segunda mano y el kilometraje actual. Se pregunta una sola vez si la actualización es automática, como en Muse Lab Framework |
-| Elementos de la pantalla de ajustes | Idioma, actualización automática, «Buscar actualizaciones», mostrar la versión, unidad de distancia, unidad de cantidad y moneda. El ajuste de idioma es uno solo |
+| Elementos de la pantalla de ajustes | Idioma, unidad de distancia, unidad de cantidad, manera de expresar el consumo, moneda, actualización automática, «Buscar actualizaciones» y mostrar la versión. El ajuste de idioma es uno solo. La entrada es el botón «Ajustes» de la parte superior derecha de la pantalla |
 
 Las palabras en pantalla para la comprobación a mano son «Buscar actualizaciones».
 | Estructura de los datos, límite superior de conservación, manera de retirarlos | Capítulo 13 |
@@ -213,3 +213,4 @@ después de confirmar la respuesta.
 | 4 | Un vehículo nuevo | Dar el modelo e inscribirlo | La lista de piezas se muestra y se pregunta qué sobra y qué se quiere añadir antes de confirmarla |
 | 5 | Un vehículo de segunda mano | Inscribirlo | Las piezas empiezan a contarse como provisionales y no se tratan como confirmadas |
 | 6 | Hay un registro cuyo momento de mantenimiento se acerca | Añadir un registro de repostaje | Se avisa a la conversación principal una sola vez y no se repite |
+| 7 | Ya existe un registro de mantenimiento con exactamente el mismo vehículo, fecha, kilometraje, contenido, importe y moneda | Se va a añadir el mismo registro de mantenimiento | Se muestra el registro existente y se pregunta si se añade. Si se detiene, no se añade y el momento del mantenimiento no se vuelve a contar |

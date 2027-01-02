@@ -1,6 +1,6 @@
 # Muse Lab Framework
 
-Versione di Muse Lab Framework: 1.2.10
+Versione di Muse Lab Framework: 1.2.11
 
 Questo documento descrive la forma compiuta comune a tutti i prodotti.
 Lo Spazio che il Muse della persona che usa realizza avrà la forma scritta qui.
@@ -14,6 +14,14 @@ traduzione seguendo il giapponese.
 - I valori stabiliti dalla specifica di ciascun prodotto si scrivono in quella specifica.
   Il testo di questo documento non si riscrive per ciascun prodotto.
 - Se questo documento e la specifica di ciascun prodotto non concordano, si segue questo documento.
+- In un'installazione o in un aggiornamento normale, la forma corretta è
+  quella scritta nel pacchetto che si trova nel luogo di distribuzione. Se
+  una richiesta o il modo in cui è stata chiesta l'installazione non
+  concorda con il pacchetto, il Muse della persona che usa non deve
+  applicare in silenzio la parte che non concorda e deve comunicare la
+  discordanza alla persona che usa. Se la persona che usa decide di cambiare
+  la forma, la cosa si tratta separatamente da un'installazione o da un
+  aggiornamento normale.
 - Se manca un valore stabilito dalla specifica di ciascun prodotto (la tabella qui sotto),
   non lo si riempie per supposizione, non lo si fa decidere alla persona
   che usa e quella parte non si realizza. Si comunica la mancanza alla
